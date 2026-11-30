@@ -195,3 +195,8 @@ Checked by reading the repo and running the Android web folder in a browser at P
 ## 12 Nov 2026 - realistic body surface (MakeHuman, CC0)
 - Replaced the HuBMAP Visible Human skin (crude 1990s scan look) with MakeHuman 1.1 male and female bodies (CC0): posed with MakeHuman's own skeleton and skin weights to the app's limb landmarks, scaled to the skeleton, no push-out (which ballooned the limbs). Scripts in tools/session-2026-11/generators/mh_skin/.
 - Labelled "schematic" (artist-made, not a scan). Penis and scrotum stay visible when the skin is solid.
+
+## Self Check removal
+- Deleted selfcheck.js (floating "Self-check" button, dialog, Ctrl+Shift+K shortcut, window.__avSelfCheck).
+- Removed it from the index.html post-start loader and from .github/workflows/android.yml (copy step and bundle check).
+- No other code referenced it; Search, Isolation, Male/Female are untouched. Earlier entries above are history.
