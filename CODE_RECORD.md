@@ -200,3 +200,8 @@ Checked by reading the repo and running the Android web folder in a browser at P
 - Deleted selfcheck.js (floating "Self-check" button, dialog, Ctrl+Shift+K shortcut, window.__avSelfCheck).
 - Removed it from the index.html post-start loader and from .github/workflows/android.yml (copy step and bundle check).
 - No other code referenced it; Search, Isolation, Male/Female are untouched. Earlier entries above are history.
+
+## Free trial + one-time unlock (paywall.js)
+- 2-day free trial from first launch, then a full-screen paywall until the one-time in-app product `full_unlock` is bought (Google Play Billing via cordova-plugin-purchase). "Restore purchase" re-checks the Google account.
+- Active only in the Android app (Capacitor). The web version is never locked; `?paywall=1` previews it on the web.
+- Trial clock stored in localStorage and cannot be extended by moving the phone clock back; clearing app data restarts the trial.
