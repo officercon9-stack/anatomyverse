@@ -82,7 +82,7 @@
   "ulna": {
     "la": "Ulna",
     "fr": "Ulna",
-    "es": "Ulna",
+    "es": "Cúbito",
     "pt": "Ulna",
     "it": "Ulna",
     "fa": "استخوان زند زیرین",
@@ -102,7 +102,7 @@
   "femur": {
     "la": "Femur",
     "fr": "Fémur",
-    "es": "Muslo",
+    "es": "Fémur",
     "pt": "Coxa",
     "it": "Coscia",
     "fa": "استخوان ران",
@@ -112,7 +112,7 @@
   "patella": {
     "la": "Patella",
     "fr": "Patella (rotule)",
-    "es": "Patela",
+    "es": "Rótula",
     "pt": "Patela",
     "it": "Rotula",
     "fa": "کشکک",
@@ -132,7 +132,7 @@
   "fibula": {
     "la": "Fibula",
     "fr": "Fibula (péroné)",
-    "es": "Fíbula",
+    "es": "Fíbula (peroné)",
     "pt": "Fíbula",
     "it": "Perone",
     "fa": "نازک‌نی",
@@ -142,7 +142,7 @@
   "deltoid": {
     "la": "Musculus deltoideus",
     "fr": "Muscle deltoïde",
-    "es": "Musculo deltoides",
+    "es": "Músculo deltoides",
     "pt": "Músculo deltóide",
     "it": "Muscolo deltoide",
     "fa": "عضله دلتوئید (سه‌گوش)",
@@ -232,7 +232,7 @@
   "right-atrium": {
     "la": "Atrium dextrum",
     "fr": "Atrium droit",
-    "es": "Atrio derecho",
+    "es": "Aurícula derecha",
     "pt": "Átrio direito",
     "it": "Atrio destro",
     "fa": "دهلیز راست",
@@ -250,7 +250,7 @@
   "left-atrium": {
     "la": "Atrium sinistrum",
     "fr": "Atrium gauche",
-    "es": "Atrio izquierdo",
+    "es": "Aurícula izquierda",
     "pt": "Atrium gauche",
     "it": "Atrio sinistro",
     "fa": "دهلیز چپ",
@@ -277,7 +277,7 @@
   "cardiac-veins": {
     "la": "Venae cardiacae",
     "fr": "Veines cardiaques",
-    "es": "Venas cardiacas",
+    "es": "Venas cardíacas",
     "pt": "Veias cardíacas",
     "it": "Vene cardiache",
     "fa": "وریدهای قلبی",
@@ -430,7 +430,7 @@
   "musculocutaneous-nerve": {
     "la": "Nervus musculocutaneus",
     "fr": "Nerf musculocutané",
-    "es": "Nervio musculocutáneo",
+    "es": "Nervio músculocutáneo",
     "pt": "Nervo musculocutâneo",
     "it": "Nervo muscolocutaneo",
     "fa": "عصب عضلانی‌پوستی",
@@ -560,7 +560,7 @@
   "left-lung": {
     "la": "Pulmo sinister",
     "fr": "Poumon gauche",
-    "es": "Pulmon izquierdo",
+    "es": "Pulmón izquierdo",
     "pt": "Pulmão esquerdo",
     "it": "Polmone sinistro",
     "fa": "ریه چپ",
@@ -898,7 +898,7 @@
   "sclera": {
     "la": "Sclera",
     "fr": "Sclérotique",
-    "es": "Esclera",
+    "es": "Esclerótica",
     "pt": "Esclera",
     "it": "Sclera",
     "fa": "صلبیه",
@@ -948,7 +948,7 @@
   "vitreous-body": {
     "la": "Corpus vitreum",
     "fr": "Corps vitré",
-    "es": "Cuerpo vitreo",
+    "es": "Cuerpo vítreo",
     "pt": "Corpo vítreo",
     "it": "Corpo vitreo",
     "fa": "جسم زجاجیه",
@@ -1030,7 +1030,7 @@
   "lacrimal-apparatus": {
     "la": "Apparatus lacrimalis",
     "fr": "Appareil lacrymal",
-    "es": "Órgano lagrimal",
+    "es": "Aparato lagrimal (vías de drenaje)",
     "pt": "Organa lacrimalia",
     "it": "Apparato lacrimale",
     "fa": "دستگاه اشکی",
@@ -1048,7 +1048,7 @@
   "ophthalmic-nerve-v1": {
     "la": "Nervus ophthalmicus",
     "fr": "Nerf ophtalmique",
-    "es": "Nervio oftálmico",
+    "es": "Nervio oftálmico (NC V1)",
     "pt": "Nervo oftálmico",
     "it": "Nervo oftalmico",
     "fa": "عصب چشمی",
@@ -1161,7 +1161,7 @@
   "lymph-nodes": {
     "la": "Nodi lymphoidei",
     "fr": "Ganglions lymphatiques",
-    "es": "Nodos linfáticos",
+    "es": "Ganglios linfáticos",
     "pt": "Linfonodos",
     "it": "Linfonodi",
     "fa": "گره‌های لنفاوی",
@@ -1199,7 +1199,7 @@
   "eye": {
     "la": "Bulbus oculi",
     "fr": "Œil",
-    "es": "Glóbo ocular",
+    "es": "Ojo",
     "pt": "Globo ocular",
     "it": "Bulbo oculare",
     "fa": "چشم",
@@ -1300,7 +1300,7 @@
   "medulla-oblongata": {
     "la": "Medulla oblongata",
     "fr": "Moelle allongée (bulbe rachidien)",
-    "es": "Bulbo",
+    "es": "Bulbo raquídeo",
     "pt": "Medula oblongata",
     "it": "Midollo allungato",
     "fa": "بصل‌النخاع",
@@ -1309,7 +1309,7 @@
   "lateral-ventricle": {
     "la": "Ventriculus lateralis",
     "fr": "Ventricules latéraux",
-    "es": "Ventrículo lateral",
+    "es": "Ventrículos laterales",
     "pt": "Ventrículo lateral",
     "it": "Ventricolo laterale",
     "fa": "بطن‌های جانبی مغز",
@@ -1570,7 +1570,7 @@
   "calvaria": {
     "la": "Calvaria",
     "fr": "Calvaria (voûte du crâne)",
-    "es": "Calvaria",
+    "es": "Calvaria (bóveda craneal)",
     "pt": "Calvária",
     "it": "Volta cranica",
     "fa": "طاق جمجمه",
@@ -1633,7 +1633,7 @@
   "bronchioles": {
     "la": "Bronchiolus",
     "fr": "Bronchioles",
-    "es": "Bronquiolo",
+    "es": "Bronquiolos",
     "pt": "Bronquíolo",
     "it": "Bronchiolo",
     "fa": "نایژک‌ها",
@@ -1651,7 +1651,7 @@
   "musculophrenic-artery": {
     "la": "Arteria musculoohrenica",
     "fr": "Artère musculophrénique",
-    "es": "Arteria musculofrénica",
+    "es": "Arteria músculofrénica",
     "pt": "Artéria musculofrênica",
     "it": "Arteria muscolofrenica",
     "fa": "شریان عضله ای- میان غشا ای",
@@ -2831,7 +2831,7 @@
   "intervertebral-discs": {
     "la": "Discus intervertebralis",
     "fr": "Disques intervertébraux",
-    "es": "Disco intervertebral",
+    "es": "Discos intervertebrales",
     "pt": "Disco intervertebral",
     "it": "Disco intervertebrale",
     "fa": "گردک بین مهره ای",
@@ -2903,7 +2903,7 @@
   "external-iliac-artery": {
     "la": "Arteria iliaca externa",
     "fr": "Artère iliaque externe",
-    "es": "Arteria iliaca externa",
+    "es": "Arteria ilíaca externa",
     "pt": "Artéria externa / ilíaca",
     "it": "Arteria iliaca esterna",
     "fa": "شریان ایلیومی خارجی",
@@ -3173,7 +3173,7 @@
   "supra-orbital-notch": {
     "la": "(Incisura supraorbitalis)",
     "fr": "Incisure supra-orbitaire",
-    "es": "(Incisura supraorbitaria)",
+    "es": "Incisura supraorbitaria",
     "pt": "(Entalhe supra-orbital)",
     "it": "(Incisura sopra-orbitaria)",
     "fa": "بریدگی بالای چشمی",
@@ -3245,7 +3245,7 @@
   "external-occipital-crest": {
     "la": "(Crista occipitalis externa)",
     "fr": "Crête occipitale externe",
-    "es": "(Cresta occipital externa)",
+    "es": "Cresta occipital externa",
     "pt": "(Crista occipital externa)",
     "it": "(Cresta occipitale esterna)",
     "fa": "ستیغ پس‌سری خارجی",
@@ -4838,7 +4838,7 @@
   "cauda-equina": {
     "la": "Cauda equina",
     "fr": "Queue de cheval",
-    "es": "Cauda equina",
+    "es": "Cola de caballo",
     "pt": "Cauda equina",
     "it": "Cauda equina",
     "fa": "دم اسب",
@@ -4848,7 +4848,7 @@
   "gingiva": {
     "la": "Gingiva",
     "fr": "Gencive",
-    "es": "Gingiva",
+    "es": "Encía",
     "pt": "Gengiva",
     "it": "Gengiva",
     "fa": "لثه",
@@ -4938,7 +4938,7 @@
   "spermatic-cord": {
     "la": "Funiculus spermaticus",
     "fr": "Cordon spermatique",
-    "es": "Funículo espermático",
+    "es": "Cordón espermático",
     "pt": "Cordão espermático",
     "it": "Funicolo spermatico",
     "fa": "طناب اسپرماتیک",
@@ -4958,7 +4958,7 @@
   "uterine-tube": {
     "la": "Tuba uterina",
     "fr": "Trompe utérine",
-    "es": "Tuba uterina",
+    "es": "Trompa uterina",
     "pt": "Tubo uterino",
     "it": "Tube di Falloppio",
     "fa": "لوله رحمی (لوله فالوپ)",
@@ -5159,7 +5159,7 @@
   "thyroid-cartilage": {
     "la": "Cartilago thyreoidea",
     "fr": "Cartilage thyroïde",
-    "es": "Cartílago tiroideo",
+    "es": "Cartílago tiroides",
     "pt": "Cartilagem da tireoide",
     "it": "Cartilagine tiroidea",
     "fa": "غضروف تیروئید",
@@ -5186,7 +5186,7 @@
   "interventricular-septum": {
     "la": "Septum interventriculare",
     "fr": "Septum interventriculaire",
-    "es": "Septo interventricular",
+    "es": "Tabique interventricular",
     "pt": "Septo interventricular",
     "it": "Setto interventricolare",
     "fa": "تیغه بین شکمچه ای",
@@ -5582,7 +5582,7 @@
   "semimembranosus-bursa": {
     "la": "Bursa musculi semimembranosi",
     "fr": "Bourse du muscle semimembraneux",
-    "es": "Bolsa del musculo semimembranoso",
+    "es": "Bolsa del músculo semimembranoso",
     "pt": "Semimembranosus bursa",
     "it": "Borsa del semimembranoso",
     "fa": "کیسه مایچه نیمه غشا ای",
@@ -5627,7 +5627,7 @@
   "subfascial-prepatellar-bursa": {
     "la": "(Bursa subfascialis prepatellaris)",
     "fr": "Bourse prépatellaire subfasciale",
-    "es": "(Bolsa prepatelar subfascial)",
+    "es": "Bolsa prepatelar subfascial",
     "pt": "Bolsa pré-atelar subfascial",
     "it": "Borsa prepatellare sottofasciale",
     "fa": "کیسه پیش کشککی زیر پوششی",
@@ -5636,7 +5636,7 @@
   "subtendinous-prepatellar-bursa": {
     "la": "(Bursa subtendinea prepatellaris)",
     "fr": "Bourse subtendineuse prépatellaire",
-    "es": "(Bolsa prepatelar subtendinosa)",
+    "es": "Bolsa prepatelar subtendinosa",
     "pt": "Bolsa pré-patelar subtendínea",
     "it": "Borsa prepatellare sottotendinea",
     "fa": "کیسه پیش کشککی زیر زردپئی",
@@ -6059,7 +6059,7 @@
   "prevesical-nodes": {
     "la": "Nodi prevesicales",
     "fr": "Lymphonœuds prévésicaux",
-    "es": "Nodos praevesicales",
+    "es": "Nodos prevesicales",
     "pt": "Nodi praevesicales",
     "it": "Linfonodi prevescicali",
     "fa": "گره‌های پیش پیشابدانی",
@@ -6131,7 +6131,7 @@
   "pre-aortic-nodes": {
     "la": "Nodi preaortici",
     "fr": "Lymphonœuds pré-aortiques",
-    "es": "Nodi prae-aortici",
+    "es": "Nodos preaórticos",
     "pt": "Nodi prae-aortici",
     "it": "Linfonodi preaortici",
     "fa": "گره‌های پیش ابر شریانی",
@@ -6140,7 +6140,7 @@
   "retro-aortic-nodes": {
     "la": "Nodi retroaortici",
     "fr": "Lymphonœuds rétro-aortiques",
-    "es": "Nodi postaortici",
+    "es": "Nodos retroaórticos",
     "pt": "Nodi postaortici",
     "it": "Linfonodi retroaortici",
     "fa": "گره‌های پشت ابر شریان",
@@ -6158,7 +6158,7 @@
   "precaval-nodes": {
     "la": "Nodi precavales",
     "fr": "Lymphonœuds précaves",
-    "es": "Nodos praecavales",
+    "es": "Nodos precavales",
     "pt": "Nodi praecavales",
     "it": "Linfonodi precavali",
     "fa": "گره‌های پیش بزرگ ورید",
@@ -6284,7 +6284,7 @@
   "precaecal-nodes": {
     "la": "Nodi precaecales",
     "fr": "Lymphonœuds précaecaux",
-    "es": "Nodos praecaecales",
+    "es": "Nodos prececales",
     "pt": "Nodi praecaecales",
     "it": "Linfonodi prececali",
     "fa": "گره‌های پیش روده کور",
