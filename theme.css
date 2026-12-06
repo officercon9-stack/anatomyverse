@@ -313,7 +313,7 @@ html.avx-st .av-panel[aria-label="Structure details"]{display:none !important}
   /* compact header */
   header.h-14.lg\:hidden { height: 48px; }
   /* lesson: smaller 3D preview, more room for reading */
-  body[data-av-lesson] main section.shrink-0 { height: 30vh; transition: height .2s ease; }
+  body[data-av-lesson] main section.shrink-0 { height: 42vh; } /* original size: a shorter preview cropped the model */
   body[data-av-lesson][data-av-3d=off] main section.shrink-0 { height: 0; min-height: 0; overflow: hidden; }
   body[data-av-lesson][data-av-ctl=off] .av-toolbar-dock,
   body[data-av-lesson][data-av-ctl=off] .avx-sexl,
