@@ -4,7 +4,7 @@ App name (max 30): **3D Anatomy**
 Package name: `com.officercon9.anatomyverse` (cannot change after the first upload)
 Category: Education (or Medical; Education is safer for a study tool)
 Contact email: officercon9@gmail.com
-Price: **Paid, Rs 1,500 one-time** (set in Monetize > App pricing BEFORE the first release; never choose Free: a free app can never become paid). No in-app purchases, no subscriptions, no ads.
+Price: **Free to install, with a 2-day free trial, then a one-time in-app unlock (product full_unlock) at Rs 650 in Pakistan and about USD 5 elsewhere.** No subscriptions, no ads.
 Privacy policy URL: https://officercon9-stack.github.io/anatomyverse/privacy.html (plain page with the same text as the in-app policy; use this one in Play Console because Google's checker may not read the in-app page)
 Content sources and licences URL: https://officercon9-stack.github.io/anatomyverse/#/legal/sources
 
@@ -23,7 +23,7 @@ WHAT YOU CAN DO
 - Tap any structure to read its location, function and a short clinical note.
 - Practise with quizzes, flashcards and guided lessons, plus an FCPS Part I question bank (anatomy, physiology, biochemistry, pathology and pharmacology) with explanations.
 - Look up Latin anatomical terms in the dictionary.
-- All 1,806 FCPS Part I questions included. One-time price, no subscription, no in-app purchases.
+- All 1,806 FCPS Part I questions included. 2-day free trial, then one-time unlock, no subscription.
 - Works offline once installed. No account, no ads and no tracking.
 
 FOR EDUCATION ONLY
