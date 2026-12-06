@@ -32,13 +32,13 @@
   function el(tag, s, txt) { var e = document.createElement(tag); if (s) css(e, s); if (txt) e.textContent = txt; return e; }
 
   function buildWall() {
-    var w = css(el('div'), 'position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(ellipse at 50% 30%,#17386a 0%,#071428 70%);color:#e6edf7;font:15px/1.5 system-ui,-apple-system,sans-serif;text-align:center');
+    var w = css(el('div'), 'position:fixed;inset:0;z-index:2147483647;display:flex;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:radial-gradient(ellipse at 50% 30%,#17386a 0%,#071428 70%);color:#e6edf7;font:15px/1.5 system-ui,-apple-system,sans-serif;text-align:center');
     w.id = 'avpw';
-    var card = css(el('div'), 'max-width:360px;width:100%');
+    var card = css(el('div'), 'max-width:380px;width:100%;margin:auto');
     card.appendChild(css(el('div', '', '3D Anatomy'), 'font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#8fb2e8;margin-bottom:14px'));
-    card.appendChild(css(el('div', '', 'Your 2-day free trial has ended'), 'font-size:24px;font-weight:700;line-height:1.25;margin-bottom:12px'));
+    card.appendChild(css(el('div', '', 'Your 2-day free trial has ended'), 'font-size:clamp(20px,6vw,28px);font-weight:700;line-height:1.25;margin-bottom:12px'));
     card.appendChild(css(el('div', '', 'Unlock the full app once and keep it forever: every system, structure, label, search and isolation tool, with no subscription.'), 'color:#b9c8e0;margin-bottom:22px'));
-    var buy = css(el('button', '', ''), 'width:100%;padding:15px;border:0;border-radius:12px;background:#c0313b;color:#fff;font-size:17px;font-weight:700');
+    var buy = css(el('button', '', ''), 'width:100%;padding:15px;min-height:48px;border:0;border-radius:12px;background:#c0313b;color:#fff;font-size:17px;font-weight:700');
     buy.id = 'avpw-buy';
     buy.onclick = purchase;
     card.appendChild(buy);
@@ -74,8 +74,8 @@
     if (unlocked || chipHidden) { if (chip) chip.style.display = 'none'; return; }
     if (!document.body) return;
     if (!chip) {
-      chip = css(el('div'), 'position:fixed;left:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:2147482000;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 12px;border-radius:999px;background:rgba(7,20,40,.88);border:1px solid rgba(143,178,232,.35);color:#e6edf7;font:12px system-ui,sans-serif');
-      var t = el('span'); t.id = 'avpw-t'; t.onclick = function () { msg = ''; if (root) root.style.display = 'flex'; else { root = buildWall(); document.body.appendChild(root); } paintWall(); var c = css(el('button', '', 'Continue trial'), 'position:absolute;bottom:40px;left:50%;transform:translateX(-50%);background:none;border:1px solid #3b5f99;color:#e6edf7;border-radius:999px;padding:10px 18px;font-size:14px'); c.onclick = function () { root.style.display = 'none'; c.remove(); }; root.appendChild(c); };
+      chip = css(el('div'), 'position:fixed;left:max(34px,env(safe-area-inset-left,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 80px);z-index:2147482000;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 12px;border-radius:999px;background:rgba(7,20,40,.88);border:1px solid rgba(143,178,232,.35);color:#e6edf7;font:12px system-ui,sans-serif');
+      var t = el('span'); t.id = 'avpw-t'; t.onclick = function () { msg = ''; if (root) root.style.display = 'flex'; else { root = buildWall(); document.body.appendChild(root); } paintWall(); var c = css(el('button', '', 'Continue trial'), 'position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:none;border:1px solid #3b5f99;color:#e6edf7;border-radius:999px;padding:10px 18px;font-size:14px'); c.onclick = function () { root.style.display = 'none'; c.remove(); }; root.appendChild(c); };
       chip.appendChild(t);
       var x = css(el('button', '', '×'), 'width:24px;height:24px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:15px;line-height:1');
       x.setAttribute('aria-label', 'Hide'); x.onclick = function () { chipHidden = true; chip.style.display = 'none'; };
