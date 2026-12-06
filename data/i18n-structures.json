@@ -371,7 +371,7 @@
   },
   "cerebrum": {
     "la": "Cerebrum",
-    "fr": "Cerveau/ télencéphale",
+    "fr": "Cerveau (télencéphale)",
     "es": "Cerebro",
     "pt": "Cérebro",
     "it": "Cervello",
@@ -1065,7 +1065,7 @@
   },
   "short-ciliary-nerves": {
     "la": "Nervi ciliares breves",
-    "fr": "Courts nerfs ciliaires",
+    "fr": "Nerfs ciliaires courts",
     "es": "Nervios ciliares cortos",
     "pt": "Nervos ciliares curtos",
     "it": "Nervi ciliari corti",
@@ -1160,7 +1160,7 @@
   },
   "lymph-nodes": {
     "la": "Nodi lymphoidei",
-    "fr": "Lymphonoeuds",
+    "fr": "Ganglions lymphatiques",
     "es": "Nodos linfáticos",
     "pt": "Linfonodos",
     "it": "Linfonodi",
@@ -1180,7 +1180,7 @@
   },
   "epidermis": {
     "la": "Epidermis",
-    "fr": "Epiderme",
+    "fr": "Épiderme",
     "es": "Epidermis",
     "pt": "Epiderme",
     "it": "Epidermide",
@@ -1299,7 +1299,7 @@
   },
   "medulla-oblongata": {
     "la": "Medulla oblongata",
-    "fr": "Moëlle allongée",
+    "fr": "Moelle allongée (bulbe rachidien)",
     "es": "Bulbo",
     "pt": "Medula oblongata",
     "it": "Midollo allungato",
@@ -1308,7 +1308,7 @@
   },
   "lateral-ventricle": {
     "la": "Ventriculus lateralis",
-    "fr": "Ventricule latéral",
+    "fr": "Ventricules latéraux",
     "es": "Ventrículo lateral",
     "pt": "Ventrículo lateral",
     "it": "Ventricolo laterale",
@@ -1569,7 +1569,7 @@
   },
   "calvaria": {
     "la": "Calvaria",
-    "fr": "Calvaria",
+    "fr": "Calvaria (voûte du crâne)",
     "es": "Calvaria",
     "pt": "Calvária",
     "it": "Volta cranica",
@@ -1578,7 +1578,7 @@
   },
   "spinothalamic-tract": {
     "la": "Tractus spinothalamici",
-    "fr": "Tractus spinothalamiques",
+    "fr": "Tractus spinothalamique",
     "es": "Tractos espinotalámicos",
     "pt": "Tratos espinotalâmicos",
     "it": "Tratti spinotalamici",
@@ -1632,7 +1632,7 @@
   },
   "bronchioles": {
     "la": "Bronchiolus",
-    "fr": "Bronchiole",
+    "fr": "Bronchioles",
     "es": "Bronquiolo",
     "pt": "Bronquíolo",
     "it": "Bronchiolo",
@@ -2341,7 +2341,7 @@
   },
   "fibularis-tertius": {
     "la": "Musculus fibularis tertius",
-    "fr": "Muscle troisième fibulaire",
+    "fr": "Muscle fibulaire troisième",
     "es": "Músculo fibular tercero",
     "pt": "Músculo fibularis tertius",
     "it": "Muscolo peroniero anteriore",
@@ -2830,7 +2830,7 @@
   },
   "intervertebral-discs": {
     "la": "Discus intervertebralis",
-    "fr": "Disque intervertébral",
+    "fr": "Disques intervertébraux",
     "es": "Disco intervertebral",
     "pt": "Disco intervertebral",
     "it": "Disco intervertebrale",
@@ -3109,7 +3109,7 @@
   },
   "nasal-spine-of-frontal-bone": {
     "la": "Spina nasalis ossis frontalis",
-    "fr": "Epine nasale de l'os frontal",
+    "fr": "Épine nasale de l'os frontal",
     "es": "Espina nasal del hueso frontal",
     "pt": "Espinha nasal do osso frontal",
     "it": "Spina nasale dell'osso frontale",
@@ -3163,7 +3163,7 @@
   },
   "squamous-part-of-frontal-bone": {
     "la": "Squama frontalis",
-    "fr": "Ecaille de l'os frontal",
+    "fr": "Écaille de l'os frontal",
     "es": "Escama del hueso frontal",
     "pt": "Parte escamosa do osso frontal",
     "it": "Parte squamosa dell'osso frontale",
@@ -3172,7 +3172,7 @@
   },
   "supra-orbital-notch": {
     "la": "(Incisura supraorbitalis)",
-    "fr": "(Incisure supra-orbitaire)",
+    "fr": "Incisure supra-orbitaire",
     "es": "(Incisura supraorbitaria)",
     "pt": "(Entalhe supra-orbital)",
     "it": "(Incisura sopra-orbitaria)",
@@ -3244,7 +3244,7 @@
   },
   "external-occipital-crest": {
     "la": "(Crista occipitalis externa)",
-    "fr": "(Crête occipitale externe)",
+    "fr": "Crête occipitale externe",
     "es": "(Cresta occipital externa)",
     "pt": "(Crista occipital externa)",
     "it": "(Cresta occipitale esterna)",
@@ -3298,7 +3298,7 @@
   },
   "squamous-part-of-occipital-bone": {
     "la": "Squama occipitalis",
-    "fr": "Ecaille de l'os occipital",
+    "fr": "Écaille de l'os occipital",
     "es": "Escama del hueso occipital",
     "pt": "Parte escamosa do osso occipital",
     "it": "Parte squamosa dell'osso occipitale",
@@ -3370,7 +3370,7 @@
   },
   "parietal-eminence": {
     "la": "Eminentia parietalis",
-    "fr": "Eminence pariétale",
+    "fr": "Éminence pariétale",
     "es": "Eminencia parietal",
     "pt": "Eminência parietal",
     "it": "Eminenza parietale",
@@ -3460,7 +3460,7 @@
   },
   "lateral-pterygoid-plate": {
     "la": "Lamina lateralis processus pterygoidei",
-    "fr": "Lame latérale",
+    "fr": "Lame latérale du processus ptérygoïde",
     "es": "Lámina lateral del proceso pterigeoideo",
     "pt": "Placa pterigóide lateral",
     "it": "Lamina pterigoidea laterale",
@@ -3469,7 +3469,7 @@
   },
   "medial-pterygoid-plate": {
     "la": "Lamina medialis processus pterygoidei",
-    "fr": "Lame médiale",
+    "fr": "Lame médiale du processus ptérygoïde",
     "es": "Lámina medial del proceso pterigoideo",
     "pt": "Placa pterigóide medial",
     "it": "Lamina pterigoidea mediale",
@@ -3550,7 +3550,7 @@
   },
   "spine-of-sphenoid-bone": {
     "la": "Spina ossis sphenoidei",
-    "fr": "Epine de l'os sphénoïde",
+    "fr": "Épine de l'os sphénoïde",
     "es": "Espina del hueso esfenoides",
     "pt": "Espinha do osso esfenoidal",
     "it": "Spina dell'osso sfenoide",
@@ -3622,7 +3622,7 @@
   },
   "tympanic-part-of-temporal-bone": {
     "la": "Pars tympanica ossis temporalis",
-    "fr": "Os tympanal",
+    "fr": "Partie tympanique de l'os temporal",
     "es": "Porción timpánica del hueso temporal",
     "pt": "Parte timpânica do osso temporal",
     "it": "Parte timpanica dell'osso temporale",
@@ -3676,7 +3676,7 @@
   },
   "lateral-epicondyle-of-femur": {
     "la": "Epicondylus lateralis ossis femoris",
-    "fr": "Epicondyle latéral du fémur",
+    "fr": "Épicondyle latéral du fémur",
     "es": "Epicóndilo lateral del hueso fémur",
     "pt": "Epicôndilo lateral do fêmur",
     "it": "Epicondilo laterale del femore",
@@ -3712,7 +3712,7 @@
   },
   "medial-epicondyle-of-femur": {
     "la": "Epicondylus medialis ossis femoris",
-    "fr": "Epicondyle médial du fémur",
+    "fr": "Épicondyle médial du fémur",
     "es": "Epicóndilo medial del hueso fémur",
     "pt": "Epicôndilo medial do fêmur",
     "it": "Epicondilo mediale del femore",
@@ -3730,7 +3730,7 @@
   },
   "patellar-surface-of-femur": {
     "la": "Facies patellaris ossis femoris",
-    "fr": "Surface patellaire",
+    "fr": "Surface patellaire du fémur",
     "es": "Cara patelar del hueso fémur",
     "pt": "Superfície patelar do fêmur",
     "it": "Faccia rotulea del femore",
@@ -3739,7 +3739,7 @@
   },
   "pectineal-line-of-femur": {
     "la": "Linea pectinea",
-    "fr": "Ligne pectinée",
+    "fr": "Ligne pectinée du fémur",
     "es": "Línea pectínea",
     "pt": "Linha pectineal",
     "it": "Linea pettinea",
@@ -3748,7 +3748,7 @@
   },
   "popliteal-surface-of-femur": {
     "la": "Facies poplitea ossis femoris",
-    "fr": "Surface poplitée",
+    "fr": "Surface poplitée du fémur",
     "es": "Cara poplítea del hueso fémur",
     "pt": "Superfície poplítea do fêmur",
     "it": "Faccia poplitea del femore",
@@ -3775,7 +3775,7 @@
   },
   "apex-of-head-of-fibula": {
     "la": "Apex capitis fibulae",
-    "fr": "Apex de la tête fibullaire",
+    "fr": "Apex de la tête de la fibula",
     "es": "Ápice de la cabeza de la fíbula",
     "pt": "Ápice da cabeça da fíbula",
     "it": "Apice della testa del perone",
@@ -3784,7 +3784,7 @@
   },
   "articular-facet-of-head-of-fibula": {
     "la": "Facies articularis capitis fibulae",
-    "fr": "Surface articulaire de la tête fibullaire",
+    "fr": "Surface articulaire de la tête de la fibula",
     "es": "Faceta articular de la cabeza de la fibula",
     "pt": "Faceta articular da cabeça da fíbula",
     "it": "Faccia articolare della testa del perone",
@@ -3919,7 +3919,7 @@
   },
   "anterior-inferior-iliac-spine": {
     "la": "Spina iliaca anterior inferior",
-    "fr": "Epine ilique antéro-inférieure",
+    "fr": "Épine iliaque antéro-inférieure",
     "es": "Espina iliaca antero-inferior",
     "pt": "Espinha ilíaca anterio-inferior",
     "it": "Spina iliaca antero-inferiore",
@@ -3928,7 +3928,7 @@
   },
   "anterior-superior-iliac-spine": {
     "la": "Spina iliaca anterior superior",
-    "fr": "Epine ilique antérosupérieure",
+    "fr": "Épine iliaque antéro-supérieure",
     "es": "Espina iliaca anterosuperior",
     "pt": "Espinha ilíaca anterio-superior",
     "it": "Spina iliaca antero-superiore",
@@ -4045,7 +4045,7 @@
   },
   "ischial-spine": {
     "la": "Spina ischiadica",
-    "fr": "Epine ischiatique",
+    "fr": "Épine ischiatique",
     "es": "Espina isquiática",
     "pt": "Espinha isquiática",
     "it": "Spina ischiatica",
@@ -4090,7 +4090,7 @@
   },
   "posterior-inferior-iliac-spine": {
     "la": "Spina iliaca posterior inferior",
-    "fr": "Epine iliaque postéro-inférieure",
+    "fr": "Épine iliaque postéro-inférieure",
     "es": "Espina iliaca postero-inferior",
     "pt": "Espinha ilíaca postero-inferior",
     "it": "Spina iliaca postero-inferiore",
@@ -4099,7 +4099,7 @@
   },
   "posterior-superior-iliac-spine": {
     "la": "Spina iliaca posterior superior",
-    "fr": "Epine iliaque postérosupérieure",
+    "fr": "Épine iliaque postéro-supérieure",
     "es": "Espina iliaca posterosuperior",
     "pt": "Espinha ilíaca postero-superior",
     "it": "Spina iliaca postero-superiore",
@@ -4108,7 +4108,7 @@
   },
   "sacropelvic-surface-of-ilium": {
     "la": "Facies sacropelvica ossis ilium",
-    "fr": "Face sacropelvienne de l'ilum",
+    "fr": "Face sacropelvienne de l'ilium",
     "es": "Cara sacropélvica del hueso ilion",
     "pt": "Superfície sacropélvica do ílio",
     "it": "Faccia sacropelvica dell'ileo",
@@ -4261,7 +4261,7 @@
   },
   "medial-epicondyle-of-humerus": {
     "la": "Epicondylus medialis humeri",
-    "fr": "Epicondyle médial de l'humérus",
+    "fr": "Épicondyle médial de l'humérus",
     "es": "Epicóndilo medial del húmero",
     "pt": "Epicôndilo medial do úmero",
     "it": "Epicondilo mediale dell'omero",
@@ -4306,7 +4306,7 @@
   },
   "trochlea-of-humerus": {
     "la": "Trochlea humeri",
-    "fr": "Throchlée humérale",
+    "fr": "Trochlée humérale",
     "es": "Tróclea del húmero",
     "pt": "Tróclea de úmero",
     "it": "Troclea omerale",
@@ -4333,7 +4333,7 @@
   },
   "articular-circumference-of-head-of-radius": {
     "la": "Circumferentia articularis capitis radii",
-    "fr": "Circonférence articulaire",
+    "fr": "Circonférence articulaire de la tête du radius",
     "es": "Circunferencia articular de la cabeza del radio",
     "pt": "Circunferência articular da cabeça do rádio",
     "it": "Circonferenza articolare della testa del radio",
@@ -4684,7 +4684,7 @@
   },
   "superior-articular-surfaces-of-tibia": {
     "la": "Facies articulares superiores tibiae",
-    "fr": "Surfaces articulaire supérieures du tibia",
+    "fr": "Surfaces articulaires supérieures du tibia",
     "es": "Caras articulares superiores de la tibia",
     "pt": "Superfícies articulares superiores da tíbia",
     "it": "Facce articolari superiori della tibia",
@@ -5015,7 +5015,7 @@
   },
   "renal-pelvis": {
     "la": "Pelvis renalis",
-    "fr": "Bassinet/ pelvis rénal",
+    "fr": "Bassinet (pelvis rénal)",
     "es": "Pelvis renal",
     "pt": "Pelve renal",
     "it": "Pelvi renale",
@@ -5176,7 +5176,7 @@
   },
   "epiglottis": {
     "la": "Epiglottis",
-    "fr": "Epiglotte",
+    "fr": "Épiglotte",
     "es": "Epiglotis",
     "pt": "Epiglote",
     "it": "Epiglottide",
@@ -5626,7 +5626,7 @@
   },
   "subfascial-prepatellar-bursa": {
     "la": "(Bursa subfascialis prepatellaris)",
-    "fr": "(Bourse subfasciale prépatellaire)",
+    "fr": "Bourse prépatellaire subfasciale",
     "es": "(Bolsa prepatelar subfascial)",
     "pt": "Bolsa pré-atelar subfascial",
     "it": "Borsa prepatellare sottofasciale",
@@ -5680,7 +5680,7 @@
   },
   "occipital-nodes": {
     "la": "Nodi occipitales",
-    "fr": "Lymphonoeuds occipitaux",
+    "fr": "Lymphonœuds occipitaux",
     "es": "Nodos occipitales",
     "pt": "Nódulos occipitais",
     "it": "Linfonodi suboccipitali",
@@ -5689,7 +5689,7 @@
   },
   "mastoid-nodes": {
     "la": "Nodi mastoidei",
-    "fr": "Lymphonoeuds mastoïdiens",
+    "fr": "Lymphonœuds mastoïdiens",
     "es": "Nodos mastoideos",
     "pt": "Nós da mastoide",
     "it": "Linfonodi mastoidei",
@@ -5698,7 +5698,7 @@
   },
   "pre-auricular-nodes": {
     "la": "Nodi preauriculares",
-    "fr": "Lymphonoeuds pré-auriculaires",
+    "fr": "Lymphonœuds pré-auriculaires",
     "es": "Nodos pre-auriculares",
     "pt": "Nós pré-auriculares",
     "it": "Linfonodi preauricolari",
@@ -5707,7 +5707,7 @@
   },
   "superficial-parotid-nodes": {
     "la": "Nodi parotidei superficiales",
-    "fr": "Lymphonoeuds parotidiens superficiels",
+    "fr": "Lymphonœuds parotidiens superficiels",
     "es": "Nodos parótidos superficiales",
     "pt": "Nódulos parótidos superficiais",
     "it": "Linfonodi parotidei superficiali",
@@ -5716,7 +5716,7 @@
   },
   "intraglandular-parotid-nodes": {
     "la": "Nodi parotidei intraglandulares",
-    "fr": "Lymphonoeuds parotidiens infraglandulaires",
+    "fr": "Lymphonœuds parotidiens infraglandulaires",
     "es": "Nodos parótidos intraglandulares",
     "pt": "Nódulos parótidos intraglandulares",
     "it": "Linfonodi parotidei intraghiandolari",
@@ -5725,7 +5725,7 @@
   },
   "infra-auricular-nodes": {
     "la": "Nodi infraauriculares",
-    "fr": "Lymphonoeuds infra-auriculaires",
+    "fr": "Lymphonœuds infra-auriculaires",
     "es": "Nodos infra-auriculares",
     "pt": "Nódulos infra-auriculares",
     "it": "Linfonodi infra-auricolari",
@@ -5734,7 +5734,7 @@
   },
   "nasolabial-node": {
     "la": "Nodus nasolabialis",
-    "fr": "Lymphonoeud nasolabial",
+    "fr": "Lymphonœud nasolabial",
     "es": "Nodo nasolabial",
     "pt": "Nódulo nasolabial",
     "it": "Linfonodo nasolabiale",
@@ -5743,7 +5743,7 @@
   },
   "mandibular-node": {
     "la": "Nodus mandibularis",
-    "fr": "Lymphonoeud mandibulaire",
+    "fr": "Lymphonœud mandibulaire",
     "es": "Nodo mandibular",
     "pt": "Nó mandibular",
     "it": "Linfonodo mandibolare",
@@ -5752,7 +5752,7 @@
   },
   "submandibular-nodes": {
     "la": "Nodi submandibulares",
-    "fr": "Lymphonoeuds submandibulaires",
+    "fr": "Lymphonœuds submandibulaires",
     "es": "Nodos submandibulares",
     "pt": "Nós submandibulares",
     "it": "Linfonodi sottomandibolari",
@@ -5761,7 +5761,7 @@
   },
   "submental-nodes": {
     "la": "Nodi submentales",
-    "fr": "Lymphonoeuds submentaux",
+    "fr": "Lymphonœuds submentaux",
     "es": "Nodos submentonianos",
     "pt": "Nós submentais",
     "it": "Linfonodi sottomentonieri",
@@ -5770,7 +5770,7 @@
   },
   "retropharyngeal-nodes": {
     "la": "Nodi retropharyngei",
-    "fr": "Lymphonoeuds rétropharyngiens",
+    "fr": "Lymphonœuds rétropharyngiens",
     "es": "Nodos retrofaríngeos",
     "pt": "Nódulos retrofaríngeos",
     "it": "Linfonodi retrofaringei",
@@ -5779,7 +5779,7 @@
   },
   "superficial-lateral-cervical-nodes": {
     "la": "Nodi cervicales latérales superficiales",
-    "fr": "Lymphonoeuds cervicaux latéraux superficiels",
+    "fr": "Lymphonœuds cervicaux latéraux superficiels",
     "es": "Nodos cervicales laterales superficiales",
     "pt": "Nódulos cervicais laterais superficiais",
     "it": "Linfonodi cervicali laterali superficiali",
@@ -5788,7 +5788,7 @@
   },
   "superficial-anterior-cervical-nodes": {
     "la": "Nodi cervicales anteriores superficiales",
-    "fr": "Lymphonoeuds cervicaux antérieurs superficiels",
+    "fr": "Lymphonœuds cervicaux antérieurs superficiels",
     "es": "Nodos cervicales anteriores superficiales",
     "pt": "Nódulos cervicais anteriores superficiais",
     "it": "Linfonodi cervicali anteriori superficiali",
@@ -5797,7 +5797,7 @@
   },
   "anterior-inferior-jugular-nodes": {
     "la": "Nodi jugulares inferiores anteriores",
-    "fr": "Lymphonoeuds jugulaires antéro-inférieurs",
+    "fr": "Lymphonœuds jugulaires antéro-inférieurs",
     "es": "Nodos yugulares antero-inferiores",
     "pt": "Nódulos jugulares antero-inferiores",
     "it": "Linfonodi giugulari inferiori anteriori",
@@ -5806,7 +5806,7 @@
   },
   "pretracheal-nodes": {
     "la": "Nodi pretracheales",
-    "fr": "Lymphonoeuds prétrachéaux",
+    "fr": "Lymphonœuds prétrachéaux",
     "es": "Nodos pretraqueales",
     "pt": "Nódulos pré-traqueais",
     "it": "Linfonodi pretracheali",
@@ -5815,7 +5815,7 @@
   },
   "jugulodigastric-node": {
     "la": "Nodus jugulodigastricus",
-    "fr": "Lymphonoeud jugulodigastrique",
+    "fr": "Lymphonœud jugulodigastrique",
     "es": "Nodo yugulodigástrico",
     "pt": "Nódulo jugulodigástrico",
     "it": "Linfonodo giugulo-digastrico",
@@ -5824,7 +5824,7 @@
   },
   "inferior-deep-lateral-cervical-nodes": {
     "la": "Nodi cervicales latérales profundi inferiores",
-    "fr": "Lymphonoeuds cervicaux latéraux profonds inférieurs",
+    "fr": "Lymphonœuds cervicaux latéraux profonds inférieurs",
     "es": "Nodos cervicales laterales inferiores profundos",
     "pt": "Nódulos cervicais laterais profundos inferiores",
     "it": "Linfonodi cervicali laterali profondi inferiori",
@@ -5833,7 +5833,7 @@
   },
   "supraclavicular-nodes": {
     "la": "Nodi supraclaviculares",
-    "fr": "Lymphonoeuds supraclaviculaires",
+    "fr": "Lymphonœuds supraclaviculaires",
     "es": "Nodos supraclaviculares",
     "pt": "Nódulos supraclaviculares",
     "it": "Linfonodi sopraclaveari",
@@ -5842,7 +5842,7 @@
   },
   "apical-axillary-nodes": {
     "la": "Nodi axillares apicales",
-    "fr": "Lymphonoeuds axillaires apicaux",
+    "fr": "Lymphonœuds axillaires apicaux",
     "es": "Nodos axilares apicales",
     "pt": "Nódulos axilares apicais",
     "it": "Linfonodi ascellari apicali",
@@ -5851,7 +5851,7 @@
   },
   "central-axillary-nodes": {
     "la": "Nodi axillares centrales",
-    "fr": "Lymphonoeuds axillaires centraux",
+    "fr": "Lymphonœuds axillaires centraux",
     "es": "Nodos axilares centrales",
     "pt": "Nódulos axilares centrais",
     "it": "Linfonodi ascellari centrali",
@@ -5860,7 +5860,7 @@
   },
   "lateral-axillary-nodes": {
     "la": "Nodi axillares latérales nodi humerales",
-    "fr": "Lymphonoeuds axillaires latéraux",
+    "fr": "Lymphonœuds axillaires latéraux",
     "es": "Nodos axilares laterales",
     "pt": "Nódulos axilares laterais",
     "it": "Linfonodi ascellari laterali",
@@ -5869,7 +5869,7 @@
   },
   "anterior-axillary-nodes": {
     "la": "Nodi axillares anteriores nodi pectorales",
-    "fr": "Lymphonoeuds axillaires antérieurs",
+    "fr": "Lymphonœuds axillaires antérieurs",
     "es": "Nodos axilares anteriores",
     "pt": "Nódulos axilares anteriores",
     "it": "Linfonodi ascellari anteriori",
@@ -5878,7 +5878,7 @@
   },
   "posterior-axillary-nodes": {
     "la": "Nodi axillares posteriores nodi subscapulares",
-    "fr": "Lymphonoeuds axillaires postérieurs",
+    "fr": "Lymphonœuds axillaires postérieurs",
     "es": "Nodos axilares posteriores",
     "pt": "Nós axilares posteriores",
     "it": "Linfonodi ascellari posteriori",
@@ -5887,7 +5887,7 @@
   },
   "brachial-nodes": {
     "la": "Nodi brachiales",
-    "fr": "Lymphonoeuds brachiaux",
+    "fr": "Lymphonœuds brachiaux",
     "es": "Nodos braquiales",
     "pt": "Nódulos braquiais",
     "it": "Linfonodi brachiali",
@@ -5896,7 +5896,7 @@
   },
   "cubital-nodes": {
     "la": "Nodi cubitales",
-    "fr": "Lymphonoeuds cubitaux",
+    "fr": "Lymphonœuds cubitaux",
     "es": "Nodos cubitales",
     "pt": "Nódulos cubitais",
     "it": "Linfonodi del gomito",
@@ -5905,7 +5905,7 @@
   },
   "supratrochlear-nodes": {
     "la": "Nodi supratrochleares",
-    "fr": "Lymphonoeuds supratrochléaires",
+    "fr": "Lymphonœuds supratrochléaires",
     "es": "Nodos supratrocleares",
     "pt": "Nódulos supratrocleares",
     "it": "Linfonodi sopratrocleari",
@@ -5914,7 +5914,7 @@
   },
   "infraclavicular-nodes": {
     "la": "Nodi infraclaviculares nodi deltopectorales",
-    "fr": "Lymphonoeuds infraclaviculaires",
+    "fr": "Lymphonœuds infraclaviculaires",
     "es": "Nodos infraclaviculares",
     "pt": "Nódulos infraclaviculares",
     "it": "Linfonodi infraclavicolari",
@@ -5923,7 +5923,7 @@
   },
   "interpectoral-nodes": {
     "la": "Nodi interpectorales",
-    "fr": "Lymphonoeuds interpectoraux",
+    "fr": "Lymphonœuds interpectoraux",
     "es": "Nodos interpectorales",
     "pt": "Nós interpeitorais",
     "it": "Linfonodi interpettorali",
@@ -5932,7 +5932,7 @@
   },
   "superficial-popliteal-nodes": {
     "la": "Nodi poplitei superficiales",
-    "fr": "Lymphonoeuds poplités superficiels",
+    "fr": "Lymphonœuds poplités superficiels",
     "es": "Nodos poplíteos superficiales",
     "pt": "Nódulos poplíteos superficiais",
     "it": "Linfonodi poplitei superficiali",
@@ -5941,7 +5941,7 @@
   },
   "deep-popliteal-nodes": {
     "la": "Nodi poplitei profundi",
-    "fr": "Lymphonoeuds poplités profonds",
+    "fr": "Lymphonœuds poplités profonds",
     "es": "Nodos poplíteos profundos",
     "pt": "Nódulos poplíteos profundos",
     "it": "Linfonodi poplitei profondi",
@@ -5950,7 +5950,7 @@
   },
   "superolateral-superficial-inguinal-nodes": {
     "la": "Nodi inguinales superficiales superolaterales",
-    "fr": "Lymphonoeuds inguinaux superficiels supérolatéraux",
+    "fr": "Lymphonœuds inguinaux superficiels supérolatéraux",
     "es": "Nodos inguinales superficiales superlaterales",
     "pt": "Nódulos inguinais superolaterais superolaterais",
     "it": "Linfonodi inguinali superficiali supero-laterali",
@@ -5959,7 +5959,7 @@
   },
   "superomedial-superficial-inguinal-nodes": {
     "la": "Nodi inguinales superficiales superomediales",
-    "fr": "Lymphonoeuds inguinaux superficiels supéromédiaux",
+    "fr": "Lymphonœuds inguinaux superficiels supéromédiaux",
     "es": "Nodos inguinales superficiales superomediales",
     "pt": "Nódulos inguinais superomediais superficiais",
     "it": "Linfonodi inguinali superficiali supero-mediali",
@@ -5968,7 +5968,7 @@
   },
   "inferior-superficial-inguinal-nodes": {
     "la": "Nodi inguinales superficiales inferiores",
-    "fr": "Lymphonoeuds inguinaux superficiels inférieurs",
+    "fr": "Lymphonœuds inguinaux superficiels inférieurs",
     "es": "Nodos inguinales superficiales inferiores",
     "pt": "Nódulos inguinais superficiais inferiores",
     "it": "Linfonodi inguinali superficiali inferiori",
@@ -5977,7 +5977,7 @@
   },
   "medial-external-iliac-nodes": {
     "la": "Nodi iliaci externi mediales",
-    "fr": "Lymphonoeuds iliaques externes médiaux",
+    "fr": "Lymphonœuds iliaques externes médiaux",
     "es": "Nodos iliacos externos mediales",
     "pt": "Nódulos ilíacos externos mediais",
     "it": "Linfonodi iliaci esterni mediali",
@@ -5986,7 +5986,7 @@
   },
   "intermediate-external-iliac-nodes": {
     "la": "Nodi iliaci externi intermedii",
-    "fr": "Lymphonoeuds iliaques externes intermédiaires",
+    "fr": "Lymphonœuds iliaques externes intermédiaires",
     "es": "Nodos ilíacos externos intermedios",
     "pt": "Nódulos ilíacos externos intermediários",
     "it": "Linfonodi iliaci esterni intermedi",
@@ -5995,7 +5995,7 @@
   },
   "obturator-nodes": {
     "la": "Nodi obturatorii",
-    "fr": "Lymphonoeuds obturateurs",
+    "fr": "Lymphonœuds obturateurs",
     "es": "Nodos obturadores",
     "pt": "Nós obturadores",
     "it": "Linfonodi otturatori",
@@ -6004,7 +6004,7 @@
   },
   "inferior-epigastric-nodes": {
     "la": "Nodi epigastrici inferiores",
-    "fr": "Lymphonoeuds épigastriques inférieurs",
+    "fr": "Lymphonœuds épigastriques inférieurs",
     "es": "Nodos epigástricos inferiores",
     "pt": "Nódulos epigástricos inferiores",
     "it": "Linfonodi epigastrici inferiori",
@@ -6013,7 +6013,7 @@
   },
   "superior-gluteal-nodes": {
     "la": "Nodi glutei superiores",
-    "fr": "Lymphonoeuds glutéaux supérieurs",
+    "fr": "Lymphonœuds glutéaux supérieurs",
     "es": "Nodos glúteos superiores",
     "pt": "Nódulos glúteos superiores",
     "it": "Linfonodi glutei superiori",
@@ -6022,7 +6022,7 @@
   },
   "inferior-gluteal-nodes": {
     "la": "Nodi glutei inferiores",
-    "fr": "Lymphonoeuds glutéaux inférieurs",
+    "fr": "Lymphonœuds glutéaux inférieurs",
     "es": "Nodos glúteos inferiores",
     "pt": "Gânglios glúteos inferiores",
     "it": "Linfonodi glutei inferiori",
@@ -6031,7 +6031,7 @@
   },
   "lateral-sacral-nodes": {
     "la": "Nodi sacrales latérales",
-    "fr": "Lymphonoeuds sacraux latéraux",
+    "fr": "Lymphonœuds sacraux latéraux",
     "es": "Nodos sacros laterales",
     "pt": "Nódulos sacrais laterais",
     "it": "Linfonodi sacrali laterali",
@@ -6040,7 +6040,7 @@
   },
   "median-sacral-nodes": {
     "la": "Nodi sacrales mediani",
-    "fr": "Lymphonoeuds sacraux médians",
+    "fr": "Lymphonœuds sacraux médians",
     "es": "Nodos sacros medianos",
     "pt": "Nodi promontorii",
     "it": "Linfonodi del promontorio",
@@ -6049,7 +6049,7 @@
   },
   "lateral-vesical-nodes": {
     "la": "Nodi vesicales latérales",
-    "fr": "Lymphonoeuds vésicaux latéraux",
+    "fr": "Lymphonœuds vésicaux latéraux",
     "es": "Nodos vesicales laterales",
     "pt": "Nódulos vesicais laterais",
     "it": "Linfonodi vescicali laterali",
@@ -6058,7 +6058,7 @@
   },
   "prevesical-nodes": {
     "la": "Nodi prevesicales",
-    "fr": "Lymphonoeuds prévésicaux",
+    "fr": "Lymphonœuds prévésicaux",
     "es": "Nodos praevesicales",
     "pt": "Nodi praevesicales",
     "it": "Linfonodi prevescicali",
@@ -6067,7 +6067,7 @@
   },
   "postvesical-nodes": {
     "la": "Nodi postvesicales",
-    "fr": "Lymphonoeuds rétrovésicaux",
+    "fr": "Lymphonœuds rétrovésicaux",
     "es": "Nodos retrovesicales",
     "pt": "Nodi retrovesicales",
     "it": "Linfonodi retrovescicali",
@@ -6076,7 +6076,7 @@
   },
   "pararectal-nodes": {
     "la": "Nodi pararectales",
-    "fr": "Lymphonoeuds anorectaux",
+    "fr": "Lymphonœuds anorectaux",
     "es": "Nodos anorrectales",
     "pt": "Nódulos anorretais",
     "it": "Linfonodi pararettali",
@@ -6085,7 +6085,7 @@
   },
   "medial-common-iliac-nodes": {
     "la": "Nodi iliaci communes mediales",
-    "fr": "Lymphonoeuds iliaques communs médiaux",
+    "fr": "Lymphonœuds iliaques communs médiaux",
     "es": "Nodos ilíacos comunes mediales",
     "pt": "Nódulos ilíacos comuns mediais",
     "it": "Linfonodi iliaci comuni mediali",
@@ -6094,7 +6094,7 @@
   },
   "lateral-common-iliac-nodes": {
     "la": "Nodi iliaci communes latérales",
-    "fr": "Lymphonoeuds iliaques communs latéraux",
+    "fr": "Lymphonœuds iliaques communs latéraux",
     "es": "Nodos ilíacos comunes laterales",
     "pt": "Nódulos ilíacos comuns laterais",
     "it": "Linfonodi iliaci comuni laterali",
@@ -6103,7 +6103,7 @@
   },
   "intermediate-common-iliac-nodes": {
     "la": "Nodi iliaci communes intermedii",
-    "fr": "Lymphonoeuds iliaques communs intermédiaires",
+    "fr": "Lymphonœuds iliaques communs intermédiaires",
     "es": "Nodos ilíacos comunes intermedios",
     "pt": "Nódulos ilíacos comuns intermediários",
     "it": "Linfonodi iliaci comuni intermedi",
@@ -6112,7 +6112,7 @@
   },
   "subaortic-nodes": {
     "la": "Nodi subaortici",
-    "fr": "Lymphonoeuds subaortiques",
+    "fr": "Lymphonœuds subaortiques",
     "es": "Nodos subaórticos",
     "pt": "Nódulos subaórticos",
     "it": "Linfonodi sottoaortici",
@@ -6121,7 +6121,7 @@
   },
   "lateral-aortic-nodes": {
     "la": "Nodi aortici latérales",
-    "fr": "Lymphonoeuds aortiques latéraux",
+    "fr": "Lymphonœuds aortiques latéraux",
     "es": "Nodos aórticos laterales",
     "pt": "Nódulos aórticos laterais",
     "it": "Linfonodi para-aortici",
@@ -6130,7 +6130,7 @@
   },
   "pre-aortic-nodes": {
     "la": "Nodi preaortici",
-    "fr": "Lymphonoeuds pré-aortiques",
+    "fr": "Lymphonœuds pré-aortiques",
     "es": "Nodi prae-aortici",
     "pt": "Nodi prae-aortici",
     "it": "Linfonodi preaortici",
@@ -6139,7 +6139,7 @@
   },
   "retro-aortic-nodes": {
     "la": "Nodi retroaortici",
-    "fr": "Lymphonoeuds rétro-aortiques",
+    "fr": "Lymphonœuds rétro-aortiques",
     "es": "Nodi postaortici",
     "pt": "Nodi postaortici",
     "it": "Linfonodi retroaortici",
@@ -6148,7 +6148,7 @@
   },
   "lateral-caval-nodes": {
     "la": "Nodi cavales latérales",
-    "fr": "Lymphonoeuds caves latéraux",
+    "fr": "Lymphonœuds caves latéraux",
     "es": "Nodos cavales laterales",
     "pt": "Nódulos cava laterais",
     "it": "Linfonodi paracavali",
@@ -6157,7 +6157,7 @@
   },
   "precaval-nodes": {
     "la": "Nodi precavales",
-    "fr": "Lymphonoeuds précaves",
+    "fr": "Lymphonœuds précaves",
     "es": "Nodos praecavales",
     "pt": "Nodi praecavales",
     "it": "Linfonodi precavali",
@@ -6166,7 +6166,7 @@
   },
   "retrocaval-nodes": {
     "la": "Nodi retrocavales",
-    "fr": "Lymphonoeuds rétrocaves",
+    "fr": "Lymphonœuds rétrocaves",
     "es": "Nodos postcavales",
     "pt": "Nodi postcavales",
     "it": "Linfonodi retrocavali",
@@ -6175,7 +6175,7 @@
   },
   "intermediate-lumbar-nodes": {
     "la": "Nodi lumbales intermedii",
-    "fr": "Lymphonoeuds lombaux intermédiaires",
+    "fr": "Lymphonœuds lombaux intermédiaires",
     "es": "Nodos lumbares intermedios",
     "pt": "Nódulos lombares intermediários",
     "it": "Linfonodi lombari intermedi",
@@ -6184,7 +6184,7 @@
   },
   "coeliac-nodes": {
     "la": "Nodi coeliaci",
-    "fr": "Lymphonoeuds coeliaques",
+    "fr": "Lymphonœuds cœliaques",
     "es": "Nodos celiacos",
     "pt": "Nódulos celíacos",
     "it": "Linfonodi celiaci",
@@ -6193,7 +6193,7 @@
   },
   "right-gastric-nodes": {
     "la": "Nodi gastrici dextri caudales",
-    "fr": "Lymphonoeuds gastriques droits",
+    "fr": "Lymphonœuds gastriques droits",
     "es": "Nodos gástricos derechos",
     "pt": "Nódulos gástricos direitos",
     "it": "Linfonodi gastrici destri",
@@ -6202,7 +6202,7 @@
   },
   "right-gastro-omental-nodes": {
     "la": "Nodi gastroomentales dextri",
-    "fr": "Lymphonoeuds gastro-omentaux droits",
+    "fr": "Lymphonœuds gastro-omentaux droits",
     "es": "Nodos gastro-omentales derechos",
     "pt": "Nódulos gastro-omentais direitos",
     "it": "Linfonodi gastroepiploici destri",
@@ -6211,7 +6211,7 @@
   },
   "cystic-node": {
     "la": "Nodus cysticus",
-    "fr": "Lymphonoeud cystique",
+    "fr": "Lymphonœud cystique",
     "es": "Nodo quístico",
     "pt": "Nó cístico",
     "it": "Linfonodo cistico",
@@ -6220,7 +6220,7 @@
   },
   "splenic-nodes": {
     "la": "Nodi splenici",
-    "fr": "Lymphonoeuds spléniques",
+    "fr": "Lymphonœuds spléniques",
     "es": "Nodos lienales",
     "pt": "Nodi lienales",
     "it": "Linfonodi splenici",
@@ -6229,7 +6229,7 @@
   },
   "superior-pancreatic-nodes": {
     "la": "Nodi pancreatici superiores",
-    "fr": "Lymphonoeuds pancréatiques supérieurs",
+    "fr": "Lymphonœuds pancréatiques supérieurs",
     "es": "Nodos pancreáticos superiores",
     "pt": "Nódulos pancreáticos superiores",
     "it": "Linfonodi pancreatici superiori",
@@ -6238,7 +6238,7 @@
   },
   "inferior-pancreatic-nodes": {
     "la": "Nodi pancreatici inferiores",
-    "fr": "Lymphonoeuds pancréatiques inférieurs",
+    "fr": "Lymphonœuds pancréatiques inférieurs",
     "es": "Nodos pancreáticos inferiores",
     "pt": "Nódulos pancreáticos inferiores",
     "it": "Linfonodi pancreatici inferiori",
@@ -6247,7 +6247,7 @@
   },
   "superior-pancreaticoduodenal-nodes": {
     "la": "Nodi pancreaticoduodenales superiores",
-    "fr": "Lymphonoeuds pancréaticoduodénaux supérieurs",
+    "fr": "Lymphonœuds pancréaticoduodénaux supérieurs",
     "es": "Nodos pancreatoduodenales superiores",
     "pt": "Nódulos pancreaticoduodenais superiores",
     "it": "Linfonodi pancreaticoduodenali superiori",
@@ -6256,7 +6256,7 @@
   },
   "central-superior-mesenteric-nodes": {
     "la": "Nodi mesenterici superiores centrales",
-    "fr": "Lymphonoeuds mésentériques supérieurs centraux",
+    "fr": "Lymphonœuds mésentériques supérieurs centraux",
     "es": "Nodos mesentéricos superiores centrales",
     "pt": "Nódulos mesentéricos centrais superiores",
     "it": "Linfonodi mesenterici superiori centrali",
@@ -6265,7 +6265,7 @@
   },
   "juxta-intestinal-mesenteric-nodes": {
     "la": "Nodi juxtaintestinales",
-    "fr": "Lymphonoeuds mésentériques juxta-intestinaux",
+    "fr": "Lymphonœuds mésentériques juxta-intestinaux",
     "es": "Nodos mesentéricos yuxta-intestinales",
     "pt": "Nódulos mesentéricos justa-intestinais",
     "it": "Linfonodi mesenterici juxtaintestinali",
@@ -6274,7 +6274,7 @@
   },
   "ileocolic-nodes": {
     "la": "Nodi ileocolici",
-    "fr": "Lymphonoeuds iléocoliques",
+    "fr": "Lymphonœuds iléocoliques",
     "es": "Nodos ileocólicos",
     "pt": "Nódulos ileocólicos",
     "it": "Linfonodi ileocolici",
@@ -6283,7 +6283,7 @@
   },
   "precaecal-nodes": {
     "la": "Nodi precaecales",
-    "fr": "Lymphonoeuds précaecaux",
+    "fr": "Lymphonœuds précaecaux",
     "es": "Nodos praecaecales",
     "pt": "Nodi praecaecales",
     "it": "Linfonodi prececali",
@@ -6292,7 +6292,7 @@
   },
   "retrocaecal-nodes": {
     "la": "Nodi retrocaecales",
-    "fr": "Lymphonoeuds rétrocaecaux",
+    "fr": "Lymphonœuds rétrocaecaux",
     "es": "Nodos retrocecales",
     "pt": "Nódulos retrocecais",
     "it": "Linfonodi retrocecali",
@@ -6301,7 +6301,7 @@
   },
   "appendicular-nodes": {
     "la": "Nodi appendiculares",
-    "fr": "Lymphonoeuds appendiculaires",
+    "fr": "Lymphonœuds appendiculaires",
     "es": "Nodos apendiculares",
     "pt": "Nós apendiculares",
     "it": "Linfonodi appendicolari",
@@ -6310,7 +6310,7 @@
   },
   "right-colic-nodes": {
     "la": "Nodi colici dextri",
-    "fr": "Lymphonoeuds coliques droits",
+    "fr": "Lymphonœuds coliques droits",
     "es": "Nodos cólicos derechos",
     "pt": "Nódulos cólicos direitos",
     "it": "Linfonodi colici destri",
@@ -6319,7 +6319,7 @@
   },
   "middle-colic-nodes": {
     "la": "Nodi colici medii",
-    "fr": "Lymphonoeuds coliques moyens",
+    "fr": "Lymphonœuds coliques moyens",
     "es": "Nodos cólicos medios",
     "pt": "Nódulos cólicos médios",
     "it": "Linfonodi colici medi",
@@ -6328,7 +6328,7 @@
   },
   "left-colic-nodes": {
     "la": "Nodi colici sinistri",
-    "fr": "Lymphonoeuds coliques gauches",
+    "fr": "Lymphonœuds coliques gauches",
     "es": "Nodos cólicos izquierdos",
     "pt": "Nódulos cólicos esquerdos",
     "it": "Linfonodi colici sinistri",
@@ -6337,7 +6337,7 @@
   },
   "sigmoid-nodes": {
     "la": "Nodi sigmoidei",
-    "fr": "Lymphonoeuds sigmoïdiens",
+    "fr": "Lymphonœuds sigmoïdiens",
     "es": "Nodos sigmoides",
     "pt": "Nós sigmóides",
     "it": "Linfonodi sigmoidei",
@@ -6346,7 +6346,7 @@
   },
   "superior-diaphragmatic-nodes": {
     "la": "Nodi phrenici superiores",
-    "fr": "Lymphonoeuds diaphragmatiques supérieurs",
+    "fr": "Lymphonœuds diaphragmatiques supérieurs",
     "es": "Nodos diafragmáticos superiores",
     "pt": "Nódulos diafragmáticos superiores",
     "it": "Linfonodi frenici superiori",
@@ -6355,7 +6355,7 @@
   },
   "inferior-diaphragmatic-nodes": {
     "la": "Nodi phrenici inferiores",
-    "fr": "Lymphonoeuds phréniques inférieurs",
+    "fr": "Lymphonœuds phréniques inférieurs",
     "es": "Nodos diafragmáticos inferiores",
     "pt": "Nódulos diafragmáticos inferiores",
     "it": "Linfonodi frenici inferiori",
@@ -6364,7 +6364,7 @@
   },
   "superior-tracheobronchial-nodes": {
     "la": "Nodi tracheobronchiales superiores",
-    "fr": "Lymphonoeuds trachéobronchiques supérieurs",
+    "fr": "Lymphonœuds trachéobronchiques supérieurs",
     "es": "Nodos traqueobronquiales superiores",
     "pt": "Nódulos traqueobrônquicos superiores",
     "it": "Linfonodi tracheobronchiali superiori",
@@ -6373,7 +6373,7 @@
   },
   "inferior-tracheobronchial-nodes": {
     "la": "Nodi tracheobronchiales inferiores",
-    "fr": "Lymphonoeuds trachéobronchiques inférieurs",
+    "fr": "Lymphonœuds trachéobronchiques inférieurs",
     "es": "Nodos traqueobronquiales inferiores",
     "pt": "Nódulos traqueobrônquicos inferiores",
     "it": "Linfonodi tracheobronchiali inferiori",
@@ -6382,7 +6382,7 @@
   },
   "brachiocephalic-nodes": {
     "la": "Nodi brachiocephalici",
-    "fr": "Lymphonoeuds brachiocéphaliques",
+    "fr": "Lymphonœuds brachiocéphaliques",
     "es": "Nodos braquiocefálicos",
     "pt": "Nódulos braquiocefálicos",
     "it": "Linfonodi brachiocefalici",
@@ -6391,7 +6391,7 @@
   },
   "prepericardial-nodes": {
     "la": "Nodi prepericadiaci",
-    "fr": "Lymphonoeuds prépéricardiques",
+    "fr": "Lymphonœuds prépéricardiques",
     "es": "Nodos prepericadiacos",
     "pt": "Nodi praepericadiaci",
     "it": "Linfonodi prepericardici",
@@ -6400,7 +6400,7 @@
   },
   "lateral-pericardial-nodes": {
     "la": "Nodi pericardiaci latérales",
-    "fr": "Lymphonoeuds péricardiques latéraux",
+    "fr": "Lymphonœuds péricardiques latéraux",
     "es": "Nodos pericárdicos laterales",
     "pt": "Nódulos pericárdicos laterais",
     "it": "Linfonodi pericardici laterali",
@@ -6409,7 +6409,7 @@
   },
   "parasternal-nodes": {
     "la": "Nodi parasternales",
-    "fr": "Lymphonoeuds parasternaux",
+    "fr": "Lymphonœuds parasternaux",
     "es": "Nodos para-esternales",
     "pt": "Nódulos paraesternais",
     "it": "Linfonodi parasternali",
@@ -6418,7 +6418,7 @@
   },
   "intercostal-nodes": {
     "la": "Nodi intercostales",
-    "fr": "Lymphonoeuds intercostaux",
+    "fr": "Lymphonœuds intercostaux",
     "es": "Nodos intercostales",
     "pt": "Nós intercostais",
     "it": "Linfonodi intercostali",
@@ -6427,7 +6427,7 @@
   },
   "juxta-oesophageal-nodes": {
     "la": "Nodi juxtaoesophagei",
-    "fr": "Lymphonoeuds juxta-oesophagiens",
+    "fr": "Lymphonœuds juxta-œsophagiens",
     "es": "Nodos yuxta-esofágicos",
     "pt": "Gânglios justa-esofágicos",
     "it": "Linfonodi juxtaesofagei",
@@ -6436,7 +6436,7 @@
   },
   "prevertebral-nodes": {
     "la": "Nodi prevertebrales",
-    "fr": "Lymphonoeuds prévertébraux",
+    "fr": "Lymphonœuds prévertébraux",
     "es": "Nodos prevertebrales",
     "pt": "Nós pré-vertebrais",
     "it": "Linfonodi prevertebrali",
