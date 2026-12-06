@@ -306,3 +306,31 @@ html.avx-st .av-panel[aria-label="Structure details"]{display:none !important}
   header[class*="lg:hidden"] a[aria-label="3D Anatomy home"] span > span { display: none; }
   header[class*="lg:hidden"] select { max-width: 96px; }
 }
+
+
+/* ---------- Phone refinement (UI only) ---------- */
+@media (max-width: 767px) {
+  /* compact header */
+  header.h-14.lg\:hidden { height: 48px; }
+  /* lesson: smaller 3D preview, more room for reading */
+  body[data-av-lesson] main section.shrink-0 { height: 30vh; transition: height .2s ease; }
+  body[data-av-lesson][data-av-3d=off] main section.shrink-0 { height: 0; min-height: 0; overflow: hidden; }
+  body[data-av-lesson][data-av-ctl=off] .av-toolbar-dock,
+  body[data-av-lesson][data-av-ctl=off] .avx-sexl,
+  body[data-av-lesson][data-av-ctl=off] #avsl-ctl { display: none !important; }
+  body[data-av-lesson] main aside.av-panel > div.border-b { position: relative; }
+  body[data-av-lesson] main aside.av-panel > div.border-b h1 { padding-right: 0; }
+  #avl-bar { display: flex !important; gap: 8px; margin-top: 8px; }
+  .avl-tog { min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(143,178,232,.35); background: rgba(10,22,52,.55); color: #cfe0ff; font: 600 12px system-ui, sans-serif; }
+  .avl-tog[aria-pressed=true] { border-color: rgba(0,229,255,.55); color: #fff; }
+  /* Back / Next bar clears the Android gesture area */
+  body[data-av-lesson] main aside.av-panel > div:last-child { padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (max-width: 380px) {
+  header.h-14.lg\:hidden span[aria-hidden=true] { display: none !important; } /* "Terms" label; the select keeps its aria-label */
+}
+
+/* the slide-in menu must sit above the 3D view controls (Animate, label modes) */
+div.fixed.inset-0[role=dialog] { z-index: 100; }
+#avl-bar { display: none; } /* phones only (shown by the rule above) */
+body[data-av-3d=off] [aria-label="3D model credits"] { display: none !important; } /* credits stay in the menu */
