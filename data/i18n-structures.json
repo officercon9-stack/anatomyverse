@@ -6,7 +6,8 @@
     "pt": "Crânio",
     "it": "Cranio",
     "fa": "جمجمه",
-    "en": "Skull"
+    "en": "Skull",
+    "ar": "الجمجمة"
   },
   "vertebral-column": {
     "la": "Columna vertebralis",
@@ -15,7 +16,8 @@
     "pt": "Coluna vertebral",
     "it": "Colonna vertebrale",
     "fa": "ستون مهره‌ها",
-    "en": "Vertebral column"
+    "en": "Vertebral column",
+    "ar": "العمود الفقري"
   },
   "sternum": {
     "la": "Sternum",
@@ -24,7 +26,8 @@
     "pt": "Esterno",
     "it": "Sterno",
     "fa": "جناغ",
-    "en": "Sternum"
+    "en": "Sternum",
+    "ar": "عظم القص"
   },
   "ribs": {
     "la": "Costae",
@@ -33,7 +36,8 @@
     "pt": "Costelas",
     "it": "Coste",
     "fa": "دنده‌ها",
-    "en": "Ribs"
+    "en": "Ribs",
+    "ar": "الأضلاع"
   },
   "clavicle": {
     "la": "Clavicula",
@@ -42,7 +46,8 @@
     "pt": "Clavícula",
     "it": "Clavicola",
     "fa": "ترقوه",
-    "en": "Clavicle"
+    "en": "Clavicle",
+    "ar": "الترقوة"
   },
   "scapula": {
     "la": "Scapula",
@@ -51,7 +56,8 @@
     "pt": "Escápula",
     "it": "Scapola",
     "fa": "کتف (استخوان کتف)",
-    "en": "Scapula"
+    "en": "Scapula",
+    "ar": "لوح الكتف"
   },
   "humerus": {
     "la": "Humerus",
@@ -60,7 +66,8 @@
     "pt": "Úmero",
     "it": "Omero",
     "fa": "استخوان بازو",
-    "en": "Humerus"
+    "en": "Humerus",
+    "ar": "عظم العضد"
   },
   "radius": {
     "la": "Radius",
@@ -69,7 +76,8 @@
     "pt": "Rádio",
     "it": "Radio",
     "fa": "استخوان زند زبرین",
-    "en": "Radius"
+    "en": "Radius",
+    "ar": "الكعبرة"
   },
   "ulna": {
     "la": "Ulna",
@@ -78,7 +86,8 @@
     "pt": "Ulna",
     "it": "Ulna",
     "fa": "استخوان زند زیرین",
-    "en": "Ulna"
+    "en": "Ulna",
+    "ar": "الزند"
   },
   "hip-bone": {
     "la": "Os coxae",
@@ -87,7 +96,8 @@
     "pt": "Osso do quadril",
     "it": "Osso dell'anca",
     "fa": "استخوان لگن",
-    "en": "Hip bone"
+    "en": "Hip bone",
+    "ar": "عظم الورك"
   },
   "femur": {
     "la": "Femur",
@@ -96,7 +106,8 @@
     "pt": "Coxa",
     "it": "Coscia",
     "fa": "استخوان ران",
-    "en": "Femur"
+    "en": "Femur",
+    "ar": "عظم الفخذ"
   },
   "patella": {
     "la": "Patella",
@@ -105,7 +116,8 @@
     "pt": "Patela",
     "it": "Rotula",
     "fa": "کشکک",
-    "en": "Patella"
+    "en": "Patella",
+    "ar": "الرُّضفة"
   },
   "tibia": {
     "la": "Tibia",
@@ -114,7 +126,8 @@
     "pt": "Tíbia",
     "it": "Tibia",
     "fa": "درشت‌نی",
-    "en": "Tibia"
+    "en": "Tibia",
+    "ar": "الظنبوب"
   },
   "fibula": {
     "la": "Fibula",
@@ -123,7 +136,8 @@
     "pt": "Fíbula",
     "it": "Perone",
     "fa": "نازک‌نی",
-    "en": "Fibula"
+    "en": "Fibula",
+    "ar": "الشظية"
   },
   "deltoid": {
     "la": "Musculus deltoideus",
@@ -132,7 +146,8 @@
     "pt": "Músculo deltóide",
     "it": "Muscolo deltoide",
     "fa": "عضله دلتوئید (سه‌گوش)",
-    "en": "Deltoid"
+    "en": "Deltoid",
+    "ar": "العضلة الدالية"
   },
   "biceps-brachii": {
     "la": "Musculus biceps brachii",
@@ -141,7 +156,8 @@
     "pt": "Músculo bíceps braquial",
     "it": "Muscolo bicipite brachiale",
     "fa": "عضله دوسر بازویی",
-    "en": "Biceps brachii"
+    "en": "Biceps brachii",
+    "ar": "العضلة ذات الرأسين العضدية"
   },
   "triceps-brachii": {
     "la": "Musculus triceps brachii",
@@ -150,7 +166,8 @@
     "pt": "Músculo tríceps braquial",
     "it": "Muscolo tricipite brachiale",
     "fa": "عضله سه‌سر بازویی",
-    "en": "Triceps brachii"
+    "en": "Triceps brachii",
+    "ar": "العضلة ثلاثية الرؤوس العضدية"
   },
   "pectoralis-major": {
     "la": "Musculus pectoralis major",
@@ -159,7 +176,8 @@
     "pt": "Músculo peitoral maior",
     "it": "Muscolo grande pettorale",
     "fa": "عضله سینه‌ای بزرگ",
-    "en": "Pectoralis major"
+    "en": "Pectoralis major",
+    "ar": "العضلة الصدرية الكبرى"
   },
   "rectus-abdominis": {
     "la": "Musculus rectus abdominis",
@@ -168,7 +186,8 @@
     "pt": "Músculo reto abdominal",
     "it": "Muscolo retto dell'addome",
     "fa": "عضله راست شکمی",
-    "en": "Rectus abdominis"
+    "en": "Rectus abdominis",
+    "ar": "العضلة المستقيمة البطنية"
   },
   "diaphragm": {
     "la": "Diaphragma",
@@ -177,7 +196,8 @@
     "pt": "Diafragma",
     "it": "Diaframma",
     "fa": "دیافراگم",
-    "en": "Diaphragm"
+    "en": "Diaphragm",
+    "ar": "الحجاب الحاجز"
   },
   "rectus-femoris": {
     "la": "Musculus rectus femoris",
@@ -186,7 +206,8 @@
     "pt": "Músculo reto femoral",
     "it": "Muscolo retto femorale",
     "fa": "عضله راست رانی",
-    "en": "Rectus femoris"
+    "en": "Rectus femoris",
+    "ar": "العضلة المستقيمة الفخذية"
   },
   "gastrocnemius": {
     "la": "Musculus gastrocnemius",
@@ -195,7 +216,8 @@
     "pt": "Músculo gastrocnêmio",
     "it": "Muscolo gastrocnemio",
     "fa": "عضله دوقلوی ساق پا",
-    "en": "Gastrocnemius"
+    "en": "Gastrocnemius",
+    "ar": "العضلة التوأمية"
   },
   "heart": {
     "la": "Cor",
@@ -204,7 +226,8 @@
     "pt": "Coração",
     "it": "Cuore",
     "fa": "قلب",
-    "en": "Heart"
+    "en": "Heart",
+    "ar": "القلب"
   },
   "right-atrium": {
     "la": "Atrium dextrum",
@@ -276,7 +299,8 @@
     "pt": "Tronco pulmonar",
     "it": "Tronco polmonare",
     "fa": "تنه ریوی",
-    "en": "Pulmonary trunk"
+    "en": "Pulmonary trunk",
+    "ar": "الجذع الرئوي"
   },
   "superior-vena-cava": {
     "la": "Vena cava superior",
@@ -285,7 +309,8 @@
     "pt": "Veia cava superior",
     "it": "Vena cava superiore",
     "fa": "ورید اجوف فوقانی",
-    "en": "Superior vena cava"
+    "en": "Superior vena cava",
+    "ar": "الوريد الأجوف العلوي"
   },
   "inferior-vena-cava": {
     "la": "Vena cava inferior",
@@ -294,7 +319,8 @@
     "pt": "Veia cava inferior",
     "it": "Vena cava inferiore",
     "fa": "ورید اجوف تحتانی",
-    "en": "Inferior vena cava"
+    "en": "Inferior vena cava",
+    "ar": "الوريد الأجوف السفلي"
   },
   "common-carotid-artery": {
     "la": "Carotis communis",
@@ -303,7 +329,8 @@
     "pt": "Artéria carótida comum",
     "it": "Arteria carotide comune",
     "fa": "شریان کاروتید مشترک",
-    "en": "Common carotid artery"
+    "en": "Common carotid artery",
+    "ar": "الشريان السباتي المشترك"
   },
   "brachial-artery": {
     "la": "Arteria brachialis",
@@ -339,7 +366,8 @@
     "pt": "Encéfalo",
     "it": "Encefalo",
     "fa": "مغز",
-    "en": "Brain"
+    "en": "Brain",
+    "ar": "الدماغ"
   },
   "cerebrum": {
     "la": "Cerebrum",
@@ -348,7 +376,8 @@
     "pt": "Cérebro",
     "it": "Cervello",
     "fa": "مخ",
-    "en": "Cerebrum"
+    "en": "Cerebrum",
+    "ar": "المخ"
   },
   "cerebellum": {
     "la": "Cerebellum",
@@ -357,7 +386,8 @@
     "pt": "Cerebelo",
     "it": "Cervelletto",
     "fa": "مخچه",
-    "en": "Cerebellum"
+    "en": "Cerebellum",
+    "ar": "المخيخ"
   },
   "brainstem": {
     "la": "Trucus encephali",
@@ -366,7 +396,8 @@
     "pt": "Tronco cerebral",
     "it": "Tronco encefalico",
     "fa": "ساقه مغز",
-    "en": "Brainstem"
+    "en": "Brainstem",
+    "ar": "جذع الدماغ"
   },
   "spinal-cord": {
     "la": "Medulla spinalis",
@@ -375,7 +406,8 @@
     "pt": "Medula espinhal",
     "it": "Midollo spinale",
     "fa": "نخاع",
-    "en": "Spinal cord"
+    "en": "Spinal cord",
+    "ar": "النخاع الشوكي"
   },
   "brachial-plexus": {
     "la": "Plexus brachialis",
@@ -465,7 +497,8 @@
     "pt": "Cavidade nasal",
     "it": "Cavità nasale",
     "fa": "حفره بینی",
-    "en": "Nasal cavity"
+    "en": "Nasal cavity",
+    "ar": "التجويف الأنفي"
   },
   "pharynx": {
     "la": "Pharynx",
@@ -474,7 +507,8 @@
     "pt": "Faringe",
     "it": "Faringe",
     "fa": "حلق",
-    "en": "Pharynx"
+    "en": "Pharynx",
+    "ar": "البلعوم"
   },
   "larynx": {
     "la": "Larynx",
@@ -483,7 +517,8 @@
     "pt": "Laringe",
     "it": "Laringe",
     "fa": "حنجره",
-    "en": "Larynx"
+    "en": "Larynx",
+    "ar": "الحنجرة"
   },
   "trachea": {
     "la": "Trachea",
@@ -492,7 +527,8 @@
     "pt": "Traquéia",
     "it": "Trachea",
     "fa": "نای",
-    "en": "Trachea"
+    "en": "Trachea",
+    "ar": "الرغامى"
   },
   "right-main-bronchus": {
     "la": "Bronchus principalis dexter",
@@ -537,7 +573,8 @@
     "pt": "Pleura",
     "it": "Pleura",
     "fa": "جنب (پلور)",
-    "en": "Pleura"
+    "en": "Pleura",
+    "ar": "غشاء الجنب"
   },
   "oral-cavity": {
     "la": "Cavitas oris",
@@ -546,7 +583,8 @@
     "pt": "Cavidade oral",
     "it": "Cavità orale",
     "fa": "حفره دهان",
-    "en": "Oral cavity"
+    "en": "Oral cavity",
+    "ar": "التجويف الفموي"
   },
   "oesophagus": {
     "la": "Oesophagus",
@@ -555,7 +593,8 @@
     "pt": "Esôfago",
     "it": "Esofago",
     "fa": "مری",
-    "en": "Oesophagus"
+    "en": "Oesophagus",
+    "ar": "المريء"
   },
   "stomach": {
     "la": "Gaster",
@@ -564,7 +603,8 @@
     "pt": "Estômago",
     "it": "Stomaco",
     "fa": "معده",
-    "en": "Stomach"
+    "en": "Stomach",
+    "ar": "المعدة"
   },
   "liver": {
     "la": "Hepar",
@@ -573,7 +613,8 @@
     "pt": "Fígado",
     "it": "Fegato",
     "fa": "کبد",
-    "en": "Liver"
+    "en": "Liver",
+    "ar": "الكبد"
   },
   "gallbladder": {
     "la": "Vesica biliaris",
@@ -582,7 +623,8 @@
     "pt": "Vesícula biliar",
     "it": "Cistifellea",
     "fa": "کیسه صفرا",
-    "en": "Gallbladder"
+    "en": "Gallbladder",
+    "ar": "المرارة"
   },
   "pancreas": {
     "la": "Pancreas",
@@ -591,7 +633,8 @@
     "pt": "Pâncreas",
     "it": "Pancreas",
     "fa": "لوزالمعده (پانکراس)",
-    "en": "Pancreas"
+    "en": "Pancreas",
+    "ar": "البنكرياس"
   },
   "small-intestine": {
     "la": "Intestinum tenue",
@@ -600,7 +643,8 @@
     "pt": "Intestino delgado",
     "it": "Intestino tenue",
     "fa": "روده باریک",
-    "en": "Small intestine"
+    "en": "Small intestine",
+    "ar": "الأمعاء الدقيقة"
   },
   "large-intestine": {
     "la": "Intestinum crassum",
@@ -609,7 +653,8 @@
     "pt": "Intestino grosso",
     "it": "Intestino crasso",
     "fa": "روده بزرگ",
-    "en": "Large intestine"
+    "en": "Large intestine",
+    "ar": "الأمعاء الغليظة"
   },
   "rectum": {
     "la": "Rectum",
@@ -618,7 +663,8 @@
     "pt": "Reto",
     "it": "Retto",
     "fa": "راست‌روده",
-    "en": "Rectum"
+    "en": "Rectum",
+    "ar": "المستقيم"
   },
   "kidney": {
     "la": "Ren",
@@ -627,7 +673,8 @@
     "pt": "Rim",
     "it": "Rene",
     "fa": "کلیه",
-    "en": "Kidney"
+    "en": "Kidney",
+    "ar": "الكلية"
   },
   "ureter": {
     "la": "Ureter",
@@ -636,7 +683,8 @@
     "pt": "Ureter",
     "it": "Uretere",
     "fa": "حالب",
-    "en": "Ureter"
+    "en": "Ureter",
+    "ar": "الحالب"
   },
   "urinary-bladder": {
     "la": "Vesica urinaria",
@@ -645,7 +693,8 @@
     "pt": "Bexiga urinária",
     "it": "Vescica urinaria",
     "fa": "مثانه",
-    "en": "Urinary bladder"
+    "en": "Urinary bladder",
+    "ar": "المثانة البولية"
   },
   "urethra": {
     "la": "Urethra",
@@ -654,7 +703,8 @@
     "pt": "Uretra",
     "it": "Uretra",
     "fa": "مجرای ادرار",
-    "en": "Urethra"
+    "en": "Urethra",
+    "ar": "الإحليل"
   },
   "frontal-bone": {
     "la": "Os frontale",
@@ -663,7 +713,8 @@
     "pt": "Osso frontal",
     "it": "Osso frontale",
     "fa": "استخوان پیشانی",
-    "en": "Frontal bone"
+    "en": "Frontal bone",
+    "ar": "العظم الجبهي"
   },
   "parietal-bone": {
     "la": "Os parietale",
@@ -672,7 +723,8 @@
     "pt": "Osso parietal",
     "it": "Osso parietale",
     "fa": "استخوان آهیانه",
-    "en": "Parietal bone"
+    "en": "Parietal bone",
+    "ar": "العظم الجداري"
   },
   "temporal-bone": {
     "la": "Os temporale",
@@ -681,7 +733,8 @@
     "pt": "Osso temporal",
     "it": "Osso temporale",
     "fa": "استخوان گیجگاهی",
-    "en": "Temporal bone"
+    "en": "Temporal bone",
+    "ar": "العظم الصدغي"
   },
   "occipital-bone": {
     "la": "Os occipitale",
@@ -690,7 +743,8 @@
     "pt": "Osso occipital",
     "it": "Osso occipitale",
     "fa": "استخوان پس‌سری",
-    "en": "Occipital bone"
+    "en": "Occipital bone",
+    "ar": "العظم القذالي"
   },
   "sphenoid-bone": {
     "la": "Os sphenoideum",
@@ -699,7 +753,8 @@
     "pt": "Osso esfenóide",
     "it": "Sfenoide",
     "fa": "استخوان پروانه‌ای",
-    "en": "Sphenoid bone"
+    "en": "Sphenoid bone",
+    "ar": "العظم الوتدي"
   },
   "ethmoid-bone": {
     "la": "Os ethmoideum",
@@ -708,7 +763,8 @@
     "pt": "Osso etmóide",
     "it": "Osso etmoide",
     "fa": "استخوان غربالی",
-    "en": "Ethmoid bone"
+    "en": "Ethmoid bone",
+    "ar": "العظم الغربالي"
   },
   "maxilla": {
     "la": "Maxilla",
@@ -717,7 +773,8 @@
     "pt": "Osso maxilar",
     "it": "Mascella",
     "fa": "استخوان فک بالا",
-    "en": "Maxilla"
+    "en": "Maxilla",
+    "ar": "الفك العلوي"
   },
   "zygomatic-bone": {
     "la": "Os zygomaticum",
@@ -726,7 +783,8 @@
     "pt": "Osso zigomático",
     "it": "Osso zigomatico",
     "fa": "استخوان گونه",
-    "en": "Zygomatic bone"
+    "en": "Zygomatic bone",
+    "ar": "العظم الوجني"
   },
   "nasal-bone": {
     "la": "Os nasale",
@@ -735,7 +793,8 @@
     "pt": "Osso nasal",
     "it": "Osso nasale",
     "fa": "استخوان بینی",
-    "en": "Nasal bone"
+    "en": "Nasal bone",
+    "ar": "العظم الأنفي"
   },
   "lacrimal-bone": {
     "la": "Os lacrimale",
@@ -744,7 +803,8 @@
     "pt": "Osso lacrimal",
     "it": "Osso lacrimale",
     "fa": "استخوان اشکی",
-    "en": "Lacrimal bone"
+    "en": "Lacrimal bone",
+    "ar": "العظم الدمعي"
   },
   "palatine-bone": {
     "la": "Os palatinum",
@@ -753,7 +813,8 @@
     "pt": "Osso palatino",
     "it": "Osso palatino",
     "fa": "استخوان کامی",
-    "en": "Palatine bone"
+    "en": "Palatine bone",
+    "ar": "العظم الحنكي"
   },
   "vomer": {
     "la": "Vomer",
@@ -762,7 +823,8 @@
     "pt": "Vômer",
     "it": "Vomere",
     "fa": "استخوان خیش",
-    "en": "Vomer"
+    "en": "Vomer",
+    "ar": "عظم المِحراث"
   },
   "inferior-nasal-concha": {
     "la": "Concha nasalis inferior",
@@ -780,7 +842,8 @@
     "pt": "Osso hióide",
     "it": "Osso ioide",
     "fa": "استخوان لامی",
-    "en": "Hyoid bone"
+    "en": "Hyoid bone",
+    "ar": "العظم اللامي"
   },
   "mandible": {
     "la": "Mandibula",
@@ -789,7 +852,8 @@
     "pt": "Mandíbula",
     "it": "Mandibola",
     "fa": "استخوان فک پایین",
-    "en": "Mandible"
+    "en": "Mandible",
+    "ar": "الفك السفلي"
   },
   "canine": {
     "la": "Dens caninus",
@@ -798,7 +862,8 @@
     "pt": "Dente canino",
     "it": "Dente canino",
     "fa": "دندان نیش",
-    "en": "Canine"
+    "en": "Canine",
+    "ar": "الناب"
   },
   "frontal-sinus": {
     "la": "Sinus frontalis",
@@ -807,7 +872,8 @@
     "pt": "Seio frontal",
     "it": "Seno frontale",
     "fa": "سینوس پیشانی",
-    "en": "Frontal sinus"
+    "en": "Frontal sinus",
+    "ar": "الجيب الجبهي"
   },
   "tmj-articular-disc": {
     "la": "Discus articularis",
@@ -816,7 +882,8 @@
     "pt": "Disco articular",
     "it": "Disco articolare",
     "fa": "گردک مفصلی",
-    "en": "Temporomandibular joint — articular disc"
+    "en": "Temporomandibular joint — articular disc",
+    "ar": "القرص المفصلي للمفصل الصدغي الفكي"
   },
   "tmj-articular-capsule": {
     "la": "Capsula articularis",
@@ -825,7 +892,8 @@
     "pt": "Cápsula articular",
     "it": "Capsula articolare",
     "fa": "پوشش مفصل",
-    "en": "Temporomandibular joint — articular capsule"
+    "en": "Temporomandibular joint — articular capsule",
+    "ar": "المحفظة المفصلية للمفصل الصدغي الفكي"
   },
   "sclera": {
     "la": "Sclera",
@@ -834,7 +902,8 @@
     "pt": "Esclera",
     "it": "Sclera",
     "fa": "صلبیه",
-    "en": "Sclera"
+    "en": "Sclera",
+    "ar": "الصُّلْبة"
   },
   "cornea": {
     "la": "Cornea",
@@ -843,7 +912,8 @@
     "pt": "Córnea",
     "it": "Cornea",
     "fa": "قرنیه",
-    "en": "Cornea"
+    "en": "Cornea",
+    "ar": "القرنية"
   },
   "iris": {
     "la": "Iris",
@@ -852,7 +922,8 @@
     "pt": "Íris",
     "it": "Iride",
     "fa": "عنبیه",
-    "en": "Iris"
+    "en": "Iris",
+    "ar": "القزحية"
   },
   "pupil": {
     "la": "Pupilla",
@@ -861,7 +932,8 @@
     "pt": "Pupila",
     "it": "Pupilla",
     "fa": "مردمک",
-    "en": "Pupil"
+    "en": "Pupil",
+    "ar": "الحدقة"
   },
   "lens": {
     "la": "Lens",
@@ -870,7 +942,8 @@
     "pt": "Lente",
     "it": "Lente",
     "fa": "عدسی",
-    "en": "Lens"
+    "en": "Lens",
+    "ar": "العدسة"
   },
   "vitreous-body": {
     "la": "Corpus vitreum",
@@ -888,7 +961,8 @@
     "pt": "Retina",
     "it": "Retina",
     "fa": "شبکیه",
-    "en": "Retina"
+    "en": "Retina",
+    "ar": "الشبكية"
   },
   "choroid": {
     "la": "Chorioidea",
@@ -1032,7 +1106,8 @@
     "pt": "Hipófise",
     "it": "Ipofisi",
     "fa": "غده هیپوفیز",
-    "en": "Pituitary gland"
+    "en": "Pituitary gland",
+    "ar": "الغدة النخامية"
   },
   "thyroid-gland": {
     "la": "Glandula thyreoidea",
@@ -1041,7 +1116,8 @@
     "pt": "Glândula tireóide",
     "it": "Ghiandola tiroidea",
     "fa": "غده تیروئید",
-    "en": "Thyroid gland"
+    "en": "Thyroid gland",
+    "ar": "الغدة الدرقية"
   },
   "parathyroid-glands": {
     "la": "Glandulae parathyreoideae",
@@ -1050,7 +1126,8 @@
     "pt": "Glândulas paratireoides",
     "it": "Ghiandole paratiroidi",
     "fa": "غدد پاراتیروئید",
-    "en": "Parathyroid glands"
+    "en": "Parathyroid glands",
+    "ar": "الغدد جارات الدرقية"
   },
   "adrenal-gland": {
     "la": "Glandula suprarenalis",
@@ -1059,7 +1136,8 @@
     "pt": "Glândula suprarrenal",
     "it": "Ghiandola surrenale",
     "fa": "غده فوق‌کلیوی",
-    "en": "Adrenal gland"
+    "en": "Adrenal gland",
+    "ar": "الغدة الكظرية"
   },
   "spleen": {
     "la": "Lien",
@@ -1068,7 +1146,8 @@
     "pt": "Baço",
     "it": "Milza",
     "fa": "طحال",
-    "en": "Spleen"
+    "en": "Spleen",
+    "ar": "الطحال"
   },
   "thymus": {
     "la": "Thymus",
@@ -1086,7 +1165,8 @@
     "pt": "Linfonodos",
     "it": "Linfonodi",
     "fa": "گره‌های لنفاوی",
-    "en": "Lymph nodes"
+    "en": "Lymph nodes",
+    "ar": "العقد اللمفاوية"
   },
   "skin": {
     "la": "Cutis",
@@ -1095,7 +1175,8 @@
     "pt": "Pele",
     "it": "Cute",
     "fa": "پوست",
-    "en": "Skin"
+    "en": "Skin",
+    "ar": "الجلد"
   },
   "epidermis": {
     "la": "Epidermis",
@@ -1122,7 +1203,8 @@
     "pt": "Globo ocular",
     "it": "Bulbo oculare",
     "fa": "چشم",
-    "en": "Eye"
+    "en": "Eye",
+    "ar": "العين"
   },
   "ear": {
     "la": "Auris",
@@ -1131,7 +1213,8 @@
     "pt": "Orelha",
     "it": "Orecchio",
     "fa": "گوش",
-    "en": "Ear"
+    "en": "Ear",
+    "ar": "الأذن"
   },
   "frontal-lobe": {
     "la": "Lobus frontalis",
@@ -1716,7 +1799,8 @@
     "pt": "Músculo trapézio",
     "it": "Muscolo trapezio",
     "fa": "عضله فروهشته",
-    "en": "Trapezius"
+    "en": "Trapezius",
+    "ar": "العضلة شبه المنحرفة"
   },
   "pronator-teres": {
     "la": "Pronator teres",
@@ -1950,7 +2034,8 @@
     "pt": "Músculo glúteo máximo",
     "it": "Muscolo grande gluteo",
     "fa": "عضله سرینی بزرگ",
-    "en": "Gluteus maximus"
+    "en": "Gluteus maximus",
+    "ar": "العضلة الألوية الكبرى"
   },
   "gluteus-medius": {
     "la": "Musculus gluteus medius",
@@ -1959,7 +2044,8 @@
     "pt": "Músculo glúteo médio",
     "it": "Muscolo medio gluteo",
     "fa": "عضله سرینی میانی",
-    "en": "Gluteus medius"
+    "en": "Gluteus medius",
+    "ar": "العضلة الألوية الوسطى"
   },
   "gluteus-minimus": {
     "la": "Musculus gluteus minimus",
@@ -1968,7 +2054,8 @@
     "pt": "Músculo glúteo mínimo",
     "it": "Muscolo piccolo gluteo",
     "fa": "عضله سرینی کوچک",
-    "en": "Gluteus minimus"
+    "en": "Gluteus minimus",
+    "ar": "العضلة الألوية الصغرى"
   },
   "tensor-fasciae-latae": {
     "la": "Tensor fasciae latae",
@@ -2058,7 +2145,8 @@
     "pt": "Músculo sartório",
     "it": "Muscolo sartorio",
     "fa": "عضله دوزنده",
-    "en": "Sartorius"
+    "en": "Sartorius",
+    "ar": "العضلة الخياطية"
   },
   "vastus-lateralis": {
     "la": "Musculus vastus lateralis",
@@ -2166,7 +2254,8 @@
     "pt": "Músculo sóleo",
     "it": "Muscolo soleo",
     "fa": "عضله کفشکی",
-    "en": "Soleus"
+    "en": "Soleus",
+    "ar": "العضلة النعلية"
   },
   "plantaris": {
     "la": "Musculus plantaris",
@@ -2184,7 +2273,8 @@
     "pt": "Tendão calcâneo",
     "it": "Tendine calcaneare",
     "fa": "زردعصب پاشنه",
-    "en": "Calcaneal (Achilles) tendon"
+    "en": "Calcaneal (Achilles) tendon",
+    "ar": "وتر العرقوب (وتر أخيل)"
   },
   "popliteus": {
     "la": "Musculus popliteus",
@@ -2445,7 +2535,8 @@
     "pt": "Músculo esternocleidomastóideo",
     "it": "Muscolo sternocleidomastoideo",
     "fa": "عضله جناقی-ترقوه‌ای-پستانی",
-    "en": "Sternocleidomastoid"
+    "en": "Sternocleidomastoid",
+    "ar": "العضلة القصية الترقوية الخشائية"
   },
   "platysma": {
     "la": "Platysma",
@@ -2490,7 +2581,8 @@
     "pt": "Masseter",
     "it": "Massetere",
     "fa": "عضله جونده",
-    "en": "Masseter"
+    "en": "Masseter",
+    "ar": "العضلة الماضغة"
   },
   "temporalis": {
     "la": "Musculus temporalis",
@@ -2499,7 +2591,8 @@
     "pt": "Músculo temporal",
     "it": "Muscolo temporale",
     "fa": "عضله گیجگاهی",
-    "en": "Temporalis"
+    "en": "Temporalis",
+    "ar": "العضلة الصدغية"
   },
   "medial-pterygoid": {
     "la": "Musculus pterygoideus medialis",
@@ -4749,7 +4842,8 @@
     "pt": "Cauda equina",
     "it": "Cauda equina",
     "fa": "دم اسب",
-    "en": "Cauda equina"
+    "en": "Cauda equina",
+    "ar": "ذيل الفرس"
   },
   "gingiva": {
     "la": "Gingiva",
@@ -4758,7 +4852,8 @@
     "pt": "Gengiva",
     "it": "Gengiva",
     "fa": "لثه",
-    "en": "Gingiva"
+    "en": "Gingiva",
+    "ar": "اللثة"
   },
   "hard-palate": {
     "la": "Palatum durum",
@@ -4767,7 +4862,8 @@
     "pt": "Palato duro",
     "it": "Palato duro",
     "fa": "کام سخت",
-    "en": "Hard palate"
+    "en": "Hard palate",
+    "ar": "الحنك الصلب"
   },
   "soft-palate": {
     "la": "Palatum molle",
@@ -4776,7 +4872,8 @@
     "pt": "Palato mole",
     "it": "Palato molle",
     "fa": "کام نرم",
-    "en": "Soft palate"
+    "en": "Soft palate",
+    "ar": "الحنك الرخو"
   },
   "parotid-gland": {
     "la": "Glandula parotidea",
@@ -4785,7 +4882,8 @@
     "pt": "Glândula parótida",
     "it": "Ghiandola parotide",
     "fa": "دژپیه بناگوشی",
-    "en": "Parotid gland"
+    "en": "Parotid gland",
+    "ar": "الغدة النكفية"
   },
   "submandibular-gland": {
     "la": "Glandula submandibularis",
@@ -4794,7 +4892,8 @@
     "pt": "Glândula submandibular",
     "it": "Ghiandola sottomandibolare",
     "fa": "دژپیه زیر آرواره ی تحتانی",
-    "en": "Submandibular gland"
+    "en": "Submandibular gland",
+    "ar": "الغدة تحت الفك السفلي"
   },
   "sublingual-gland": {
     "la": "Glandula sublingualis",
@@ -4803,7 +4902,8 @@
     "pt": "Glândula sublingual",
     "it": "Ghiandola sottolinguale",
     "fa": "دژپیه زیر زبانی",
-    "en": "Sublingual gland"
+    "en": "Sublingual gland",
+    "ar": "الغدة تحت اللسان"
   },
   "male-urethra": {
     "la": "Urethra masculina",
@@ -4812,7 +4912,8 @@
     "pt": "Uretra masculina",
     "it": "Uretra maschile",
     "fa": "مجرای ادرار مردانه",
-    "en": "Male urethra"
+    "en": "Male urethra",
+    "ar": "الإحليل الذكري"
   },
   "testis": {
     "la": "Testis",
@@ -4821,7 +4922,8 @@
     "pt": "Testis",
     "it": "Testicolo",
     "fa": "بیضه",
-    "en": "Testis"
+    "en": "Testis",
+    "ar": "الخصية"
   },
   "epididymis": {
     "la": "Epididymis",
@@ -4830,7 +4932,8 @@
     "pt": "Epidídimo",
     "it": "Epididimo",
     "fa": "اپیدیدیم",
-    "en": "Epididymis"
+    "en": "Epididymis",
+    "ar": "البربخ"
   },
   "spermatic-cord": {
     "la": "Funiculus spermaticus",
@@ -4839,7 +4942,8 @@
     "pt": "Cordão espermático",
     "it": "Funicolo spermatico",
     "fa": "طناب اسپرماتیک",
-    "en": "Spermatic cord"
+    "en": "Spermatic cord",
+    "ar": "الحبل المنوي"
   },
   "scrotum": {
     "la": "Scrotum",
@@ -4848,7 +4952,8 @@
     "pt": "Escroto",
     "it": "Scroto",
     "fa": "کیسه بیضه",
-    "en": "Scrotum"
+    "en": "Scrotum",
+    "ar": "كيس الصفن"
   },
   "uterine-tube": {
     "la": "Tuba uterina",
@@ -4857,7 +4962,8 @@
     "pt": "Tubo uterino",
     "it": "Tube di Falloppio",
     "fa": "لوله رحمی (لوله فالوپ)",
-    "en": "Uterine tube"
+    "en": "Uterine tube",
+    "ar": "البوق الرحمي"
   },
   "vagina": {
     "la": "Vagina",
@@ -4866,7 +4972,8 @@
     "pt": "Vagina",
     "it": "Vagina",
     "fa": "واژن",
-    "en": "Vagina"
+    "en": "Vagina",
+    "ar": "المهبل"
   },
   "common-carotid-artery-left": {
     "la": "Carotis communis sinistra",
@@ -4875,7 +4982,8 @@
     "pt": "Artéria carótida comum esquerda",
     "it": "Arteria carotide comune sinistra",
     "fa": "شریان خواب هموند چپ",
-    "en": "Left common carotid artery"
+    "en": "Left common carotid artery",
+    "ar": "الشريان السباتي المشترك الأيسر"
   },
   "common-carotid-artery-right": {
     "la": "Carotis communis dextra",
@@ -4884,7 +4992,8 @@
     "pt": "Artéria carótida comum direita",
     "it": "Arteria carotide comune destra",
     "fa": "شریان خواب هموندی",
-    "en": "Right common carotid artery"
+    "en": "Right common carotid artery",
+    "ar": "الشريان السباتي المشترك الأيمن"
   },
   "subclavian-artery-left": {
     "la": "Arteria subclavia sinistra",
@@ -4938,7 +5047,8 @@
     "pt": "Língua",
     "it": "Lingua",
     "fa": "زبان",
-    "en": "Tongue"
+    "en": "Tongue",
+    "ar": "اللسان"
   },
   "vulva": {
     "la": "Vulva",
@@ -4947,7 +5057,8 @@
     "pt": "Vulva",
     "it": "Vulva",
     "fa": "فرج (ولو)",
-    "en": "Vulva"
+    "en": "Vulva",
+    "ar": "الفرج"
   },
   "mons-pubis": {
     "la": "Mons pubis",
@@ -4965,7 +5076,8 @@
     "pt": "Clitóris",
     "it": "Clitoride",
     "fa": "کلیتوریس",
-    "en": "Clitoris"
+    "en": "Clitoris",
+    "ar": "البظر"
   },
   "cochlea": {
     "la": "Cochlea",
@@ -4974,7 +5086,8 @@
     "pt": "Cóclea",
     "it": "Coclea",
     "fa": "حلزون گوش",
-    "en": "Cochlea"
+    "en": "Cochlea",
+    "ar": "القوقعة"
   },
   "cochlear-nerve": {
     "la": "Nervus cochlearis",
@@ -5010,7 +5123,8 @@
     "pt": "Glândula mamária",
     "it": "Ghiandola mammaria",
     "fa": "غده پستانی",
-    "en": "Mammary gland"
+    "en": "Mammary gland",
+    "ar": "الغدة الثديية"
   },
   "prostate": {
     "la": "Prostata",
@@ -5019,7 +5133,8 @@
     "pt": "Próstata",
     "it": "Prostata",
     "fa": "غده پروستات",
-    "en": "Prostate"
+    "en": "Prostate",
+    "ar": "غدة البروستاتا"
   },
   "penis": {
     "la": "Penis",
@@ -5028,7 +5143,8 @@
     "pt": "Pênis",
     "it": "Pene",
     "fa": "آلت تناسلی مردانه",
-    "en": "Penis"
+    "en": "Penis",
+    "ar": "القضيب"
   },
   "glans-penis": {
     "la": "Glans penis",
@@ -5037,7 +5153,8 @@
     "pt": "Glans penis",
     "it": "Glande del pene",
     "fa": "سر آلت تناسلی (گلنس)",
-    "en": "Glans penis"
+    "en": "Glans penis",
+    "ar": "حشفة القضيب"
   },
   "thyroid-cartilage": {
     "la": "Cartilago thyreoidea",
@@ -6333,7 +6450,8 @@
     "pt": "Ovário",
     "it": "Ovaio",
     "fa": "تخمدان",
-    "en": "Ovary"
+    "en": "Ovary",
+    "ar": "المبيض"
   },
   "uterus": {
     "la": "Uterus",
@@ -6342,7 +6460,8 @@
     "pt": "Útero",
     "it": "Utero",
     "fa": "رحم",
-    "en": "Uterus"
+    "en": "Uterus",
+    "ar": "الرحم"
   },
   "external-ear": {
     "la": "Auris externa",
@@ -6351,7 +6470,8 @@
     "pt": "Orelha externa",
     "it": "Orecchio esterno",
     "fa": "گوش خارجی",
-    "en": "External ear"
+    "en": "External ear",
+    "ar": "الأذن الخارجية"
   },
   "nasal-cartilages": {
     "la": "Cartilagines nasi",
@@ -6360,6 +6480,7 @@
     "pt": "Cartilagens nasais",
     "it": "Cartilagini nasali",
     "fa": "غضروف‌های بینی",
-    "en": "Nasal cartilages"
+    "en": "Nasal cartilages",
+    "ar": "غضاريف الأنف"
   }
 }
