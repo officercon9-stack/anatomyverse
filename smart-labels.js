@@ -47,6 +47,15 @@
     '#avsl-idx.min{bottom:auto!important;height:auto!important;width:min(330px,calc(100% - 16px))}',
     '#avsl-idx.min .tools,#avsl-idx.min .bd{display:none}',
     '@media (max-width:767px){#avsl-idx{top:auto;left:8px;right:8px;width:auto;height:52%}#avsl-idx.min{height:auto}#avsl-ctl{left:40px}}',
+    '#avsl-idx.min{width:auto!important;border-radius:999px;top:44px}',
+    '#avsl-idx.min header{border:0;padding:3px 4px 3px 12px;gap:6px}',
+    '#avsl-idx.min header span{font-size:12px;font-weight:600}',
+    '#avsl-idx.min .x{padding:6px 10px;min-height:28px}',
+    'section .avx-sex button{min-height:30px!important;padding:3px 10px!important;font-size:12px!important}',
+    'section .avx-sex{opacity:.92}',
+    '#avsl-ctl{opacity:.92}',
+    '@media (max-width:767px){#avsl-ctl button{padding:6px 9px;min-height:30px}}',
+    '@media (max-height:520px){#avsl-ctl{top:4px}#avsl-idx{top:38px}}',
     '@media (prefers-reduced-motion:reduce){#avsl .lb{transition:none}}'
   ].join('\n');
   document.head.appendChild(css);
@@ -439,7 +448,7 @@
     var sel = el('select', { id: 'avsl-sys', 'aria-label': 'Filter by system' }, [el('option', { value: '', text: 'All systems' })].concat(Object.keys(systems).sort().map(function (s) { return el('option', { value: s, text: s.replace(/-/g, ' ').replace(/^./, function (c) { return c.toUpperCase(); }) }); })));
     var tools = el('div', { class: 'tools' }, [q, sel]);
     var bd = el('div', { class: 'bd' });
-    var hd = el('header', {}, [el('span', { text: 'Anatomical index' }), el('button', { type: 'button', class: 'x', id: 'avsl-min', text: 'Collapse', on: { click: function () { var m = idx.classList.toggle('min'); this.textContent = m ? 'Expand' : 'Collapse'; } } })]);
+    var hd = el('header', {}, [el('span', { text: 'Index' }), el('button', { type: 'button', class: 'x', id: 'avsl-min', text: 'Hide', 'aria-label': 'Collapse or expand the index', on: { click: function () { var m = idx.classList.toggle('min'); this.textContent = m ? 'Open' : 'Hide'; } } })]);
     idx = el('div', { id: 'avsl-idx', role: 'region', 'aria-label': 'Anatomical index' }, [hd, tools, bd]);
     isolate(idx); host.appendChild(idx);
     function match(r, t) { return !t || (r.name || '').toLowerCase().indexOf(t) >= 0 || (r.latinName || '').toLowerCase().indexOf(t) >= 0 || (r.synonyms || []).join(' ').toLowerCase().indexOf(t) >= 0 || r.id.indexOf(t.replace(/\s+/g, '-')) >= 0; }
@@ -451,7 +460,7 @@
         var S = ST(); if (!S) return;
         var kids = hasMesh[r.id] ? [] : ['-right', '-left'].map(function (x) { return r.id + x; }).filter(function (k) { return hasMesh[k]; });
         try { S.focusStructure(kids.length ? kids[0] : r.id); if (kids.length > 1) S.frame(kids); } catch (e) { S.select(r.id); }
-        if (window.matchMedia('(max-width:767px)').matches) { idx.classList.add('min'); var mb = idx.querySelector('#avsl-min'); if (mb) mb.textContent = 'Expand'; }
+        if (window.matchMedia('(max-width:767px)').matches) { idx.classList.add('min'); var mb = idx.querySelector('#avsl-min'); if (mb) mb.textContent = 'Open'; }
       });
       return b;
     }
