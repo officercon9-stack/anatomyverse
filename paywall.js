@@ -62,28 +62,47 @@
     if (unlocked) return;
     if (!root) { root = buildWall(); document.body.appendChild(root); }
     root.style.display = 'flex'; paintWall();
-    if (chip) chip.style.display = 'none';
   }
   function hideAll() {
     if (root) root.style.display = 'none';
+    var mr = document.querySelectorAll('#avpw-menu'); for (var i = 0; i < mr.length; i++) mr[i].remove();
     if (chip) chip.style.display = 'none';
   }
 
-  /* Small dismissible trial chip: tap x to hide it for this session so it never blocks the model. */
-  function paintChip() {
-    if (unlocked || chipHidden) { if (chip) chip.style.display = 'none'; return; }
-    if (!document.body) return;
-    if (!chip) {
-      chip = css(el('div'), 'position:fixed;left:max(34px,env(safe-area-inset-left,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 80px);z-index:2147482000;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 12px;border-radius:999px;background:rgba(7,20,40,.88);border:1px solid rgba(143,178,232,.35);color:#e6edf7;font:12px system-ui,sans-serif');
-      var t = el('span'); t.id = 'avpw-t'; t.onclick = function () { msg = ''; if (root) root.style.display = 'flex'; else { root = buildWall(); document.body.appendChild(root); } paintWall(); var c = css(el('button', '', 'Continue trial'), 'position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:none;border:1px solid #3b5f99;color:#e6edf7;border-radius:999px;padding:10px 18px;font-size:14px'); c.onclick = function () { root.style.display = 'none'; c.remove(); }; root.appendChild(c); };
-      chip.appendChild(t);
-      var x = css(el('button', '', '×'), 'width:24px;height:24px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:15px;line-height:1');
-      x.setAttribute('aria-label', 'Hide'); x.onclick = function () { chipHidden = true; chip.style.display = 'none'; };
-      chip.appendChild(x); document.body.appendChild(chip);
+  /* Trial status lives in the main menu (no floating banner over lessons or the 3D view).
+     The row is added to the menu dialog whenever it opens; tapping it shows the unlock screen with "Continue trial". */
+  function openUnlock() {
+    msg = '';
+    if (root) root.style.display = 'flex'; else { root = buildWall(); document.body.appendChild(root); }
+    paintWall();
+    if (!root.querySelector('#avpw-cont') && remaining() > 0) {
+      var c = css(el('button', '', 'Continue trial'), 'position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:none;border:1px solid #3b5f99;color:#e6edf7;border-radius:999px;padding:10px 18px;font-size:14px;min-height:44px');
+      c.id = 'avpw-cont';
+      c.onclick = function () { root.style.display = 'none'; c.remove(); };
+      root.appendChild(c);
     }
-    chip.style.display = 'flex';
-    chip.querySelector('#avpw-t').textContent = 'Free trial: ' + fmt(remaining()) + ' left · Unlock';
   }
+  function trialText() { return 'Free trial: ' + fmt(remaining()) + ' left'; }
+  function paintChip() {
+    if (unlocked) return;
+    var rows = document.querySelectorAll('#avpw-menu');
+    for (var i = 0; i < rows.length; i++) { var t = rows[i].querySelector('span'); if (t) t.textContent = trialText(); }
+  }
+  function addMenuRow() {
+    if (unlocked || !document.body) return;
+    var dlg = document.querySelector('div[role=dialog] nav, div[role=dialog] .av-nav-link');
+    dlg = dlg && dlg.closest('div[role=dialog]');
+    if (!dlg || dlg.querySelector('#avpw-menu')) return;
+    var foot = dlg.querySelector('.mt-auto');
+    var row = css(el('button', ''), 'display:flex;align-items:center;justify-content:space-between;gap:10px;width:calc(100% - 16px);margin:6px 8px;padding:10px 12px;min-height:44px;border-radius:12px;border:1px solid rgba(143,178,232,.35);background:rgba(7,20,40,.55);color:#e6edf7;font:13px system-ui,sans-serif;text-align:left');
+    row.id = 'avpw-menu'; row.type = 'button';
+    row.appendChild(el('span', '', trialText()));
+    row.appendChild(css(el('span', '', 'Unlock'), 'font-weight:700;color:#7dd3fc'));
+    row.onclick = function () { openUnlock(); };
+    if (foot) foot.insertBefore(row, foot.firstChild); else dlg.appendChild(row);
+    var t = row.querySelector('span'); if (t) t.textContent = trialText();
+  }
+  new MutationObserver(function () { addMenuRow(); }).observe(document.body, { childList: true, subtree: true });
 
   function tick() {
     if (unlocked) { hideAll(); return; }

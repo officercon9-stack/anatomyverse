@@ -6,7 +6,7 @@
   'use strict';
   var KEY = 'av.labelMode';
   var mode = 'clean';
-  try { var m0 = localStorage.getItem(KEY); if (m0 === 'smart' || m0 === 'index' || m0 === 'clean') mode = m0; } catch (e) {}
+  try { var m0 = localStorage.getItem(KEY); if (m0 === 'smart' || m0 === 'clean') mode = m0; /* the Index starts closed on every launch */ } catch (e) {}
 
   var ST = function () { return globalThis.__avStore && globalThis.__avStore.getState && globalThis.__avStore.getState(); };
   var REC = function () { return globalThis.__avRec || {}; };
@@ -46,7 +46,13 @@
     '#avsl-idx .no3d{color:#8aa0c8;font-size:11px;margin-left:6px;font-style:italic}',
     '#avsl-idx.min{bottom:auto!important;height:auto!important;width:min(330px,calc(100% - 16px))}',
     '#avsl-idx.min .tools,#avsl-idx.min .bd{display:none}',
-    '@media (max-width:767px){#avsl-idx{top:auto;left:8px;right:8px;width:auto;height:52%}#avsl-idx.min{height:auto}#avsl-ctl{left:40px}}',
+    '@media (max-width:767px){#avsl-ctl{left:40px}}',
+    '#avsl-dim{position:absolute;inset:0;z-index:13;background:rgba(4,10,26,.5);animation:avsl-fade .18s ease-out}',
+    '#avsl-idx.drawer{top:auto;left:0;right:0;bottom:0;width:auto;height:auto;max-height:50%;min-height:200px;border-radius:16px 16px 0 0;border-width:1px 0 0;animation:avsl-up .22s ease-out}',
+    '#avsl-idx.drawer::before{content:"";align-self:center;width:36px;height:4px;border-radius:2px;background:rgba(160,190,240,.4);margin:6px 0 0;flex:none}',
+    '#avsl-idx.drawer .bd{flex:1 1 auto;min-height:0;overscroll-behavior:contain}',
+    '#avsl-idx.drawer .tools{grid-template-columns:1.5fr 1fr}','body:has(#avsl-idx.drawer) [aria-label="3D model credits"]{display:none!important}',
+    '@keyframes avsl-up{from{transform:translateY(100%)}to{transform:none}}@keyframes avsl-fade{from{opacity:0}to{opacity:1}}',
     '#avsl-idx.min{width:auto!important;border-radius:999px;top:44px}',
     '#avsl-idx.min header{border:0;padding:3px 4px 3px 12px;gap:6px}',
     '#avsl-idx.min header span{font-size:12px;font-weight:600}',
@@ -56,7 +62,7 @@
     '#avsl-ctl{opacity:.92}',
     '@media (max-width:767px){#avsl-ctl button{padding:6px 9px;min-height:30px}}',
     '@media (max-height:520px){#avsl-ctl{top:4px}#avsl-idx{top:38px}}',
-    '@media (prefers-reduced-motion:reduce){#avsl .lb{transition:none}}'
+    '@media (prefers-reduced-motion:reduce){#avsl .lb{transition:none}#avsl-idx.drawer,#avsl-dim{animation:none}}'
   ].join('\n');
   document.head.appendChild(css);
 
@@ -436,21 +442,25 @@
   var hasMesh = null;
   function meshIds() { var s = sc(), out = {}; if (!s) return out; s.scene.traverse(function (o) { if (o.isMesh && o.userData && o.userData.structureId) out[o.userData.structureId] = 1; }); return out; }
   function shown3d(id) { return !!(hasMesh && (hasMesh[id] || hasMesh[id + '-left'] || hasMesh[id + '-right'])); }
+  var isPhone = function () { return window.matchMedia('(max-width:767px)').matches; };
+  function dropIdx() { if (idx) { if (idx._dim) idx._dim.remove(); idx.remove(); idx = null; } }
   function buildIndex() {
-    if (idx) { idx.remove(); idx = null; }
+    dropIdx();
     var R = REC(), ids = Object.keys(R); if (!ids.length) return;
     hasMesh = meshIds();
     var groups = {}; IDX_GROUPS.forEach(function (g) { groups[g[0]] = []; });
     ids.forEach(function (id) { var r = R[id]; groups[idxGroup(r)].push(r); });
     for (var gk in groups) groups[gk].sort(function (a, b) { return (a.name || '').localeCompare(b.name || ''); });
     var systems = {}; ids.forEach(function (id) { systems[R[id].system] = 1; });
-    var q = el('input', { type: 'search', id: 'avsl-q', placeholder: 'Search all ' + ids.length + ' structures', 'aria-label': 'Search the anatomical index', autocomplete: 'off' });
+    var q = el('input', { type: 'search', id: 'avsl-q', placeholder: 'Search ' + ids.length + ' structures', 'aria-label': 'Search the anatomical index', autocomplete: 'off' });
     var sel = el('select', { id: 'avsl-sys', 'aria-label': 'Filter by system' }, [el('option', { value: '', text: 'All systems' })].concat(Object.keys(systems).sort().map(function (s) { return el('option', { value: s, text: s.replace(/-/g, ' ').replace(/^./, function (c) { return c.toUpperCase(); }) }); })));
     var tools = el('div', { class: 'tools' }, [q, sel]);
     var bd = el('div', { class: 'bd' });
-    var hd = el('header', {}, [el('span', { text: 'Index' }), el('button', { type: 'button', class: 'x', id: 'avsl-min', text: 'Hide', 'aria-label': 'Collapse or expand the index', on: { click: function () { var m = idx.classList.toggle('min'); this.textContent = m ? 'Open' : 'Hide'; } } })]);
+    var hd = el('header', {}, [el('span', { text: 'Index' }), el('button', { type: 'button', class: 'x', id: 'avsl-min', text: isPhone() ? 'Close \u2715' : 'Hide', 'aria-label': isPhone() ? 'Close the index' : 'Collapse or expand the index', on: { click: function () { if (isPhone()) { setMode('clean'); return; } var m = idx.classList.toggle('min'); this.textContent = m ? 'Open' : 'Hide'; } } })]);
     idx = el('div', { id: 'avsl-idx', role: 'region', 'aria-label': 'Anatomical index' }, [hd, tools, bd]);
-    isolate(idx); host.appendChild(idx);
+    isolate(idx);
+    if (isPhone()) { var dim = el('div', { id: 'avsl-dim', 'aria-hidden': 'true', on: { click: function () { setMode('clean'); } } }); isolate(dim); host.appendChild(dim); idx._dim = dim; idx.classList.add('drawer'); }
+    host.appendChild(idx);
     function match(r, t) { return !t || (r.name || '').toLowerCase().indexOf(t) >= 0 || (r.latinName || '').toLowerCase().indexOf(t) >= 0 || (r.synonyms || []).join(' ').toLowerCase().indexOf(t) >= 0 || r.id.indexOf(t.replace(/\s+/g, '-')) >= 0; }
     function itemBtn(r) {
       var b = el('button', { type: 'button', class: 'it' }); b.appendChild(document.createTextNode(r.name || r.id));
@@ -460,7 +470,7 @@
         var S = ST(); if (!S) return;
         var kids = hasMesh[r.id] ? [] : ['-right', '-left'].map(function (x) { return r.id + x; }).filter(function (k) { return hasMesh[k]; });
         try { S.focusStructure(kids.length ? kids[0] : r.id); if (kids.length > 1) S.frame(kids); } catch (e) { S.select(r.id); }
-        if (window.matchMedia('(max-width:767px)').matches) { idx.classList.add('min'); var mb = idx.querySelector('#avsl-min'); if (mb) mb.textContent = 'Open'; }
+        if (isPhone()) setMode('clean');
       });
       return b;
     }
@@ -488,7 +498,7 @@
     mode = m; try { localStorage.setItem(KEY, m); } catch (e) {}
     if (ctl) Array.prototype.forEach.call(ctl.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.m === m)); });
     closeList();
-    if (m === 'index') { if (!idx) buildIndex(); } else if (idx) { idx.remove(); idx = null; }
+    if (m === 'index') { if (!idx) buildIndex(); } else if (idx) { dropIdx(); }
     lastKey = ''; run(true);
   }
   function mountControl() {
