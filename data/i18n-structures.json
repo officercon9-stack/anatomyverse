@@ -2291,7 +2291,7 @@
     "es": "Abductor del hállux",
     "pt": "Abdutor do hálux",
     "it": "Abduttore dell'alluce",
-    "fa": "دورکننده شیت پا",
+    "fa": "دورکننده شست پا",
     "en": "Abductor hallucis"
   },
   "flexor-digitorum-brevis": {
@@ -2318,7 +2318,7 @@
     "es": "Flexor corto del hállux",
     "pt": "Flexor hallucis brevis",
     "it": "Flessore breve dell'alluce ",
-    "fa": "خم کننده کوتاه اشست پا",
+    "fa": "خم کننده کوتاه شست پا",
     "en": "Flexor hallucis brevis"
   },
   "adductor-hallucis": {
@@ -2327,7 +2327,7 @@
     "es": "Aductor del hállux",
     "pt": "Adutor hallucis",
     "it": "Adduttore dell'alluce",
-    "fa": "نزدیککننده شست",
+    "fa": "نزدیک کننده شست پا",
     "en": "Adductor hallucis"
   },
   "lumbricals-foot": {
@@ -2390,7 +2390,7 @@
     "es": "Músculos multifidos",
     "pt": "Músculos multífidos",
     "it": "Muscoli multifidi",
-    "fa": "ماهییچه های چند شاخه ای",
+    "fa": "ماهیچه های چند شاخه ای",
     "en": "Multifidus"
   },
   "semispinalis": {
@@ -2552,7 +2552,7 @@
     "es": "Músculo estilohioideo",
     "pt": "Músculo estilohióideo",
     "it": "Muscolo stiloioideo",
-    "fa": "مایهچه نیزه ای- لامی",
+    "fa": "ماهیچه نیزه ای- لامی",
     "en": "Stylohyoid"
   },
   "omohyoid": {
@@ -3110,7 +3110,7 @@
     "es": "Base de la mandíbula",
     "pt": "Base da mandíbula",
     "it": "Base della mandibola",
-    "fa": "پایه اروراه پایین",
+    "fa": "پایه ارواره پایین",
     "en": "Base of mandible"
   },
   "body-of-mandible": {
@@ -3326,7 +3326,7 @@
     "es": "Cuerpo del hueso esfenoides",
     "pt": "Corpo do osso esfenoidal",
     "it": "Corpo dell'osso sfenoide",
-    "fa": "تنه اسخوان شپ پره",
+    "fa": "تنه استخوان شب پره",
     "en": "Body of sphenoid bone"
   },
   "foramen-ovale": {
@@ -3443,7 +3443,7 @@
     "es": "Cresta esfenoidal",
     "pt": "Crista esfenoidal",
     "it": "Cresta sfenoidale",
-    "fa": "ستیغ شپ پره ای",
+    "fa": "ستیغ شب پره ای",
     "en": "Sphenoidal crest"
   },
   "sphenoidal-lingula": {
@@ -3452,7 +3452,7 @@
     "es": "Língula esfenoidal",
     "pt": "Lingula esfenoidal",
     "it": "Lingula sfenoidale",
-    "fa": "زبانه شپ پره ای",
+    "fa": "زبانه شب پره ای",
     "en": "Sphenoidal lingula"
   },
   "spine-of-sphenoid-bone": {
@@ -3866,7 +3866,7 @@
     "es": "Cuerpo del hueso ilion",
     "pt": "Corpo do ílio",
     "it": "Corpo dell'ileo",
-    "fa": "تته ایلیوم",
+    "fa": "تنه ایلیوم",
     "en": "Body of ilium"
   },
   "body-of-ischium": {
@@ -4442,7 +4442,7 @@
     "es": "Ángulo superior de la escápula",
     "pt": "Ângulo superior da escápula",
     "it": "Angolo superiore della scapola",
-    "fa": "گوشت فوقانی استخوان شانه",
+    "fa": "گوشه فوقانی استخوان شانه",
     "en": "Superior angle of scapula"
   },
   "superior-border-of-scapula": {
@@ -4658,7 +4658,7 @@
     "es": "Margen interóseo de la ulna",
     "pt": "Borda interóssea da ulna",
     "it": "Margine interosseo dell'ulna",
-    "fa": "لبهبین‌استخوانی اولنا",
+    "fa": "لبه بین‌استخوانی اولنا",
     "en": "Interosseous border of ulna"
   },
   "medial-surface-of-ulna": {
@@ -5405,7 +5405,7 @@
     "es": "Ligamento ulnolunado",
     "pt": "Ligamento ulnolunado",
     "it": "Legamento ulnolunato",
-    "fa": "رباطندزیرینی-مهداسی",
+    "fa": "رباط زندزیرینی-مهداسی",
     "en": "Ulnolunate ligament"
   },
   "ulnotriquetral-ligament": {
@@ -6197,7 +6197,7 @@
     "es": "Nodos cólicos derechos",
     "pt": "Nódulos cólicos direitos",
     "it": "Linfonodi colici destri",
-    "fa": "گره‌های پسا رو.ده ای راست",
+    "fa": "گره‌های پسا روده ای راست",
     "en": "Right colic nodes"
   },
   "middle-colic-nodes": {
