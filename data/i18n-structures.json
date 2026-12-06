@@ -104,7 +104,7 @@
     "fr": "Fémur",
     "es": "Fémur",
     "pt": "Coxa",
-    "it": "Coscia",
+    "it": "Femore",
     "fa": "استخوان ران",
     "en": "Femur",
     "ar": "عظم الفخذ"
@@ -134,7 +134,7 @@
     "fr": "Fibula (péroné)",
     "es": "Fíbula (peroné)",
     "pt": "Fíbula",
-    "it": "Perone",
+    "it": "Fibula",
     "fa": "نازک‌نی",
     "en": "Fibula",
     "ar": "الشظية"
@@ -751,7 +751,7 @@
     "fr": "Os sphénoïde",
     "es": "Hueso esfenoide",
     "pt": "Osso esfenóide",
-    "it": "Sfenoide",
+    "it": "Osso sfenoide",
     "fa": "استخوان پروانه‌ای",
     "en": "Sphenoid bone",
     "ar": "العظم الوتدي"
@@ -940,7 +940,7 @@
     "fr": "Cristallin",
     "es": "Lente",
     "pt": "Lente",
-    "it": "Lente",
+    "it": "Cristallino",
     "fa": "عدسی",
     "en": "Lens",
     "ar": "العدسة"
@@ -1201,7 +1201,7 @@
     "fr": "Œil",
     "es": "Ojo",
     "pt": "Globo ocular",
-    "it": "Bulbo oculare",
+    "it": "Occhio",
     "fa": "چشم",
     "en": "Eye",
     "ar": "العين"
@@ -1635,7 +1635,7 @@
     "fr": "Bronchioles",
     "es": "Bronquiolos",
     "pt": "Bronquíolo",
-    "it": "Bronchiolo",
+    "it": "Bronchioli",
     "fa": "نایژک‌ها",
     "en": "Bronchioles"
   },
@@ -2579,7 +2579,7 @@
     "fr": "Muscle masséter",
     "es": "Masétero",
     "pt": "Masseter",
-    "it": "Massetere",
+    "it": "Muscolo massetere",
     "fa": "عضله جونده",
     "en": "Masseter",
     "ar": "العضلة الماضغة"
@@ -3175,7 +3175,7 @@
     "fr": "Incisure supra-orbitaire",
     "es": "Incisura supraorbitaria",
     "pt": "(Entalhe supra-orbital)",
-    "it": "(Incisura sopra-orbitaria)",
+    "it": "Incisura sopra-orbitaria",
     "fa": "بریدگی بالای چشمی",
     "en": "Supra-orbital notch"
   },
@@ -3247,7 +3247,7 @@
     "fr": "Crête occipitale externe",
     "es": "Cresta occipital externa",
     "pt": "(Crista occipital externa)",
-    "it": "(Cresta occipitale esterna)",
+    "it": "Cresta occipitale esterna",
     "fa": "ستیغ پس‌سری خارجی",
     "en": "External occipital crest"
   },
@@ -3265,7 +3265,7 @@
     "fr": "Foramen magnum",
     "es": "Foramen magnum",
     "pt": "Forame magno",
-    "it": "Forame occipitale",
+    "it": "Forame magno",
     "fa": "سوراخ بزرگ",
     "en": "Foramen magnum"
   },
@@ -4960,7 +4960,7 @@
     "fr": "Trompe utérine",
     "es": "Trompa uterina",
     "pt": "Tubo uterino",
-    "it": "Tube di Falloppio",
+    "it": "Tuba uterina",
     "fa": "لوله رحمی (لوله فالوپ)",
     "en": "Uterine tube",
     "ar": "البوق الرحمي"
