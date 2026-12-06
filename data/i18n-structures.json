@@ -51,7 +51,7 @@
   },
   "scapula": {
     "la": "Scapula",
-    "fr": "Scapula",
+    "fr": "Scapula (omoplate)",
     "es": "Escápula",
     "pt": "Escápula",
     "it": "Scapola",
@@ -101,7 +101,7 @@
   },
   "femur": {
     "la": "Femur",
-    "fr": "Cuisse",
+    "fr": "Fémur",
     "es": "Muslo",
     "pt": "Coxa",
     "it": "Coscia",
@@ -111,7 +111,7 @@
   },
   "patella": {
     "la": "Patella",
-    "fr": "Patella",
+    "fr": "Patella (rotule)",
     "es": "Patela",
     "pt": "Patela",
     "it": "Rotula",
@@ -131,7 +131,7 @@
   },
   "fibula": {
     "la": "Fibula",
-    "fr": "Fibula",
+    "fr": "Fibula (péroné)",
     "es": "Fíbula",
     "pt": "Fíbula",
     "it": "Perone",
@@ -221,7 +221,7 @@
   },
   "heart": {
     "la": "Cor",
-    "fr": "Coeur",
+    "fr": "Cœur",
     "es": "Corazón",
     "pt": "Coração",
     "it": "Cuore",
@@ -401,7 +401,7 @@
   },
   "spinal-cord": {
     "la": "Medulla spinalis",
-    "fr": "Moëlle épinière",
+    "fr": "Moelle épinière",
     "es": "Médula espinal",
     "pt": "Medula espinhal",
     "it": "Midollo spinale",
@@ -578,7 +578,7 @@
   },
   "oral-cavity": {
     "la": "Cavitas oris",
-    "fr": "Cavité orale",
+    "fr": "Cavité buccale",
     "es": "Cavidad oral",
     "pt": "Cavidade oral",
     "it": "Cavità orale",
@@ -588,7 +588,7 @@
   },
   "oesophagus": {
     "la": "Oesophagus",
-    "fr": "Oesophage",
+    "fr": "Œsophage",
     "es": "Esófago",
     "pt": "Esôfago",
     "it": "Esofago",
@@ -877,7 +877,7 @@
   },
   "tmj-articular-disc": {
     "la": "Discus articularis",
-    "fr": "Disque articulaire",
+    "fr": "Disque articulaire de l’articulation temporo-mandibulaire",
     "es": "Disco articular",
     "pt": "Disco articular",
     "it": "Disco articolare",
@@ -887,7 +887,7 @@
   },
   "tmj-articular-capsule": {
     "la": "Capsula articularis",
-    "fr": "Capsule articulaire",
+    "fr": "Capsule articulaire de l’articulation temporo-mandibulaire",
     "es": "Cápsula articular",
     "pt": "Cápsula articular",
     "it": "Capsula articolare",
@@ -897,7 +897,7 @@
   },
   "sclera": {
     "la": "Sclera",
-    "fr": "Sclère",
+    "fr": "Sclérotique",
     "es": "Esclera",
     "pt": "Esclera",
     "it": "Sclera",
@@ -937,7 +937,7 @@
   },
   "lens": {
     "la": "Lens",
-    "fr": "Cristalin",
+    "fr": "Cristallin",
     "es": "Lente",
     "pt": "Lente",
     "it": "Lente",
@@ -1198,7 +1198,7 @@
   },
   "eye": {
     "la": "Bulbus oculi",
-    "fr": "Bulbe oculaire",
+    "fr": "Œil",
     "es": "Glóbo ocular",
     "pt": "Globo ocular",
     "it": "Bulbo oculare",
@@ -2268,7 +2268,7 @@
   },
   "calcaneal-tendon": {
     "la": "Tendo calcaneus",
-    "fr": "Tendon calcanéen",
+    "fr": "Tendon calcanéen (tendon d’Achille)",
     "es": "Tendón calcáneo",
     "pt": "Tendão calcâneo",
     "it": "Tendine calcaneare",
@@ -2530,7 +2530,7 @@
   },
   "sternocleidomastoid": {
     "la": "Musculus sternocleidomastoideus",
-    "fr": "Muscle sternocléïdomastoïdien",
+    "fr": "Muscle sternocléidomastoïdien",
     "es": "Músculo esternocleidomastoideo",
     "pt": "Músculo esternocleidomastóideo",
     "it": "Muscolo sternocleidomastoideo",
@@ -4522,7 +4522,7 @@
   },
   "spine-of-scapula": {
     "la": "Spina scapulae",
-    "fr": "Epine de la scapula",
+    "fr": "Épine de la scapula",
     "es": "Espina de la escápula",
     "pt": "Espinha da escápula",
     "it": "Spina della scapola",
@@ -4837,7 +4837,7 @@
   },
   "cauda-equina": {
     "la": "Cauda equina",
-    "fr": "Queue-de-cheval",
+    "fr": "Queue de cheval",
     "es": "Cauda equina",
     "pt": "Cauda equina",
     "it": "Cauda equina",
@@ -4867,7 +4867,7 @@
   },
   "soft-palate": {
     "la": "Palatum molle",
-    "fr": "Palais mou",
+    "fr": "Voile du palais",
     "es": "Paladar blando",
     "pt": "Palato mole",
     "it": "Palato molle",
@@ -4927,7 +4927,7 @@
   },
   "epididymis": {
     "la": "Epididymis",
-    "fr": "Epididyme",
+    "fr": "Épididyme",
     "es": "Epidídimo",
     "pt": "Epidídimo",
     "it": "Epididimo",
