@@ -1,0 +1,40 @@
+{
+ "ejaculatory-duct-right": {
+  "faces": 32956,
+  "length_mm": 22.1,
+  "mean_diam_mm": 0.4,
+  "centroid_x_mm": -0.36,
+  "watertight": true,
+  "euler": 0,
+  "decimated_faces": 2000,
+  "decimated_watertight": true,
+  "hausdorff_um": 114.4
+ },
+ "ejaculatory-duct-left": {
+  "faces": 33732,
+  "length_mm": 22.2,
+  "mean_diam_mm": 0.39,
+  "centroid_x_mm": 0.67,
+  "watertight": true,
+  "euler": 0,
+  "decimated_faces": 2000,
+  "decimated_watertight": true,
+  "hausdorff_um": 130.3
+ },
+ "simplifier": true,
+ "pick": {
+  "ejaculatory-duct-right": {
+   "rays": 18,
+   "duct_hit_when_isolated": 5,
+   "duct_first_hit_with_prostate_opaque": 0
+  },
+  "ejaculatory-duct-left": {
+   "rays": 18,
+   "duct_hit_when_isolated": 5,
+   "duct_first_hit_with_prostate_opaque": 0
+  }
+ },
+ "lr_overlap_in_x_mm": 0.24,
+ "scale": 0.9452775161388398,
+ "glb_bytes": 73448
+}
