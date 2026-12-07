@@ -6,9 +6,9 @@
   "centroid_x_mm": -0.36,
   "watertight": true,
   "euler": 0,
-  "decimated_faces": 2000,
+  "decimated_faces": 6000,
   "decimated_watertight": true,
-  "hausdorff_um": 114.4
+  "hausdorff_um": 78.0
  },
  "ejaculatory-duct-left": {
   "faces": 33732,
@@ -17,9 +17,9 @@
   "centroid_x_mm": 0.67,
   "watertight": true,
   "euler": 0,
-  "decimated_faces": 2000,
+  "decimated_faces": 6000,
   "decimated_watertight": true,
-  "hausdorff_um": 130.3
+  "hausdorff_um": 73.0
  },
  "simplifier": true,
  "pick": {
@@ -36,5 +36,5 @@
  },
  "lr_overlap_in_x_mm": 0.24,
  "scale": 0.9452775161388398,
- "glb_bytes": 73448
+ "glb_bytes": 217460
 }

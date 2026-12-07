@@ -70,7 +70,7 @@ for f in glob.glob(os.path.join(ROOT, "assets", "*.js")):
     if f != chunk:
         t = open(f, encoding="utf-8").read()
         for r in recs:
-            check(("`%s`" % r["id"]) not in t, "id '%s' is not used in %s" % (r["id"], os.path.basename(f)))
+            check(("id:`%s`" % r["id"]) not in t, "no record with id '%s' is defined in %s" % (r["id"], os.path.basename(f)))
 
 start = src.index(ANCHOR)
 end = match_end(src, start)

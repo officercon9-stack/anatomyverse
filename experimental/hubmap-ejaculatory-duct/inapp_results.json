@@ -1,0 +1,96 @@
+{
+ "afterFocus": {
+  "sel": "ejaculatory-duct",
+  "iso": null,
+  "hid": [],
+  "xray": true,
+  "err": null
+ },
+ "badges": [
+  "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+  "Expert review pending",
+  "In 3D model",
+  "Left/right by position · pending expert check",
+  "pelvis"
+ ],
+ "defaultDuctPixels": 2610,
+ "xray": {
+  "sel": "ejaculatory-duct",
+  "iso": null,
+  "hid": [],
+  "xray": true,
+  "err": null
+ },
+ "xrayDuctPixels": 3782,
+ "pickXrayEmphasised": {
+  "proj": {
+   "x": 196.5,
+   "y": 286.796875
+  },
+  "hits": 73,
+  "tot": 105,
+  "seen": {
+   "null": 32,
+   "ejaculatory-duct": 73
+  }
+ },
+ "pickXrayCleared": {
+  "proj": {
+   "x": 196.5,
+   "y": 282.796875
+  },
+  "hits": 0,
+  "tot": 105,
+  "seen": {
+   "prostate": 105
+  }
+ },
+ "hiddenDuctPixels": 3581,
+ "pickHiddenProstateUrethraBladder": {
+  "proj": {
+   "x": 196.5,
+   "y": 425.796875
+  },
+  "hits": 24,
+  "tot": 105,
+  "seen": {
+   "ejaculatory-duct": 24,
+   "rectum": 35,
+   "null": 46
+  }
+ },
+ "pickHiddenProstateOnly": {
+  "proj": {
+   "x": 196.5,
+   "y": 429.796875
+  },
+  "hits": 0,
+  "tot": 105,
+  "seen": {
+   "male-urethra": 105
+  }
+ },
+ "isolated": {
+  "sel": null,
+  "iso": [
+   "ejaculatory-duct"
+  ],
+  "hid": [],
+  "xray": false,
+  "err": null
+ },
+ "restored": {
+  "sel": null,
+  "iso": null,
+  "hid": [],
+  "xray": false,
+  "err": null
+ },
+ "prostateSel": "prostate",
+ "sel_seminal-vesicle": "seminal-vesicle",
+ "sel_testis": "testis",
+ "sel_scrotum": "scrotum",
+ "sex_female": "female",
+ "sex_male": "male",
+ "errors": []
+}

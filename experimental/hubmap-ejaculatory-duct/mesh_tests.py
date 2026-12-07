@@ -18,7 +18,7 @@ res['simplifier']=have
 out=[]
 for n,c in zip(names,cs):
     try:
-        s=c.simplify_quadric_decimation(face_count=2000)
+        s=c.simplify_quadric_decimation(face_count=6000)
     except Exception as e:
         res['simplify_error']=str(e)[:100];break
     d=trimesh.proximity.closest_point(c,s.vertices)[1]
@@ -45,7 +45,9 @@ res['scale']=float(sc)
 # export experimental GLB (decimated, named nodes, app frame, metres)
 if out:
     sc_=trimesh.Scene()
-    for n,s in out: sc_.add_geometry(s,node_name=n,geom_name=n)
+    for n,s in out:
+        s=s.copy();v=s.vertices;s.vertices=np.c_[v[:,0],v[:,2],-v[:,1]]
+        sc_.add_geometry(s,node_name=n,geom_name=n)
     os.makedirs('hub_demo/exp',exist_ok=True);sc_.export('hub_demo/exp/hubmap-ejaculatory-duct-demo.glb')
     res['glb_bytes']=os.path.getsize('hub_demo/exp/hubmap-ejaculatory-duct-demo.glb')
 json.dump(res,open('hub_demo/findings.json','w'),indent=1);print(json.dumps(res,indent=1))
