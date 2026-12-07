@@ -1,0 +1,17 @@
+{
+ "asset": "/root/acq/downloads/hubmap/VH_F_Pelvis.glb",
+ "compare": null,
+ "licence": "CC BY 4.0 — HuBMAP CCF 3D Reference Object Library v1.3 (Visible Human Female)",
+ "measured": "file      VH_F_Pelvis.glb\nstructures 14 of 14 shown\ntriangles  87,448 shown / 87,448 total\nsize       316.8 x 211.5 x 182.7 mm\ncentre     -8.6, 58.9, -91.1 mm",
+ "views": [
+  "front",
+  "left",
+  "top"
+ ],
+ "files": [
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/hubmap_female_pelvis_front.png",
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/hubmap_female_pelvis_left.png",
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/hubmap_female_pelvis_top.png"
+ ],
+ "errors": []
+}

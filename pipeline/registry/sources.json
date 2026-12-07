@@ -1,0 +1,133 @@
+{
+  "_comment": "Upstream projects the app's models come from. Licence facts here are transcribed from THIRD_PARTY_ASSETS.md, which records when each was checked. 'classification' is the commercial-integration class defined in ASSET_PIPELINE.md: A approved, B permitted with conditions, C permission required, D non-commercial only, E unclear (reject for now).",
+  "sources": {
+    "bodyparts3d": {
+      "project": "BodyParts3D",
+      "holder": "The Database Center for Life Science (DBCLS), Japan",
+      "release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+      "licence": "CC BY-SA 2.1 Japan",
+      "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+      "download_page": "https://lifesciencedb.jp/bp3d/",
+      "commercial_use": true,
+      "share_alike": true,
+      "attribution_required": true,
+      "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+      "modification_allowed": true,
+      "redistribution_allowed": true,
+      "classification": "B",
+      "conditions": "Credit DBCLS, name the licence, link the deed, state that changes were made, and license the derived model files under the same licence.",
+      "notes": "BodyParts3D 3.0 is deliberately excluded: the licence of the 3.0 files has not been confirmed for the exact files we would use, and the licence of one release does not carry over to another."
+    },
+    "z-anatomy": {
+      "project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+      "holder": "Gauthier Kervyn and contributors",
+      "release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+      "licence": "CC BY-SA 4.0",
+      "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+      "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+      "commercial_use": true,
+      "share_alike": true,
+      "attribution_required": true,
+      "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+      "modification_allowed": true,
+      "redistribution_allowed": true,
+      "classification": "B",
+      "conditions": "Attribution as above; derived mesh files stay under CC BY-SA 4.0.",
+      "notes": "Z-Anatomy lists reference models it adapted that are non-commercial: Anatomy of the Inner Ear (University of Dundee, CC BY-NC-SA 4.0) and a Kidney (CC BY-NC 4.0). Z-Anatomy inner-ear meshes and any Z-Anatomy kidney are therefore excluded. Written confirmation of per-mesh origin has been requested from the maintainers and has not been received."
+    },
+    "hubmap-ccf": {
+      "project": "HuBMAP CCF 3D Reference Object Library",
+      "holder": "HuBMAP Consortium; reference bodies from the NLM Visible Human Project",
+      "release": "CCF 3D Reference Object Library v1.2",
+      "licence": "CC BY 4.0",
+      "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ ; library terms at https://humanatlas.io/",
+      "download_page": "https://github.com/hubmapconsortium/ccf-releases",
+      "commercial_use": true,
+      "share_alike": false,
+      "attribution_required": true,
+      "attribution_text": "HuBMAP CCF 3D Reference Object Library, CC BY 4.0",
+      "modification_allowed": true,
+      "redistribution_allowed": true,
+      "classification": "A",
+      "conditions": "Attribution as above, naming the specific reference body and organ.",
+      "notes": "Only files whose own licence is verified as CC BY 4.0 are used."
+    },
+    "makehuman": {
+      "project": "MakeHuman",
+      "holder": "The MakeHuman Team",
+      "release": "MakeHuman 1.1 base mesh, targets and skeletons",
+      "licence": "CC0 1.0",
+      "licence_evidence": "http://www.makehumancommunity.org/content/license.html",
+      "download_page": "http://www.makehumancommunity.org/",
+      "commercial_use": true,
+      "share_alike": false,
+      "attribution_required": false,
+      "attribution_text": "MakeHuman 1.1 base mesh, CC0 1.0",
+      "modification_allowed": true,
+      "redistribution_allowed": true,
+      "classification": "A",
+      "conditions": "None. Credited anyway.",
+      "notes": "Used for the body surface and the scrotal sac helper."
+    },
+    "original": {
+      "project": "Original 3D Anatomy work",
+      "holder": "3D Anatomy contributors",
+      "release": "this repository",
+      "licence": "MIT",
+      "licence_evidence": "this repository",
+      "download_page": null,
+      "commercial_use": true,
+      "share_alike": false,
+      "attribution_required": false,
+      "attribution_text": "3D Anatomy",
+      "modification_allowed": true,
+      "redistribution_allowed": true,
+      "classification": "A",
+      "conditions": "None.",
+      "notes": "Schematic geometry written for this project. Schematic shapes are illustrative, not scan-derived, and records say so."
+    },
+    "unresolved": {
+      "project": "Not yet resolved",
+      "holder": null,
+      "release": null,
+      "licence": null,
+      "licence_evidence": null,
+      "download_page": null,
+      "commercial_use": null,
+      "share_alike": null,
+      "attribution_required": true,
+      "attribution_text": null,
+      "modification_allowed": null,
+      "redistribution_allowed": null,
+      "classification": "E",
+      "conditions": "Do not ship until the source and licence are established.",
+      "notes": "Catch-all so that an asset whose licence string does not map to a known source can never be reported as approved."
+    }
+  },
+  "rejected": [
+    {
+      "what": "BodyParts3D 3.0 files",
+      "why": "licence of the exact files not confirmed for this release",
+      "classification": "E"
+    },
+    {
+      "what": "Z-Anatomy inner-ear meshes",
+      "why": "possible CC BY-NC-SA 4.0 upstream (University of Dundee)",
+      "classification": "D"
+    },
+    {
+      "what": "Z-Anatomy kidney",
+      "why": "CC BY-NC 4.0 upstream",
+      "classification": "D"
+    },
+    {
+      "what": "NIH 3D print exchange model 3DPX-017321",
+      "why": "licence unusable for this app",
+      "classification": "E"
+    }
+  ],
+  "known_absent": {
+    "detailed-anatomy-placeholder": "Deliberate placeholder: the manifest entry exists so a licensed detailed model can be dropped in, and no file is bundled. Not shipped, not offered to the user.",
+    "sample-gltf-femur": "Pre-existing dangling reference: the manifest points at models/sample-hip-femur.glb, which is not in the repository. Pre-dates the asset pipeline; recorded here rather than silently passed."
+  }
+}

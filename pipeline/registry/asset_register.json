@@ -1,0 +1,3026 @@
+{
+ "generated_from": "assetManifest-D3o27EUe-b207.js",
+ "source_catalogue": "pipeline/registry/sources.json",
+ "class_meanings": {
+  "A": "approved for commercial integration",
+  "B": "commercial use permitted subject to conditions",
+  "C": "permission required",
+  "D": "non-commercial only - must not ship",
+  "E": "licence unclear - reject for now"
+ },
+ "rejected_sources": [
+  {
+   "what": "BodyParts3D 3.0 files",
+   "why": "licence of the exact files not confirmed for this release",
+   "classification": "E"
+  },
+  {
+   "what": "Z-Anatomy inner-ear meshes",
+   "why": "possible CC BY-NC-SA 4.0 upstream (University of Dundee)",
+   "classification": "D"
+  },
+  {
+   "what": "Z-Anatomy kidney",
+   "why": "CC BY-NC 4.0 upstream",
+   "classification": "D"
+  },
+  {
+   "what": "NIH 3D print exchange model 3DPX-017321",
+   "why": "licence unusable for this app",
+   "classification": "E"
+  }
+ ],
+ "assets": [
+  {
+   "asset_id": "schematic-body-v1",
+   "name": "Schematic body (original, illustrative)",
+   "kind": "procedural",
+   "fidelity": "schematic",
+   "file": null,
+   "file_present": false,
+   "licence_recorded": "Original work \u2014 MIT (same as this codebase)",
+   "attribution_recorded": "3D Anatomy contributors",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "no file (procedural)",
+   "mapped_structures": 557,
+   "geometry_inspected": false
+  },
+  {
+   "asset_id": "zanatomy-heart",
+   "name": "Heart close-up (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-heart.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy, derived from BodyParts3D (CC BY-SA 2.1 JP)",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy (G. Kervyn et al.); BodyParts3D \u00a9 The Database Center for Life Science. Converted and simplified for 3D Anatomy.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, z-anatomy",
+   "download_status": "in repository",
+   "mapped_structures": 41,
+   "bytes": 1409536,
+   "sha256": "387dfa768f4aac347c751554b450ba5e58c239a4d8b9c06b23fa3822311c592a",
+   "geometry": {
+    "meshNodes": 36,
+    "meshes": 36,
+    "triangles": 97565,
+    "vertices": 49657,
+    "materials": 20,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0407,
+      1.1705,
+      -0.0494
+     ],
+     "max": [
+      0.0899,
+      1.3969,
+      0.0775
+     ],
+     "size": [
+      0.1305,
+      0.2264,
+      0.1269
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "bodyparts3d-nose-ear",
+   "name": "Nose and ear close-up",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/bodyparts3d-nose-ear.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan \u2014 BodyParts3D",
+   "attribution_recorded": "BodyParts3D, \u00a9 The Database Center for Life Science, licensed under CC BY-SA 2.1 Japan. Decimated and converted for 3D Anatomy.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 16,
+   "bytes": 627564,
+   "sha256": "cf5cf1369e98072b8ec286f1e6cd27859eefd06b8ee43bd5393ebcf54cd33156",
+   "geometry": {
+    "meshNodes": 16,
+    "meshes": 16,
+    "triangles": 87750,
+    "vertices": 43691,
+    "materials": 10,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0903,
+      -0.0415,
+      -0.0811
+     ],
+     "max": [
+      0.0903,
+      0.0415,
+      0.0811
+     ],
+     "size": [
+      0.1807,
+      0.083,
+      0.1623
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-eye",
+   "name": "Eye close-up (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-eye.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy, derived from BodyParts3D (CC BY-SA 2.1 JP)",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy (G. Kervyn et al.); BodyParts3D \u00a9 The Database Center for Life Science. Converted and simplified for 3D Anatomy.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, z-anatomy",
+   "download_status": "in repository",
+   "mapped_structures": 42,
+   "bytes": 565700,
+   "sha256": "40afed358890ae05a676948647eb1a7d62839585f612ed519210e5cc5b247164",
+   "geometry": {
+    "meshNodes": 42,
+    "meshes": 42,
+    "triangles": 72914,
+    "vertices": 37038,
+    "materials": 10,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0505,
+      1.5547,
+      0.0113
+     ],
+     "max": [
+      0.0505,
+      1.616,
+      0.0787
+     ],
+     "size": [
+      0.101,
+      0.0613,
+      0.0674
+     ]
+    }
+   },
+   "embedded_copyright": "Z-Anatomy (G. Kervyn et al.), CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ , derived from BodyParts3D (c) DBCLS, CC BY-SA 2.1 Japan. Converted, simplified and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://github.com/LluisV/Z-Anatomy",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-skull",
+   "name": "Skull, jaws and teeth (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-skull.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy, derived from BodyParts3D (CC BY-SA 2.1 JP)",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy (G. Kervyn et al.); BodyParts3D \u00a9 The Database Center for Life Science. Converted and simplified for 3D Anatomy.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, z-anatomy",
+   "download_status": "in repository",
+   "mapped_structures": 63,
+   "bytes": 895440,
+   "sha256": "db390ea7acb54b609d4a6797f1886ade1b54d093f717d2fe542dfd4d42efcf35",
+   "geometry": {
+    "meshNodes": 63,
+    "meshes": 63,
+    "triangles": 117383,
+    "vertices": 59285,
+    "materials": 6,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0744,
+      1.4915,
+      -0.1034
+     ],
+     "max": [
+      0.0743,
+      1.7055,
+      0.1003
+     ],
+     "size": [
+      0.1487,
+      0.2139,
+      0.2036
+     ]
+    }
+   },
+   "embedded_copyright": "Z-Anatomy (G. Kervyn et al.), CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ , derived from BodyParts3D (c) DBCLS, CC BY-SA 2.1 Japan. Converted, simplified and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://github.com/LluisV/Z-Anatomy",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "hubmap-kidney",
+   "name": "Renal pelvis, calyces and renal medulla (HuBMAP Visible Human)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/hubmap-kidney.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY 4.0 \u2014 HuBMAP CCF 3D Reference Object Library",
+   "attribution_recorded": "HuBMAP Consortium, CCF 3D Reference Object Library, Visible Human male kidneys (left https://doi.org/10.48539/HBM562.JGPS.244, right https://doi.org/10.48539/HBM272.ZVPQ.979 Kristen Browne and Heidi Schlehlein), CC BY 4.0. Modified: the renal pelvis with major and minor calyces, and the renal pyramids with papillae, were merged, simplified and fitted with one similarity transform per side to the kidneys shown in the app (BodyParts3D). Fit of kidney surfaces: median 3.6 mm left, 4.5 mm right. Not expert-validated.",
+   "source_key": "hubmap-ccf",
+   "source_project": "HuBMAP CCF 3D Reference Object Library",
+   "source_release": "CCF 3D Reference Object Library v1.2",
+   "download_page": "https://github.com/hubmapconsortium/ccf-releases",
+   "licence": "CC BY 4.0",
+   "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ ; library terms at https://humanatlas.io/",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": true,
+   "attribution_text": "HuBMAP CCF 3D Reference Object Library, CC BY 4.0",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 4,
+   "bytes": 555080,
+   "sha256": "f323075ed3d9592da8a8d262961ad50da95dc78d1477e501d4535e6b66159807",
+   "geometry": {
+    "meshNodes": 4,
+    "meshes": 4,
+    "triangles": 37893,
+    "vertices": 20243,
+    "materials": 4,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.094,
+      1.0711,
+      -0.0379
+     ],
+     "max": [
+      0.0856,
+      1.181,
+      0.01
+     ],
+     "size": [
+      0.1796,
+      0.11,
+      0.048
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-renal-vessels",
+   "name": "Intrarenal vessels (generated diagram)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/anatomyverse-renal-vessels.glb",
+   "file_present": true,
+   "licence_recorded": "Original generated geometry \u2014 3D Anatomy",
+   "attribution_recorded": "Generated tubes (not a scan): anterior and posterior divisions of the renal artery, interlobar arteries and veins routed between the scan-derived renal pyramids. An approximation for teaching the branching pattern; pending expert review.",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 8,
+   "bytes": 176028,
+   "sha256": "002dee33b262b0e71f1c05b8e9105d5bc4e91c917a94223c82c1d8b4c246c7be",
+   "geometry": {
+    "meshNodes": 8,
+    "meshes": 8,
+    "triangles": 11878,
+    "vertices": 6095,
+    "materials": 8,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.094,
+      1.0721,
+      -0.0364
+     ],
+     "max": [
+      0.0833,
+      1.1805,
+      0.0089
+     ],
+     "size": [
+      0.1774,
+      0.1083,
+      0.0453
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-ear",
+   "name": "Ear: auricle, middle and inner ear (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-ear.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy (auditory ossicles, tympanic membrane, chorda tympani); CC BY-SA 2.1 Japan \u2014 BodyParts3D (auricle); original 3D Anatomy work (cochlea, vestibule and semicircular canals, vestibulocochlear nerve and its branches)",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy (G. Kervyn et al.); BodyParts3D \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan. The auricle is registered onto the Z-Anatomy temporal bone. Converted and simplified for 3D Anatomy. The cochlea, vestibule with semicircular canals and the vestibulocochlear nerve with its branches are simplified original drawings made for 3D Anatomy, not taken from any third-party model.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, original, z-anatomy",
+   "download_status": "in repository",
+   "mapped_structures": 22,
+   "bytes": 292424,
+   "sha256": "af516a91c4f0445319161043fd21a9f7c2b4bc8bc8d817981a19d70f27b6cee3",
+   "geometry": {
+    "meshNodes": 22,
+    "meshes": 22,
+    "triangles": 39260,
+    "vertices": 19758,
+    "materials": 7,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0932,
+      1.5492,
+      -0.0221
+     ],
+     "max": [
+      0.0933,
+      1.608,
+      0.0171
+     ],
+     "size": [
+      0.1865,
+      0.0587,
+      0.0392
+     ]
+    }
+   },
+   "embedded_copyright": "Ossicles, tympanic membrane and chorda tympani: Z-Anatomy (G. Kervyn et al.), CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ , derived from BodyParts3D (c) DBCLS, CC BY-SA 2.1 Japan. Converted, simplified and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://github.com/LluisV/Z-Anatomy Auricle: BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/ Cochlea, vestibule, semicircular canals and VIII nerve branches: original AnatomyVerse work.",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-eyedetail",
+   "name": "Eye detail: optic nerve, eyelids, zonule (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-eyedetail.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy, derived from BodyParts3D (CC BY-SA 2.1 JP)",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy (G. Kervyn et al.); BodyParts3D \u00a9 The Database Center for Life Science. Converted and simplified for 3D Anatomy. The left zonular fibres are the mirror image of the right.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, z-anatomy",
+   "download_status": "in repository",
+   "mapped_structures": 10,
+   "bytes": 229724,
+   "sha256": "3e0a127ef151a0fe21fceed313144dbd8a72c5647e374ee360d3738acb7551d8",
+   "geometry": {
+    "meshNodes": 10,
+    "meshes": 10,
+    "triangles": 31476,
+    "vertices": 16186,
+    "materials": 4,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0464,
+      1.5792,
+      0.0189
+     ],
+     "max": [
+      0.0464,
+      1.6095,
+      0.0808
+     ],
+     "size": [
+      0.0928,
+      0.0303,
+      0.0619
+     ]
+    }
+   },
+   "embedded_copyright": "Z-Anatomy (G. Kervyn et al.), CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ , derived from BodyParts3D (c) DBCLS, CC BY-SA 2.1 Japan. Converted, simplified and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://github.com/LluisV/Z-Anatomy",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-limbbones",
+   "name": "Limb and girdle bones (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-limbbones.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy, derived from BodyParts3D (CC BY-SA 2.1 JP)",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy (G. Kervyn et al.); BodyParts3D \u00a9 The Database Center for Life Science. Converted and simplified for 3D Anatomy.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, z-anatomy",
+   "download_status": "in repository",
+   "mapped_structures": 20,
+   "bytes": 134320,
+   "sha256": "3df1553f0399e8ad301035e907845ad416d8cd19b61685aa673543ad3ecf0582",
+   "geometry": {
+    "meshNodes": 20,
+    "meshes": 20,
+    "triangles": 14716,
+    "vertices": 7842,
+    "materials": 1,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.1523,
+      0.4716,
+      -0.048
+     ],
+     "max": [
+      0.1554,
+      1.4039,
+      0.1122
+     ],
+     "size": [
+      0.3077,
+      0.9323,
+      0.1602
+     ]
+    }
+   },
+   "embedded_copyright": "Z-Anatomy (G. Kervyn et al.), CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ , derived from BodyParts3D (c) DBCLS, CC BY-SA 2.1 Japan. Converted, simplified and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://github.com/LluisV/Z-Anatomy",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "sample-gltf-femur",
+   "name": "GLB pipeline sample \u2014 schematic femur & hip bone",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/sample-hip-femur.glb",
+   "file_present": false,
+   "licence_recorded": "Original work \u2014 MIT (exported from the schematic body)",
+   "attribution_recorded": "3D Anatomy contributors",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "missing",
+   "mapped_structures": 3,
+   "geometry_inspected": false
+  },
+  {
+   "asset_id": "detailed-anatomy-placeholder",
+   "name": "Detailed anatomical model (not installed)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/detailed-anatomy.glb",
+   "file_present": false,
+   "licence_recorded": "Requires a licensed asset \u2014 none is bundled",
+   "attribution_recorded": "\u2014",
+   "source_key": "unresolved",
+   "source_project": "Not yet resolved",
+   "source_release": null,
+   "download_page": null,
+   "licence": null,
+   "licence_evidence": null,
+   "commercial_use": null,
+   "share_alike": null,
+   "attribution_required": true,
+   "attribution_text": null,
+   "modification_allowed": null,
+   "redistribution_allowed": null,
+   "classification": "E",
+   "classification_text": "licence unclear - reject for now",
+   "classification_note": "licence string matches no known source: 'Requires a licensed asset \u2014 none is bundled'",
+   "download_status": "missing",
+   "mapped_structures": 0,
+   "geometry_inspected": false
+  },
+  {
+   "asset_id": "zanatomy-organs2",
+   "name": "Additional organs (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-organs2.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 23,
+   "bytes": 859448,
+   "sha256": "17e3b139afc99c49802c04557ed810f9439dfaa723ad6ef340169ac60f2332ac",
+   "geometry": {
+    "meshNodes": 22,
+    "meshes": 20,
+    "triangles": 61913,
+    "vertices": 30937,
+    "materials": 12,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0368,
+      0.7283,
+      -0.0765
+     ],
+     "max": [
+      0.0376,
+      1.5976,
+      0.1081
+     ],
+     "size": [
+      0.0745,
+      0.8693,
+      0.1846
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-joints-lower",
+   "name": "Joints and ligaments: pelvis and leg (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-joints-lower.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 65,
+   "bytes": 775820,
+   "sha256": "7bc1fd438b81d78cbc7c8238476f3a175543335333fe979d07e4f49ba7540ad6",
+   "geometry": {
+    "meshNodes": 65,
+    "meshes": 65,
+    "triangles": 64328,
+    "vertices": 33332,
+    "materials": 5,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.1936,
+      0.0665,
+      -0.0847
+     ],
+     "max": [
+      0.1936,
+      1.0022,
+      0.151
+     ],
+     "size": [
+      0.3872,
+      0.9357,
+      0.2357
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-joints-upper",
+   "name": "Joints and ligaments: shoulder, arm and hand (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-joints-upper.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 60,
+   "bytes": 532184,
+   "sha256": "4e308851204db9859e97ec3de78d1fd28ba57cfc1e767105e467ae64d48bed1f",
+   "geometry": {
+    "meshNodes": 60,
+    "meshes": 60,
+    "triangles": 42900,
+    "vertices": 22442,
+    "materials": 3,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.4221,
+      0.6993,
+      -0.0425
+     ],
+     "max": [
+      0.4228,
+      1.4352,
+      0.0795
+     ],
+     "size": [
+      0.8449,
+      0.7359,
+      0.122
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-bursae",
+   "name": "Bursae (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-bursae.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 66,
+   "bytes": 805196,
+   "sha256": "28dfcbff788b9bda80b3a862d7a0eaa00679d2e1969a634346cc8d9980e43899",
+   "geometry": {
+    "meshNodes": 66,
+    "meshes": 66,
+    "triangles": 84632,
+    "vertices": 42452,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.3071,
+      0.086,
+      -0.0871
+     ],
+     "max": [
+      0.3074,
+      1.4346,
+      0.0417
+     ],
+     "size": [
+      0.6145,
+      1.3487,
+      0.1287
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-lymph-upper",
+   "name": "Lymph node groups: head, neck, chest and arm (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-lymph-upper.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 75,
+   "bytes": 573104,
+   "sha256": "e04b0a6204ff7ec70d25a9d09296def4bb3f2ab0894c4a0adf5ef2ad29d0bace",
+   "geometry": {
+    "meshNodes": 75,
+    "meshes": 75,
+    "triangles": 55440,
+    "vertices": 28380,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.2902,
+      1.0811,
+      -0.0931
+     ],
+     "max": [
+      0.2905,
+      1.5985,
+      0.1238
+     ],
+     "size": [
+      0.5807,
+      0.5175,
+      0.2169
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-lymph-lower",
+   "name": "Lymph node groups: abdomen, pelvis and leg (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-lymph-lower.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 80,
+   "bytes": 536264,
+   "sha256": "649d0d87d921eb171a2ecba7c223f5ca871af2d3bec2f595d20fa4b5fc300812",
+   "geometry": {
+    "meshNodes": 80,
+    "meshes": 80,
+    "triangles": 50400,
+    "vertices": 25800,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.151,
+      0.3641,
+      -0.0675
+     ],
+     "max": [
+      0.152,
+      1.2655,
+      0.0949
+     ],
+     "size": [
+      0.303,
+      0.9014,
+      0.1625
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "hubmap-spinal-cord",
+   "name": "Spinal cord (HuBMAP / NLM Visible Human)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/hubmap-spinal-cord.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY 4.0 \u2014 HuBMAP CCF 3D Reference Library (NLM Visible Human Male)",
+   "attribution_recorded": "HuBMAP CCF 3D Reference Object Library, Visible Human Male spinal cord, CC BY 4.0 (https://github.com/hubmapconsortium/ccf-releases)",
+   "source_key": "hubmap-ccf",
+   "source_project": "HuBMAP CCF 3D Reference Object Library",
+   "source_release": "CCF 3D Reference Object Library v1.2",
+   "download_page": "https://github.com/hubmapconsortium/ccf-releases",
+   "licence": "CC BY 4.0",
+   "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ ; library terms at https://humanatlas.io/",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": true,
+   "attribution_text": "HuBMAP CCF 3D Reference Object Library, CC BY 4.0",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 30,
+   "bytes": 264456,
+   "sha256": "54f1a45f60e24be1e8e5f62403b2a3d8bfa819c426b52dad2cd6ce9deb01b935",
+   "geometry": {
+    "meshNodes": 30,
+    "meshes": 30,
+    "triangles": 16358,
+    "vertices": 8993,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0097,
+      1.1,
+      -0.0629
+     ],
+     "max": [
+      0.0097,
+      1.5349,
+      -0.0098
+     ],
+     "size": [
+      0.0194,
+      0.4349,
+      0.0531
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "hubmap-female-repro",
+   "name": "Female reproductive organs (HuBMAP / NLM Visible Human)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/hubmap-female-repro.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY 4.0 \u2014 HuBMAP CCF 3D Reference Library (NLM Visible Human Female)",
+   "attribution_recorded": "HuBMAP CCF 3D Reference Object Library, Visible Human Female uterus, uterine tubes and ovaries, CC BY 4.0 (https://github.com/hubmapconsortium/ccf-releases)",
+   "source_key": "hubmap-ccf",
+   "source_project": "HuBMAP CCF 3D Reference Object Library",
+   "source_release": "CCF 3D Reference Object Library v1.2",
+   "download_page": "https://github.com/hubmapconsortium/ccf-releases",
+   "licence": "CC BY 4.0",
+   "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ ; library terms at https://humanatlas.io/",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": true,
+   "attribution_text": "HuBMAP CCF 3D Reference Object Library, CC BY 4.0",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 18,
+   "bytes": 754076,
+   "sha256": "7f6f9bd1ecef321e3fd496762ebbc05f1b8c47280206c4e5d359829e5f3c3f9f",
+   "geometry": {
+    "meshNodes": 18,
+    "meshes": 18,
+    "triangles": 51899,
+    "vertices": 26787,
+    "materials": 5,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0641,
+      0.8833,
+      -0.0055
+     ],
+     "max": [
+      0.0556,
+      0.9577,
+      0.0497
+     ],
+     "size": [
+      0.1198,
+      0.0744,
+      0.0552
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "hubmap-skin-male",
+   "name": "Body surface, male (MakeHuman)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/mh-skin-male.glb",
+   "file_present": true,
+   "licence_recorded": "CC0 1.0 - MakeHuman 1.1 base mesh, targets and skeleton",
+   "attribution_recorded": "MakeHuman 1.1 base mesh, male macro targets, default skeleton and skin weights (Data Collection AB, Joel Palmius, Jonas Hauquier; originally Manuel Bastioni), released as CC0 (https://github.com/makehumancommunity/makehuman). Modified: posed with its own skeleton to this app's arm and leg positions and scaled to the app's skeleton; simplified.",
+   "source_key": "makehuman",
+   "source_project": "MakeHuman",
+   "source_release": "MakeHuman 1.1 base mesh, targets and skeletons",
+   "download_page": "http://www.makehumancommunity.org/",
+   "licence": "CC0 1.0",
+   "licence_evidence": "http://www.makehumancommunity.org/content/license.html",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "MakeHuman 1.1 base mesh, CC0 1.0",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 7,
+   "bytes": 364852,
+   "sha256": "054a9310c54b35a2d79363e698bd8aa82a0b6bbb365bbe6ea65e6313ceb484fa",
+   "geometry": {
+    "meshNodes": 5,
+    "meshes": 5,
+    "triangles": 25698,
+    "vertices": 12873,
+    "materials": 5,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.4416,
+      0.0542,
+      -0.1089
+     ],
+     "max": [
+      0.4421,
+      1.7125,
+      0.1432
+     ],
+     "size": [
+      0.8837,
+      1.6583,
+      0.252
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "hubmap-skin-female",
+   "name": "Body surface, female (MakeHuman)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/mh-skin-female.glb",
+   "file_present": true,
+   "licence_recorded": "CC0 1.0 - MakeHuman 1.1 base mesh, targets and skeleton",
+   "attribution_recorded": "MakeHuman 1.1 base mesh, female macro targets, default skeleton and skin weights (Data Collection AB, Joel Palmius, Jonas Hauquier; originally Manuel Bastioni), released as CC0 (https://github.com/makehumancommunity/makehuman). Modified: posed with its own skeleton to this app's arm and leg positions and scaled to the app's skeleton; simplified.",
+   "source_key": "makehuman",
+   "source_project": "MakeHuman",
+   "source_release": "MakeHuman 1.1 base mesh, targets and skeletons",
+   "download_page": "http://www.makehumancommunity.org/",
+   "licence": "CC0 1.0",
+   "licence_evidence": "http://www.makehumancommunity.org/content/license.html",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "MakeHuman 1.1 base mesh, CC0 1.0",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 7,
+   "bytes": 364844,
+   "sha256": "fee637977dd994f4f1df2b1fd3cd7dd4bebe99d613503d2f3c14d9c5fae9f107",
+   "geometry": {
+    "meshNodes": 5,
+    "meshes": 5,
+    "triangles": 25698,
+    "vertices": 12871,
+    "materials": 5,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.4422,
+      0.0471,
+      -0.1139
+     ],
+     "max": [
+      0.4427,
+      1.7125,
+      0.1447
+     ],
+     "size": [
+      0.8848,
+      1.6653,
+      0.2586
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "bodyparts3d-brain-skull",
+   "name": "Brain and skull close-up (BodyParts3D)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/bodyparts3d-brain-skull.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan \u2014 BodyParts3D",
+   "attribution_recorded": "BodyParts3D, \u00a9 The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. Meshes merged into named structures, re-centred and re-oriented for 3D Anatomy.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 29,
+   "bytes": 1664956,
+   "sha256": "e11f12700ddd472c5a38a5106f37f95a37a1b873a6602b2d39fa973d89935e92",
+   "geometry": {
+    "meshNodes": 29,
+    "meshes": 29,
+    "triangles": 410518,
+    "vertices": 230857,
+    "materials": 29,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0754,
+      -0.0913,
+      -0.0885
+     ],
+     "max": [
+      0.0757,
+      0.0863,
+      0.1069
+     ],
+     "size": [
+      0.151,
+      0.1777,
+      0.1954
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "bodyparts3d-brain-in-body",
+   "name": "Detailed brain (inside full-body skull)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/bodyparts3d-brain-only.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan \u2014 BodyParts3D",
+   "attribution_recorded": "BodyParts3D, \u00a9 The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. Meshes merged into named structures, re-centred and re-oriented for 3D Anatomy.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 28,
+   "bytes": 450512,
+   "sha256": "ec53c1a041ad4b970da884a9f84925708521d72dc4df9aa62dd84f04a557ae21",
+   "geometry": {
+    "meshNodes": 28,
+    "meshes": 28,
+    "triangles": 97565,
+    "vertices": 54865,
+    "materials": 28,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0695,
+      -0.1246,
+      -0.0816
+     ],
+     "max": [
+      0.0699,
+      0.0804,
+      0.0993
+     ],
+     "size": [
+      0.1394,
+      0.205,
+      0.1809
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "bodyparts3d-brain-vessels",
+   "name": "Brain blood vessels (inside full-body model)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/bodyparts3d-brain-vessels.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan \u2014 BodyParts3D (schematic parts by 3D Anatomy)",
+   "attribution_recorded": "BodyParts3D, \u00a9 The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. Arteries and bones re-centred from BodyParts3D; veins, dural sinuses, capillaries and CSF spaces are schematic additions by 3D Anatomy.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, original",
+   "download_status": "in repository",
+   "mapped_structures": 50,
+   "bytes": 893784,
+   "sha256": "a53d446b37b63f837ca47a99233904e83c8494153aab79ea71c863f00a856690",
+   "geometry": {
+    "meshNodes": 50,
+    "meshes": 50,
+    "triangles": 222122,
+    "vertices": 134045,
+    "materials": 50,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0699,
+      -0.156,
+      -0.0862
+     ],
+     "max": [
+      0.0706,
+      0.0826,
+      0.1
+     ],
+     "size": [
+      0.1405,
+      0.2387,
+      0.1863
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "bodyparts3d-brain-csf",
+   "name": "Brain CSF spaces (inside full-body model)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/bodyparts3d-brain-csf.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan \u2014 BodyParts3D (schematic parts by 3D Anatomy)",
+   "attribution_recorded": "BodyParts3D, \u00a9 The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. Arteries and bones re-centred from BodyParts3D; veins, dural sinuses, capillaries and CSF spaces are schematic additions by 3D Anatomy.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, original",
+   "download_status": "in repository",
+   "mapped_structures": 5,
+   "bytes": 172400,
+   "sha256": "7868210d0db2b6685552bb0f612c4a4fdf6ea14d11893cd17677e0bb2d3ebb2b",
+   "geometry": {
+    "meshNodes": 5,
+    "meshes": 5,
+    "triangles": 51556,
+    "vertices": 27612,
+    "materials": 5,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.071,
+      -0.7472,
+      -0.0925
+     ],
+     "max": [
+      0.0717,
+      0.0825,
+      0.1013
+     ],
+     "size": [
+      0.1428,
+      0.8297,
+      0.1937
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "bodyparts3d-brain-tracts",
+   "name": "Brain and spinal cord tracts (pathway diagrams)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/bodyparts3d-brain-tracts.glb",
+   "file_present": true,
+   "licence_recorded": "Original generated geometry \u2014 3D Anatomy",
+   "attribution_recorded": "Generated pathway diagrams by 3D Anatomy (not scans and not from BodyParts3D): they show the route and crossing level of each tract, continued along the limb nerves to show the whole pathway. Approximation pending expert review.",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 3,
+   "bytes": 89276,
+   "sha256": "9f170469371c10508c378ed8e0c140d6311cdd6a38fd2a780722cd6b47cd45df",
+   "geometry": {
+    "meshNodes": 3,
+    "meshes": 3,
+    "triangles": 26978,
+    "vertices": 13545,
+    "materials": 3,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.2731,
+      -1.1051,
+      -0.0865
+     ],
+     "max": [
+      0.2731,
+      0.0661,
+      0.0147
+     ],
+     "size": [
+      0.5462,
+      1.1713,
+      0.1012
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "bodyparts3d-brain-mening",
+   "name": "Meninges (inside full-body model)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/bodyparts3d-brain-mening.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan \u2014 BodyParts3D (schematic parts by 3D Anatomy)",
+   "attribution_recorded": "BodyParts3D, \u00a9 The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. Arteries and bones re-centred from BodyParts3D; veins, dural sinuses, capillaries and CSF spaces are schematic additions by 3D Anatomy.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, original",
+   "download_status": "in repository",
+   "mapped_structures": 3,
+   "bytes": 340476,
+   "sha256": "fe7debd24020c970ea13a06f383bbe79a7597d3a3f1d6c8e54a1571ec442011a",
+   "geometry": {
+    "meshNodes": 3,
+    "meshes": 3,
+    "triangles": 103892,
+    "vertices": 54998,
+    "materials": 3,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0772,
+      -0.7475,
+      -0.0938
+     ],
+     "max": [
+      0.0777,
+      0.0886,
+      0.1074
+     ],
+     "size": [
+      0.1549,
+      0.836,
+      0.2011
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "bodyparts3d-brain-fossae",
+   "name": "Cranial fossae (inside full-body model)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/bodyparts3d-brain-fossae.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan \u2014 BodyParts3D (schematic parts by 3D Anatomy)",
+   "attribution_recorded": "BodyParts3D, \u00a9 The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. Arteries and bones re-centred from BodyParts3D; veins, dural sinuses, capillaries and CSF spaces are schematic additions by 3D Anatomy.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: bodyparts3d, original",
+   "download_status": "in repository",
+   "mapped_structures": 4,
+   "bytes": 328188,
+   "sha256": "de96b1e3193c07e70a4e7f5c74c7edec7eb922082227b6274b16ddc77bd87488",
+   "geometry": {
+    "meshNodes": 4,
+    "meshes": 4,
+    "triangles": 79101,
+    "vertices": 48580,
+    "materials": 4,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0754,
+      -0.0746,
+      -0.0885
+     ],
+     "max": [
+      0.0757,
+      0.0862,
+      0.1069
+     ],
+     "size": [
+      0.151,
+      0.1608,
+      0.1954
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "bodyparts3d-lungs",
+   "name": "Lungs, airways and diaphragm (inside full-body model)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/bodyparts3d-lungs.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan \u2014 BodyParts3D",
+   "attribution_recorded": "BodyParts3D, \u00a9 The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. Lobes, airways and diaphragm re-centred, scaled and smoothed for 3D Anatomy; the finer airways and alveoli are schematic additions.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 12,
+   "bytes": 421704,
+   "sha256": "f3e4e4bea5c52b69422224d82410cb40a97386ed2f8aedccfbdc75235874dd75",
+   "geometry": {
+    "meshNodes": 12,
+    "meshes": 12,
+    "triangles": 94326,
+    "vertices": 62519,
+    "materials": 12,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.1456,
+      -0.3695,
+      -0.1023
+     ],
+     "max": [
+      0.1517,
+      0.0405,
+      0.117
+     ],
+     "size": [
+      0.2973,
+      0.4099,
+      0.2193
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-alveoli",
+   "name": "Alveoli close-up (gas exchange)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/anatomyverse-alveoli.glb",
+   "file_present": true,
+   "licence_recorded": "3D Anatomy schematic model",
+   "attribution_recorded": "Schematic model made for 3D Anatomy. It is magnified about 200 times and is not to scale; the number of alveoli and capillary loops is simplified.",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 8,
+   "bytes": 150948,
+   "sha256": "3565f20fa3b2ac08a93539d4abe43dbf17fa29452b3176aa50bde5ac98f31814",
+   "geometry": {
+    "meshNodes": 8,
+    "meshes": 8,
+    "triangles": 36208,
+    "vertices": 19194,
+    "materials": 8,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.2024,
+      -0.1373,
+      -0.0761
+     ],
+     "max": [
+      0.1484,
+      0.1482,
+      0.0677
+     ],
+     "size": [
+      0.3507,
+      0.2855,
+      0.1438
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-diasupply",
+   "name": "Diaphragm blood and nerve supply (schematic)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/anatomyverse-diasupply.glb",
+   "file_present": true,
+   "licence_recorded": "3D Anatomy schematic model",
+   "attribution_recorded": "Schematic vessels and nerves drawn by 3D Anatomy on the BodyParts3D diaphragm. Routes are simplified and the vessels are drawn thicker than real.",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 6,
+   "bytes": 61020,
+   "sha256": "59e6d4d035d094d82d4e612c350eda16e41727722f530c0dbe494179e9eb1541",
+   "geometry": {
+    "meshNodes": 5,
+    "meshes": 5,
+    "triangles": 16788,
+    "vertices": 8574,
+    "materials": 5,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.1321,
+      -0.3441,
+      -0.0772
+     ],
+     "max": [
+      0.1288,
+      0.0552,
+      0.1162
+     ],
+     "size": [
+      0.2609,
+      0.3993,
+      0.1935
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-limbs",
+   "name": "Limb muscles and bones (BodyParts3D)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/anatomyverse-limbs.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan - BodyParts3D",
+   "attribution_recorded": "BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. Muscles and bones simplified, scaled and posed for 3D Anatomy.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 576,
+   "bytes": 2451496,
+   "sha256": "7e88e504952678cd1a6d315437cba5eeca2f84ed0cfc71c9d2d1a9ed49001fe9",
+   "geometry": {
+    "meshNodes": 576,
+    "meshes": 576,
+    "triangles": 226778,
+    "vertices": 119185,
+    "materials": 470,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.428,
+      0.0656,
+      -0.1102
+     ],
+     "max": [
+      0.4285,
+      1.666,
+      0.1599
+     ],
+     "size": [
+      0.8564,
+      1.6004,
+      0.27
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-organs",
+   "name": "Detailed organs, vessels and trunk bones (BodyParts3D)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/anatomyverse-organs.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 2.1 Japan - BodyParts3D",
+   "attribution_recorded": "BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. Meshes simplified and scaled for 3D Anatomy.",
+   "source_key": "bodyparts3d",
+   "source_project": "BodyParts3D",
+   "source_release": "BodyParts3D 2.1 (the release the app's meshes came from)",
+   "download_page": "https://lifesciencedb.jp/bp3d/",
+   "licence": "CC BY-SA 2.1 Japan",
+   "licence_evidence": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY-SA 2.1 Japan \u2014 modified",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 68,
+   "bytes": 740852,
+   "sha256": "85f8cf951e91f572e87fe80b5f0966a6d856701e319a7ef9cbe6875bdc744f30",
+   "geometry": {
+    "meshNodes": 56,
+    "meshes": 56,
+    "triangles": 95758,
+    "vertices": 48517,
+    "materials": 52,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.1554,
+      0.826,
+      -0.094
+     ],
+     "max": [
+      0.1587,
+      1.5302,
+      0.1347
+     ],
+     "size": [
+      0.3141,
+      0.7042,
+      0.2286
+     ]
+    }
+   },
+   "embedded_copyright": "BodyParts3D (c) The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en . Decimated, converted and modified for AnatomyVerse; derived files remain under CC BY-SA. Source: https://lifesciencedb.jp/bp3d/",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-limbsupply",
+   "name": "Limb arteries, veins and nerves (schematic)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/anatomyverse-limbsupply.glb",
+   "file_present": true,
+   "licence_recorded": "3D Anatomy schematic model",
+   "attribution_recorded": "Courses of the main limb arteries, veins and nerves drawn by 3D Anatomy on the BodyParts3D limb bones. Routes are simplified and the tubes are drawn thicker than real.",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 28,
+   "bytes": 128100,
+   "sha256": "f06798b8f7c7a98423a16c2a07a313760426c223e03c3c4b7f1f386c3ec8d1e6",
+   "geometry": {
+    "meshNodes": 28,
+    "meshes": 28,
+    "triangles": 31068,
+    "vertices": 15714,
+    "materials": 28,
+    "compressed": true,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.3609,
+      0.095,
+      -0.0597
+     ],
+     "max": [
+      0.3619,
+      1.3923,
+      0.0883
+     ],
+     "size": [
+      0.7228,
+      1.2973,
+      0.148
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-nerves",
+   "name": "Nerves: cranial, brachial plexus, cauda equina, spinal roots and limb nerves (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-nerves.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 26,
+   "bytes": 815460,
+   "sha256": "f2e0ac8312a49d9a196db27745025f853ba01fd7fafef3ba4aa4fa4bc46dc24c",
+   "geometry": {
+    "meshNodes": 26,
+    "meshes": 26,
+    "triangles": 54567,
+    "vertices": 29302,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.3391,
+      0.1075,
+      -0.0867
+     ],
+     "max": [
+      0.3395,
+      1.633,
+      0.088
+     ],
+     "size": [
+      0.6786,
+      1.5255,
+      0.1747
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-brainstem",
+   "name": "Brainstem and pituitary gland (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-brainstem.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 1,
+   "bytes": 282872,
+   "sha256": "916abed6a2cf7724d853800aba69101ca520d4e0acb1a7c74c67d89004084dd5",
+   "geometry": {
+    "meshNodes": 1,
+    "meshes": 1,
+    "triangles": 20106,
+    "vertices": 10063,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0205,
+      1.5388,
+      -0.0361
+     ],
+     "max": [
+      0.0205,
+      1.6175,
+      0.0083
+     ],
+     "size": [
+      0.041,
+      0.0786,
+      0.0444
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-neckvessels",
+   "name": "Neck arteries and veins (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-neckvessels.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 10,
+   "bytes": 151364,
+   "sha256": "d52cc0a430a1b38a7a10dfdba6712750acc730b2d9eb9e9f74458c0ac5a8d55c",
+   "geometry": {
+    "meshNodes": 10,
+    "meshes": 10,
+    "triangles": 10064,
+    "vertices": 5206,
+    "materials": 2,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.046,
+      1.3952,
+      -0.0198
+     ],
+     "max": [
+      0.046,
+      1.5742,
+      0.0373
+     ],
+     "size": [
+      0.0919,
+      0.179,
+      0.0571
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-neckvessels-skull",
+   "name": "Carotid and vertebral arteries at the skull base (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-neckvessels-skull.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 4,
+   "bytes": 107556,
+   "sha256": "afecb4fda6c65f1d3494c686651810b341e05de86021159ac5b1186a9cc9b8e7",
+   "geometry": {
+    "meshNodes": 4,
+    "meshes": 4,
+    "triangles": 7384,
+    "vertices": 3746,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0368,
+      1.4992,
+      -0.0307
+     ],
+     "max": [
+      0.0368,
+      1.6039,
+      0.0265
+     ],
+     "size": [
+      0.0736,
+      0.1048,
+      0.0572
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-phrenic",
+   "name": "Phrenic nerves (generated course)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/anatomyverse-phrenic.glb",
+   "file_present": true,
+   "licence_recorded": "3D Anatomy generated model (original work, no third-party mesh)",
+   "attribution_recorded": "Generated course of the phrenic nerves built by 3D Anatomy from published anatomical descriptions and placed against the displayed heart, great vessels and diaphragm. An approximation pending expert review.",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 2,
+   "bytes": 66472,
+   "sha256": "1a4f3241331047afe57b7a52f7b0c5031db6a879973e65fc8d6ab96edafb7445",
+   "geometry": {
+    "meshNodes": 2,
+    "meshes": 2,
+    "triangles": 5760,
+    "vertices": 2960,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.1253,
+      1.2026,
+      -0.0353
+     ],
+     "max": [
+      0.1283,
+      1.5054,
+      0.1133
+     ],
+     "size": [
+      0.2536,
+      0.3028,
+      0.1486
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-mesenteric",
+   "name": "Inferior mesenteric artery branches (generated)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/anatomyverse-mesenteric.glb",
+   "file_present": true,
+   "licence_recorded": "3D Anatomy generated model (original work, no third-party mesh)",
+   "attribution_recorded": "Generated branches of the inferior mesenteric artery (left colic and sigmoid arteries) built by 3D Anatomy and snapped to the displayed colon. An approximation pending expert review.",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 1,
+   "bytes": 19768,
+   "sha256": "8422dd290420fe962d6d14f3e2d107429a2b08d591388a0996ef2468ee85777a",
+   "geometry": {
+    "meshNodes": 1,
+    "meshes": 1,
+    "triangles": 1280,
+    "vertices": 680,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      0.0079,
+      0.9409,
+      0.0132
+     ],
+     "max": [
+      0.0682,
+      1.0488,
+      0.0651
+     ],
+     "size": [
+      0.0603,
+      0.1078,
+      0.0519
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-vulva",
+   "name": "Vulva: labia, clitoris and mons pubis (generated)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/anatomyverse-vulva.glb",
+   "file_present": true,
+   "licence_recorded": "3D Anatomy generated model (original work, no third-party mesh)",
+   "attribution_recorded": "Original 3D Anatomy model built procedurally with no third-party mesh. Proportions are an approximation pending expert review.",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 5,
+   "bytes": 291528,
+   "sha256": "7874e896b5a906b7eca2aca0d0977ec232279928c043f4cc41c6b6095bdd02eb",
+   "geometry": {
+    "meshNodes": 5,
+    "meshes": 5,
+    "triangles": 20478,
+    "vertices": 10255,
+    "materials": 5,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0274,
+      0.7831,
+      0.0074
+     ],
+     "max": [
+      0.0274,
+      0.869,
+      0.054
+     ],
+     "size": [
+      0.0548,
+      0.0859,
+      0.0467
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "makehuman-scrotum",
+   "name": "Scrotum (MakeHuman)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/makehuman-scrotum.glb",
+   "file_present": true,
+   "licence_recorded": "CC0 1.0 - MakeHuman 1.1 base mesh genital helper",
+   "attribution_recorded": "MakeHuman 1.1 base mesh, genital helper geometry (Data Collection AB, Joel Palmius, Jonas Hauquier; originally Manuel Bastioni), released as CC0. Modified: sac part only, posed with the body, lengthened and widened so it encloses the testes and epididymides, subdivided and smoothed. Artist-made, not a scan.",
+   "source_key": "makehuman",
+   "source_project": "MakeHuman",
+   "source_release": "MakeHuman 1.1 base mesh, targets and skeletons",
+   "download_page": "http://www.makehumancommunity.org/",
+   "licence": "CC0 1.0",
+   "licence_evidence": "http://www.makehumancommunity.org/content/license.html",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "MakeHuman 1.1 base mesh, CC0 1.0",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 1,
+   "bytes": 59928,
+   "sha256": "5fcde93ad8d57539f8981216362bf610bbdb104b5e3baaced5461866086cca8e",
+   "geometry": {
+    "meshNodes": 1,
+    "meshes": 1,
+    "triangles": 4192,
+    "vertices": 2098,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0402,
+      0.7223,
+      0.0278
+     ],
+     "max": [
+      0.0375,
+      0.8339,
+      0.0774
+     ],
+     "size": [
+      0.0776,
+      0.1116,
+      0.0496
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-scrotum",
+   "name": "Scrotum and spermatic cords (ductus deferens from Z-Anatomy, rest generated)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/anatomyverse-scrotum.glb",
+   "file_present": true,
+   "licence_recorded": "Mixed: CC BY-SA 4.0 (Z-Anatomy ductus deferens) and 3D Anatomy generated model",
+   "attribution_recorded": "Ductus deferens: Z-Anatomy, CC BY-SA 4.0 (derived from BodyParts3D, CC BY-SA 2.1 Japan). Scrotum, cord sheath, testicular artery and pampiniform plexus: original 3D Anatomy models built procedurally, approximate and pending expert review.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "mixed: original, z-anatomy",
+   "download_status": "in repository",
+   "mapped_structures": 5,
+   "bytes": 295964,
+   "sha256": "493fea5d56226914fa17b767a0b53201d4a8aebc8a71589084f8c6f7d0064511",
+   "geometry": {
+    "meshNodes": 5,
+    "meshes": 5,
+    "triangles": 20644,
+    "vertices": 10468,
+    "materials": 5,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0561,
+      0.7226,
+      -0.0338
+     ],
+     "max": [
+      0.0561,
+      0.892,
+      0.0832
+     ],
+     "size": [
+      0.1123,
+      0.1694,
+      0.117
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-male-urethra",
+   "name": "Male urethra (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-male-urethra.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy, the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan). Tube thickened for display.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 1,
+   "bytes": 21532,
+   "sha256": "5548162e55bba0dd4222e5cf79441ebf9dcf0e00580063894d45c6669c3f0a8d",
+   "geometry": {
+    "meshNodes": 1,
+    "meshes": 1,
+    "triangles": 1440,
+    "vertices": 732,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0018,
+      0.7449,
+      -0.018
+     ],
+     "max": [
+      0.0018,
+      0.8308,
+      0.0878
+     ],
+     "size": [
+      0.0036,
+      0.0858,
+      0.1057
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "hubmap-ejaculatory-duct",
+   "name": "Ejaculatory ducts (HuBMAP Human Reference Atlas)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/hubmap-ejaculatory-duct.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY 4.0 \u2014 HuBMAP Human Reference Atlas, release HBM229.TSCH.665",
+   "attribution_recorded": "HuBMAP Human Reference Atlas, 3D Reference Organ for Prostate, Male v1.1 (HBM229.TSCH.665, DOI 10.48539/HBM229.TSCH.665), CC BY 4.0. Creators: Kristen Browne and Heidi Schlehlein. Data from the Visible Human Male, US National Library of Medicine. Changes: the two ejaculatory ducts were separated, rotated to the app frame, scaled 0.945, positioned to the app prostate and simplified to 6,000 triangles each; true size, not enlarged. Left and right are assigned by position and are pending expert verification. Not expert-validated.",
+   "source_key": "hubmap-ccf",
+   "source_project": "HuBMAP CCF 3D Reference Object Library",
+   "source_release": "CCF 3D Reference Object Library v1.2",
+   "download_page": "https://github.com/hubmapconsortium/ccf-releases",
+   "licence": "CC BY 4.0",
+   "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ ; library terms at https://humanatlas.io/",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": true,
+   "attribution_text": "HuBMAP CCF 3D Reference Object Library, CC BY 4.0",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 2,
+   "bytes": 217460,
+   "sha256": "397ac7590799709e4001d5fb63cf323ce1cf60b25a0f0b09bfe3ced2706655ff",
+   "geometry": {
+    "meshNodes": 2,
+    "meshes": 2,
+    "triangles": 12000,
+    "vertices": 6000,
+    "materials": 0,
+    "compressed": false,
+    "quantized": false,
+    "bounds": {
+     "min": [
+      -0.0015,
+      0.8124,
+      -0.024
+     ],
+     "max": [
+      0.0017,
+      0.8317,
+      -0.0118
+     ],
+     "size": [
+      0.0032,
+      0.0192,
+      0.0123
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-cord-vessels-nerve",
+   "name": "Testicular arteries and veins, genital branch of genitofemoral nerve (Z-Anatomy centrelines)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-cord-vessels-nerve.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy, the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan). Changes: the Z-Anatomy curve objects (testicular artery, testicular vein, genital branch of the genitofemoral nerve, left and right) were converted to tube meshes at the source bevel of 0.5 mm radius and rotated to the app frame; no scaling. Tube ends are open. Pending expert review.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 6,
+   "bytes": 622896,
+   "sha256": "14499d1a1435bd58893d07af0fcb652f448bb36149032f48ece80a63bc88831e",
+   "geometry": {
+    "meshNodes": 6,
+    "meshes": 6,
+    "triangles": 42048,
+    "vertices": 21096,
+    "materials": 0,
+    "compressed": false,
+    "quantized": false,
+    "bounds": {
+     "min": [
+      -0.0693,
+      0.728,
+      -0.0183
+     ],
+     "max": [
+      0.0693,
+      1.1047,
+      0.0536
+     ],
+     "size": [
+      0.1385,
+      0.3767,
+      0.0719
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-pelvic-floor",
+   "name": "Pelvic floor muscles, tendinous arch and external anal sphincter (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-pelvic-floor.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy, the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan). Changes: the Z-Anatomy meshes (coccygeus, iliococcygeus, pubococcygeus, pubo-analis muscles, tendinous arch of levator ani, external anal sphincter; left and right) were rotated to the app frame and fitted to the app pelvis with the same scale-and-shift used for the Z-Anatomy joints and ligaments (x 1.067, y 0.967 + 5.8 cm, z 1.067 + 1.4 cm). No other change. Pending expert review.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 12,
+   "bytes": 291976,
+   "sha256": "59a10e30b80d0003b4b88a9a8ed33fe3cbcee1dc7263905b88789a45a2ee32dc",
+   "geometry": {
+    "meshNodes": 12,
+    "meshes": 12,
+    "triangles": 15800,
+    "vertices": 7896,
+    "materials": 0,
+    "compressed": false,
+    "quantized": false,
+    "bounds": {
+     "min": [
+      -0.0499,
+      0.8319,
+      -0.069
+     ],
+     "max": [
+      0.0499,
+      0.9067,
+      0.0356
+     ],
+     "size": [
+      0.0999,
+      0.0749,
+      0.1045
+     ]
+    }
+   },
+   "embedded_copyright": "Z-Anatomy (G. Kervyn et al.), CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ , derived from BodyParts3D (c) DBCLS, CC BY-SA 2.1 Japan. Converted, simplified and modified for 3D Anatomy; derived files remain under CC BY-SA. Source: https://github.com/LluisV/Z-Anatomy",
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-oral",
+   "name": "Gums, palate, uvula, tongue and salivary glands (Z-Anatomy, hard palate generated)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-oral.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy, the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan). The tongue was smoothed by subdivision. The hard palate is a generated sheet fitted to the bone. Pending expert review.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 8,
+   "bytes": 470872,
+   "sha256": "af3d07132197cb2881c7b99d40aa8173f4be3306272ed5f104dda4412cffc650",
+   "geometry": {
+    "meshNodes": 8,
+    "meshes": 8,
+    "triangles": 32927,
+    "vertices": 16640,
+    "materials": 8,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.065,
+      1.4973,
+      0.0032
+     ],
+     "max": [
+      0.065,
+      1.5765,
+      0.0915
+     ],
+     "size": [
+      0.13,
+      0.0792,
+      0.0882
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-oral2",
+   "name": "Taste papillae and oral cavity space (generated)",
+   "kind": "gltf",
+   "fidelity": "schematic",
+   "file": "models/anatomyverse-oral2.glb",
+   "file_present": true,
+   "licence_recorded": "3D Anatomy generated model (original work, no third-party mesh)",
+   "attribution_recorded": "Original 3D Anatomy models built procedurally from published anatomical descriptions on top of the Z-Anatomy tongue (CC BY-SA 4.0). Approximate; the oral cavity is a schematic volume. Pending expert review.",
+   "source_key": "original",
+   "source_project": "Original 3D Anatomy work",
+   "source_release": "this repository",
+   "download_page": null,
+   "licence": "MIT",
+   "licence_evidence": "this repository",
+   "commercial_use": true,
+   "share_alike": false,
+   "attribution_required": false,
+   "attribution_text": "3D Anatomy",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "A",
+   "classification_text": "approved for commercial integration",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 2,
+   "bytes": 206380,
+   "sha256": "72281d2f195ae98cb491de607146a2673deadb8aadaea646cc04f3d7084c15aa",
+   "geometry": {
+    "meshNodes": 2,
+    "meshes": 2,
+    "triangles": 13768,
+    "vertices": 7606,
+    "materials": 2,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0172,
+      1.5136,
+      0.0338
+     ],
+     "max": [
+      0.0172,
+      1.553,
+      0.0781
+     ],
+     "size": [
+      0.0344,
+      0.0394,
+      0.0444
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "anatomyverse-thirdmolars",
+   "name": "Third molars (adapted from Z-Anatomy second molars)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/anatomyverse-thirdmolars.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy (adapted)",
+   "attribution_recorded": "Adapted from the Z-Anatomy second molar meshes (CC BY-SA 4.0, derived from BodyParts3D CC BY-SA 2.1 Japan): copied, scaled to 88%, moved behind the second molar and splayed slightly. Z-Anatomy has no third molar, so position and size are approximate and pending dental review.",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 4,
+   "bytes": 71048,
+   "sha256": "2c765b1e0c9ffcd77f9ea5d8e143609ae3a94893e23725e4bbbde4d0265d4bf6",
+   "geometry": {
+    "meshNodes": 4,
+    "meshes": 4,
+    "triangles": 4800,
+    "vertices": 2408,
+    "materials": 4,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0346,
+      1.5194,
+      0.0295
+     ],
+     "max": [
+      0.0346,
+      1.557,
+      0.0449
+     ],
+     "size": [
+      0.0693,
+      0.0376,
+      0.0154
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-pituitary",
+   "name": "Pituitary gland (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-pituitary.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 1,
+   "bytes": 15184,
+   "sha256": "a40fb660a01066929575dbc79bed8c2e37b3f43a4ce11a3b0a573df9e18e428b",
+   "geometry": {
+    "meshNodes": 1,
+    "meshes": 1,
+    "triangles": 950,
+    "vertices": 517,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.006,
+      1.5952,
+      0.0123
+     ],
+     "max": [
+      0.006,
+      1.6077,
+      0.0214
+     ],
+     "size": [
+      0.0119,
+      0.0126,
+      0.0091
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-cerebrum",
+   "name": "Cerebrum (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-cerebrum.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 1,
+   "bytes": 455816,
+   "sha256": "c36e828a05c90fa29d0d0137e7fbebd4e96b53aed4b8d4d79f4357c7d0371408",
+   "geometry": {
+    "meshNodes": 1,
+    "meshes": 1,
+    "triangles": 32468,
+    "vertices": 16238,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0648,
+      1.5867,
+      -0.097
+     ],
+     "max": [
+      0.0648,
+      1.6962,
+      0.0778
+     ],
+     "size": [
+      0.1297,
+      0.1095,
+      0.1749
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  },
+  {
+   "asset_id": "zanatomy-cerebellum",
+   "name": "Cerebellum (Z-Anatomy)",
+   "kind": "gltf",
+   "fidelity": "anatomical",
+   "file": "models/zanatomy-cerebellum.glb",
+   "file_present": true,
+   "licence_recorded": "CC BY-SA 4.0 \u2014 Z-Anatomy",
+   "attribution_recorded": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "source_key": "z-anatomy",
+   "source_project": "Z-Anatomy \u2014 the libre 3D atlas of anatomy",
+   "source_release": "models-of-human-anatomy, commit 22d77228 (Startup.blend inside Z-Anatomy.zip)",
+   "download_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence": "CC BY-SA 4.0",
+   "licence_evidence": "https://github.com/Z-Anatomy/models-of-human-anatomy \u2014 License.txt and README statement, checked 29 Oct 2026",
+   "commercial_use": true,
+   "share_alike": true,
+   "attribution_required": true,
+   "attribution_text": "Z-Anatomy \u2014 the libre 3D atlas of anatomy, CC BY-SA 4.0, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+   "modification_allowed": true,
+   "redistribution_allowed": true,
+   "classification": "B",
+   "classification_text": "commercial use permitted subject to conditions",
+   "classification_note": "",
+   "download_status": "in repository",
+   "mapped_structures": 1,
+   "bytes": 202952,
+   "sha256": "dcacd0b2f69ad2e87f7fcbd8bd14924a9b0c3fcb07bcf19884593d484073ddf2",
+   "geometry": {
+    "meshNodes": 1,
+    "meshes": 1,
+    "triangles": 14247,
+    "vertices": 7265,
+    "materials": 1,
+    "compressed": false,
+    "quantized": true,
+    "bounds": {
+     "min": [
+      -0.0491,
+      1.5602,
+      -0.0801
+     ],
+     "max": [
+      0.0491,
+      1.6131,
+      -0.0091
+     ],
+     "size": [
+      0.0982,
+      0.0529,
+      0.0709
+     ]
+    }
+   },
+   "embedded_copyright": null,
+   "geometry_inspected": true
+  }
+ ]
+}

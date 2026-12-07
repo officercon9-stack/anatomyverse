@@ -1,0 +1,20 @@
+{
+ "asset": "models/zanatomy-pelvic-floor.glb",
+ "compare": "pipeline/reports/demo_z_pelvic_floor.glb",
+ "licence": "CC BY-SA 4.0 — Z-Anatomy, derived from BodyParts3D (CC BY-SA 2.1 Japan)",
+ "measured": "file      zanatomy-pelvic-floor.glb\nstructures 12 of 12 shown\ntriangles  15,800 shown / 15,800 total\nsize       99.9 x 74.9 x 104.5 mm\ncentre     0.0, 869.3, -16.7 mm\ncompare    demo_z_pelvic_floor.glb (hidden)",
+ "views": [
+  "front",
+  "left",
+  "top"
+ ],
+ "files": [
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/pelvicfloor_ship_vs_factory_front.png",
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/pelvicfloor_ship_vs_factory_left.png",
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/pelvicfloor_ship_vs_factory_top.png",
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/pelvicfloor_ship_vs_factory_overlay.png"
+ ],
+ "errors": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ]
+}
