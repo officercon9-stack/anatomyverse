@@ -1,3 +1,22 @@
+  function confirmed(cam, W, H, ev, occ, x, y, z) {
+    var cp = cam.position, dx = x - cp.x, dy = y - cp.y, dz = z - cp.z, len = Math.sqrt(dx * dx + dy * dy + dz * dz);
+    if (len < 1e-6) return false;
+    var pr = project(cam, W, H, [x, y, z]); if (!pr) return false;
+    var list = [], i;
+    for (i = 0; i < occ.length; i++) list.push(occ[i].o);
+    for (i = 0; i < ev.meshes.length; i++) if (list.indexOf(ev.meshes[i]) < 0) list.push(ev.meshes[i]);
+    /* the point and its immediate surroundings must read as this structure on screen, so a sample
+       grazing the silhouette of whatever covers it (a testis at the edge of the scrotal sac) is refused */
+    for (var k = 0; k < 3; k++) {
+      var px = pr[0] + (k === 1 ? 2 : k === 2 ? -2 : 0), py = pr[1] + (k === 1 ? 2 : k === 2 ? -2 : 0);
+      RC.setFromCamera({ x: px / W * 2 - 1, y: -(py / H * 2 - 1) }, cam);
+      RC.near = 0.002; RC.far = len + 0.25;
+      var h = RC.intersectObjects(list, false);
+      if (!h.length) return false;
+      if (!ownMesh(ev, h[0].object) && h[0].distance < len - 0.0012) return false;
+    }
+    return true;
+  }
 /* Smart label management for the 3D lab.
    Modes: clean (default, selected structure only), smart (collision-free labels with leader lines,
    density by screen size and zoom, region clusters), index (searchable list of every structure).
@@ -20,6 +39,8 @@
     '#avsl .ln.sel{stroke:#00e5ff;stroke-width:1.6}',
     '#avsl .dt{fill:#fff;stroke:rgba(10,20,50,.9);stroke-width:1}',
     '#avsl .dt.sel{fill:#00e5ff}',
+    '#avsl .ln.hid{stroke-dasharray:3 3}',
+    '#avsl .dt.hid{fill:transparent;stroke:#bcd7ff;stroke-width:1.4}',
     '#avsl .lb{position:absolute;left:0;top:0;pointer-events:auto;cursor:pointer;display:flex;align-items:center;gap:4px;box-sizing:border-box;height:18px;max-width:150px;padding:0 7px;border-radius:9px;background:rgba(10,22,52,.88);color:#eaf2ff;border:1px solid rgba(160,190,240,.45);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;touch-action:manipulation;transition:transform .12s ease-out,opacity .12s}',
     '#avsl .lb.sel{height:auto;min-height:22px;max-width:190px;white-space:normal;padding:3px 9px;border-radius:11px;background:#06314a;border:1.5px solid #00e5ff;color:#fff;font-size:12px;box-shadow:0 2px 10px rgba(0,0,0,.45)}',
     '#avsl .lb.cl{border-style:dashed;background:rgba(32,26,70,.9);border-color:rgba(200,170,255,.7)}',
@@ -169,7 +190,7 @@
         var kids = [];
         s.scene.traverse(function (o) {
           if (!o.isMesh || !o.userData) return;
-          var id = o.userData.structureId; if (!id || (id.indexOf(sel + '-') !== 0 && !aliasKid(sel, id))) return;
+          var id = o.userData.structureId; if (!id || (id.indexOf(sel + '-') !== 0 && !aliasKid(sel, id) && !isDescendant(R, sel, id))) return;
           if (!chainVisible(o) || !meshOpaque(o)) return;
           kids.push(o);
         });
@@ -178,6 +199,9 @@
     } catch (e) {}
     return by;
   }
+
+  /* true when record `id` sits below `anc` in the parentId hierarchy */
+  function isDescendant(R, anc, id) { for (var p = R[id] && R[id].parentId, n = 0; p && n < 12; p = R[p] && R[p].parentId, n++) if (p === anc) return true; return false; }
 
   /* aggregate records whose parts carry other ids (lungs -> lobes, hand and foot bones -> named bones) */
   function aliasKid(sel, id) {
@@ -217,20 +241,118 @@
       box: [(mn[0] + mx[0]) / 2, (mn[1] + mx[1]) / 2, (mn[2] + mx[2]) / 2] };
   }
 
-  function anchor(cam, W, H, ev) {
+  /* ---- visible-surface anchoring -------------------------------------------------------------
+     The dot of a label must sit on a part of the structure that can actually be seen from the
+     camera. The old rule (surface sample nearest the centroid) could land behind another
+     structure, so the leader line pointed at the neighbour: "Scrotum" ended on the penis, which
+     hangs in front of the scrotal sac. Each candidate is now tested with a ray from the camera;
+     the first candidate whose ray reaches it before any other opaque mesh is used. */
+  var occCache = { k: null, list: null }, anchCache = {}, anchCacheKey = '', anchDeadline = 0;
+  function opaqueEnough(o) {
+    var mt = o.material; if (Array.isArray(mt)) mt = mt[0]; if (!mt) return false;
+    if (mt.visible === false) return false;
+    return mt.opacity === undefined || mt.opacity >= 0.8;
+  }
+  function occluders(sk) {
+    if (occCache.k === sk && occCache.list) return occCache.list;
+    var r = sc(), out = [];
+    if (r) r.scene.traverse(function (o) {
+      if (!o.isMesh || o.isInstancedMesh || !o.geometry || !chainVisible(o) || !opaqueEnough(o)) return;
+      var g = o.geometry, tri = g.index ? g.index.count / 3 : (g.attributes && g.attributes.position ? g.attributes.position.count / 3 : 0);
+      if (!tri || tri > 60000) return;                       // body-skin sized shells would hide everything: not occluders
+      var b = worldBox(o); if (!b) return;
+      out.push({ o: o, b: b });
+    });
+    occCache = { k: sk, list: out }; return out;
+  }
+  function rayHitsBox(ox, oy, oz, dx, dy, dz, len, b) {
+    var t0 = 0, t1 = len, o = [ox, oy, oz], d = [dx, dy, dz];
+    for (var k = 0; k < 3; k++) {
+      if (Math.abs(d[k]) < 1e-9) { if (o[k] < b[k] - 0.003 || o[k] > b[k + 3] + 0.003) return false; continue; }
+      var a = (b[k] - 0.003 - o[k]) / d[k], c = (b[k + 3] + 0.003 - o[k]) / d[k];
+      if (a > c) { var t = a; a = c; c = t; }
+      if (a > t0) t0 = a; if (c < t1) t1 = c; if (t0 > t1) return false;
+    }
+    return true;
+  }
+  var RC = null;
+  function ownMesh(ev, obj) {
+    for (var i = 0; i < ev.meshes.length; i++) if (ev.meshes[i] === obj) return true;
+    return false;
+  }
+  var RC = null;
+  /* Pick the anchor in screen space, with exactly the test that decides what the viewer sees: a ray
+     through the candidate's pixel must meet this structure before anything else. Samples that merely
+     graze the edge of whatever covers them (a testis inside the scrotal sac) are refused, so the dot
+     never ends up on a neighbour — which is how "Scrotum" came to point at the penis. */
+  function visiblePoint(cam, W, H, ev, P, order) {
+    var s = sc(); if (!s) return -1;
+    if (!RC) RC = new s.raycaster.constructor();
+    var occ = occluders(anchCacheKey), i;
+    var cp = cam.position, t0 = performance.now(), hits = [], tried = 0;
+    if (performance.now() > anchDeadline) return -2;        // out of time this frame: caller keeps the cheap anchor
+    for (var q = 0; q < order.length && tried < 10 && hits.length < 4; q++) {
+      var k = order[q], x = P[k], y = P[k + 1], z = P[k + 2];
+      var dx = x - cp.x, dy = y - cp.y, dz = z - cp.z, len = Math.sqrt(dx * dx + dy * dy + dz * dz); if (len < 1e-6) continue;
+      var pr = project(cam, W, H, [x, y, z]); if (!pr || pr[0] < 0 || pr[0] > W || pr[1] < 0 || pr[1] > H) continue;
+      tried++;
+      var ok = true;
+      var nray = hits.length ? 1 : 3;                 // first acceptance also checks two neighbouring pixels, so edges are refused
+      for (var o2 = 0; o2 < nray && ok; o2++) {
+        var px = pr[0] + (o2 === 1 ? 2 : o2 === 2 ? -2 : 0), py = pr[1] + (o2 === 1 ? 2 : o2 === 2 ? -2 : 0);
+        RC.setFromCamera({ x: px / W * 2 - 1, y: -(py / H * 2 - 1) }, cam);
+        RC.near = 0.002; RC.far = len + 0.3;
+        var rd = RC.ray.direction, ro = RC.ray.origin, list = [];
+        for (i = 0; i < occ.length; i++) if (rayHitsBox(ro.x, ro.y, ro.z, rd.x, rd.y, rd.z, RC.far, occ[i].b)) list.push(occ[i].o);
+        for (i = 0; i < ev.meshes.length; i++) if (list.indexOf(ev.meshes[i]) < 0) list.push(ev.meshes[i]);
+        var h = RC.intersectObjects(list, false);
+        if (!h.length || !ownMesh(ev, h[0].object)) ok = false;
+      }
+      if (ok) hits.push(k);
+      if (performance.now() - t0 > 12 || performance.now() > anchDeadline) break;
+    }
+    if (!hits.length) return -1;
+    var mx = 0, my = 0, mz = 0, j;
+    for (j = 0; j < hits.length; j++) { mx += P[hits[j]]; my += P[hits[j] + 1]; mz += P[hits[j] + 2]; }
+    mx /= hits.length; my /= hits.length; mz /= hits.length;
+    var bi = hits[0], bd = 1e18;
+    for (j = 0; j < hits.length; j++) {
+      var d = (P[hits[j]] - mx) * (P[hits[j]] - mx) + (P[hits[j] + 1] - my) * (P[hits[j] + 1] - my) + (P[hits[j] + 2] - mz) * (P[hits[j] + 2] - mz);
+      if (d < bd) { bd = d; bi = hits[j]; }
+    }
+    return bi;
+  }
+  function anchor(cam, W, H, ev, legacy) {
     var cp = cam.position, P = [], i, n = 0, cx = 0, cy = 0, cz = 0;
     for (i = 0; i < ev.meshes.length; i++) { var a = samples(ev.meshes[i]); for (var j = 0; j < a.length; j += 3) { P.push(a[j], a[j + 1], a[j + 2]); cx += a[j]; cy += a[j + 1]; cz += a[j + 2]; n++; } }
     if (!n) return project(cam, W, H, ev.box);
     cx /= n; cy /= n; cz /= n;
-    var tx = cp.x - cx, ty = cp.y - cy, tz = cp.z - cz, bi = -1, bd = 1e18;
+    var tx = cp.x - cx, ty = cp.y - cy, tz = cp.z - cz, bi = -1, bd = 1e18, order = [];
     for (i = 0; i < P.length; i += 3) {
       if ((P[i] - cx) * tx + (P[i + 1] - cy) * ty + (P[i + 2] - cz) * tz < 0) continue;   // keep the camera-facing half
       var d = (P[i] - cx) * (P[i] - cx) + (P[i + 1] - cy) * (P[i + 1] - cy) + (P[i + 2] - cz) * (P[i + 2] - cz);
+      order.push([d, i]);
       if (d < bd) { bd = d; bi = i; }
     }
     if (bi < 0) bi = 0;
+    if (!legacy && order.length) {
+      try {
+        var ck = anchCacheKey + '|' + ev.id + '|' + ev.meshes.length, hit = anchCache[ck];
+        if (hit === undefined) {
+          order.sort(function (u, v) { return u[0] - v[0]; });
+          var vi = visiblePoint(cam, W, H, ev, P, order.map(function (u) { return u[1]; }));
+          if (vi === -2) { return project(cam, W, H, [P[bi], P[bi + 1], P[bi + 2]]); }   // not judged: no hidden mark
+          hit = vi >= 0 ? [P[vi], P[vi + 1], P[vi + 2]] : null; anchCache[ck] = hit;
+        }
+        if (hit) return project(cam, W, H, hit);
+        var pf = project(cam, W, H, ev.box) || project(cam, W, H, [P[bi], P[bi + 1], P[bi + 2]]);
+        if (pf) pf.hidden = true;                      // nothing of it can be seen: point at where it lies, dashed
+        return pf;
+      } catch (e) { /* keep the nearest-to-centre sample */ }
+    }
     return project(cam, W, H, [P[bi], P[bi + 1], P[bi + 2]]);
   }
+  globalThis.__avAnchorTest = { occ: function () { return occluders(anchCacheKey).map(function (o) { return o.o.name; }); }, anchor: anchor, structures: function (r) { return structures(r || null); }, evalStructure: evalStructure, setKey: function (k) { if (k !== anchCacheKey) { anchCacheKey = k; anchCache = {}; occCache = { k: null, list: null }; } } };
 
   /* ---------- layout ---------- */
   /* place item centres in the free space of a column (blocked intervals removed), spaced so none overlap */
@@ -292,6 +414,8 @@
     if (!force && key === lastKey && now - lastRun < 900) return;
     if (!force && now - lastRun < 60) return;
     lastKey = key; lastRun = now;
+    if (key !== anchCacheKey) { anchCacheKey = key; anchCache = {}; occCache = { k: null, list: null }; }
+    anchDeadline = performance.now() + 18;      // whole-frame budget for the visibility rays
 
     var R = REC(), mobile = Math.min(W, H) < 520 || W < 700;
     var hr = host.getBoundingClientRect(), ob = obstacles(hr, W, H);
@@ -334,8 +458,8 @@
     var capLabels = Math.max(2, Math.min(capL + capR - 3, mobile ? 11 : 22));
     var capChipsMax = mobile ? 7 : 11;
 
-    /* pinned first */
-    cand.forEach(function (c) { if (c.pin) labelled.push(c); });
+    /* pinned first: the selected structure always gets the accurate anchor, before any budget is spent */
+    cand.forEach(function (c) { if (c.pin) { c.a = anchor(cam, W, H, c); labelled.push(c); } });
 
     if (wantSmart) {
       /* one label per left/right pair unless one of them is pinned */
@@ -351,7 +475,7 @@
       var leftovers = [];
       for (var u = 0; u < uniq.length; u++) {
         var c2 = uniq[u];
-        if (placedCount < capLabels && c2.size >= minPx) { var pa = anchor(cam, W, H, c2); if (pa && pa[0] > 6 && pa[0] < W - 6 && pa[1] > 40 && pa[1] < H - 30) { c2.a = pa; labelled.push(c2); placedCount++; continue; } }
+        if (placedCount < capLabels && c2.size >= minPx) { var pa = anchor(cam, W, H, c2); if (pa && !pa.hidden && pa[0] > 6 && pa[0] < W - 6 && pa[1] > 40 && pa[1] < H - 30) { c2.a = pa; labelled.push(c2); placedCount++; continue; } }
         leftovers.push(c2);
       }
       /* the rest become region clusters (all structures, both sides, that are on screen and large enough to see) */
@@ -376,7 +500,7 @@
 
     /* build items and split into columns */
     var items = [];
-    labelled.forEach(function (c) { items.push({ kind: 'l', key: 'l:' + c.id, id: c.id, text: short(c.rec.name || c.id), full: c.rec.name || c.id, ax: c.a[0], ay: c.a[1], sel: c.sel, pin: c.pin, h: c.sel ? 24 : rowH }); });
+    labelled.forEach(function (c) { items.push({ kind: 'l', key: 'l:' + c.id, id: c.id, text: short(c.rec.name || c.id), full: c.rec.name || c.id, ax: c.a[0], ay: c.a[1], sel: c.sel, pin: c.pin, hid: !!c.a.hidden, h: c.sel ? 24 : rowH }); });
     clusters.forEach(function (g) { items.push({ kind: 'c', key: 'c:' + g.name, g: g, text: g.text, ax: g.ax, ay: g.ay, h: rowH }); });
     var cw = function (it) { return it.kind === 'c' ? Math.min(colW + 18, 156) : colW; };
     var L = [], Rr = [];
@@ -405,7 +529,7 @@
         var x = side === 'l' ? mL : W - mR - w;
         n.b.style.transform = 'translate(' + Math.round(x) + 'px,' + Math.round(it.y) + 'px)';
         var ex = side === 'l' ? x + w : x, ey = it.y + (it.h || rowH) / 2;
-        lines.push({ k: it.key, sel: it.sel, d: 'M' + ex.toFixed(1) + ' ' + ey.toFixed(1) + ' L' + (ex + (side === 'l' ? 10 : -10)).toFixed(1) + ' ' + ey.toFixed(1) + ' L' + it.ax.toFixed(1) + ' ' + it.ay.toFixed(1), ax: it.ax, ay: it.ay });
+        lines.push({ k: it.key, sel: it.sel, hid: it.hid, d: 'M' + ex.toFixed(1) + ' ' + ey.toFixed(1) + ' L' + (ex + (side === 'l' ? 10 : -10)).toFixed(1) + ' ' + ey.toFixed(1) + ' L' + it.ax.toFixed(1) + ' ' + it.ay.toFixed(1), ax: it.ax, ay: it.ay });
       });
     }
     draw(L, 'l'); draw(Rr, 'r');
@@ -415,8 +539,8 @@
     /* svg */
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     lines.forEach(function (ln) {
-      var p = document.createElementNS(SVGNS, 'path'); p.setAttribute('d', ln.d); p.setAttribute('class', 'ln' + (ln.sel ? ' sel' : '')); svg.appendChild(p);
-      var d = document.createElementNS(SVGNS, 'circle'); d.setAttribute('cx', ln.ax.toFixed(1)); d.setAttribute('cy', ln.ay.toFixed(1)); d.setAttribute('r', ln.sel ? 3.5 : 2.5); d.setAttribute('class', 'dt' + (ln.sel ? ' sel' : '')); svg.appendChild(d);
+      var p = document.createElementNS(SVGNS, 'path'); p.setAttribute('d', ln.d); p.setAttribute('class', 'ln' + (ln.sel ? ' sel' : '') + (ln.hid ? ' hid' : '')); svg.appendChild(p);
+      var d = document.createElementNS(SVGNS, 'circle'); d.setAttribute('cx', ln.ax.toFixed(1)); d.setAttribute('cy', ln.ay.toFixed(1)); d.setAttribute('r', ln.sel ? 3.5 : 2.5); d.setAttribute('class', 'dt' + (ln.sel ? ' sel' : '') + (ln.hid ? ' hid' : '')); svg.appendChild(d);
     });
     stats.shown = L.length + Rr.length; stats.clusters = clusters.length;
     globalThis.__avSLstats = stats;
@@ -531,4 +655,5 @@
   }, 600);
   globalThis.__avSL = true;
   globalThis.__avSLmode = function (m) { setMode(m); };
+  globalThis.__avSLrun = function (f) { run(!!f); };
 })();

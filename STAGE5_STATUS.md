@@ -38,3 +38,33 @@ Also ran the whole Stage 4 suite on a scratch copy with the migration applied (s
 
 ## 7. Not done / still open
 Real-device Android test; applying the ovary/tube migration; sending any commissioning email; merge; expert review of any new record; aggregate-id callout label; female external structures, vagina and urethra remain schematic shapes.
+
+## Label anchoring fix (callout dots)
+
+Reported: the "Scrotum" callout's leader line ended on the penis.
+
+Cause: `smart-labels.js` placed the dot on the surface sample nearest the
+structure's own centre, with no test of whether that point can be seen. For a
+structure the camera sees past or through, the dot landed on whatever lies in
+front of it. The scrotum's visible middle, from the front, is covered by the
+penis.
+
+Change: the dot is now chosen in screen space. A ray through the candidate
+pixel, and two neighbouring pixels, must meet the structure itself before
+anything else; a sample merely grazing the silhouette of what covers it is
+refused. Where no part of a structure can be seen (a testis inside the scrotal
+sac), the label points at where the structure lies and is drawn with a dashed
+leader and a hollow dot instead of a solid one, and smart mode skips it
+altogether rather than planting a dot on a neighbour.
+
+Cost: one pass of ~50 ms when the camera stops, then cached until it moves
+again (previously ~15 ms). A whole-frame budget of 18 ms for the visibility
+rays keeps this bounded on a phone: structures not judged within the budget
+keep the old anchor and are never marked hidden. The selected structure is
+anchored first, so it always gets the accurate test.
+
+Checked: anchor audit over male and female, four views, five focus states —
+every remaining mismatch is a structure with no visible surface at all, and all
+of those are now marked hidden rather than pointing at a neighbour. Stage 4
+regression 364/364, Stage 5 checks 22/22, integrity against the Stage 3
+baseline all pass. Screenshots at 360, 393 and 412 px.
