@@ -1,0 +1,148 @@
+{
+ "checks": [
+  {
+   "n": "female: scene scan works",
+   "ok": true,
+   "d": 906
+  },
+  {
+   "n": "female: no two visible meshes are identical copies (same box, size, vertex count)",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "female: no visible same-structure meshes overlapping >85% (box IoU)",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "female: old aggregate levator ani meshes (m_/t_pelvic-floor-muscles_*) are not drawn by default",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "female: the twelve new pelvic-floor meshes are drawn",
+   "ok": true,
+   "d": 12
+  },
+  {
+   "n": "female: sex-specific meshes follow the switch",
+   "ok": true,
+   "d": {
+    "hmFemaleRepro": 5,
+    "maleRepro": 0
+   }
+  },
+  {
+   "n": "male: scene scan works",
+   "ok": true,
+   "d": 913
+  },
+  {
+   "n": "male: no two visible meshes are identical copies (same box, size, vertex count)",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "male: no visible same-structure meshes overlapping >85% (box IoU)",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "male: old aggregate levator ani meshes (m_/t_pelvic-floor-muscles_*) are not drawn by default",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "male: the twelve new pelvic-floor meshes are drawn",
+   "ok": true,
+   "d": 12
+  },
+  {
+   "n": "male: sex-specific meshes follow the switch",
+   "ok": true,
+   "d": {
+    "hmFemaleRepro": 0,
+    "maleRepro": 6
+   }
+  },
+  {
+   "n": "legacy id pelvic-floor-muscles: focus selects it and isolation draws new meshes (not blank)",
+   "ok": true,
+   "d": {
+    "sel": "pelvic-floor-muscles",
+    "drawnNew": 10
+   }
+  },
+  {
+   "n": "legacy id pelvic-floor-muscles-left: focus selects it and isolation draws new meshes (not blank)",
+   "ok": true,
+   "d": {
+    "sel": "pelvic-floor-muscles-left",
+    "drawnNew": 5
+   }
+  },
+  {
+   "n": "legacy id pelvic-floor-muscles-right: focus selects it and isolation draws new meshes (not blank)",
+   "ok": true,
+   "d": {
+    "sel": "pelvic-floor-muscles-right",
+    "drawnNew": 5
+   }
+  },
+  {
+   "n": "12 new structures x both sexes: select, isolate, restore leave no isolation or hidden state",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "visible mesh count is the same before and after the round trips",
+   "ok": true,
+   "d": {
+    "base": 906,
+    "after": 906
+   }
+  },
+  {
+   "n": "after 10 rapid sex switches: scene intact, still no duplicate visible meshes",
+   "ok": true,
+   "d": {
+    "n": 906,
+    "base": 906,
+    "dup": 0
+   }
+  },
+  {
+   "n": "no page errors so far",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "hidden switch av.legacyPelvicFloor=1: the 4 old meshes are drawn again",
+   "ok": true,
+   "d": [
+    "m_pelvic-floor-muscles_R",
+    "m_pelvic-floor-muscles_L",
+    "t_pelvic-floor-muscles_R",
+    "t_pelvic-floor-muscles_L"
+   ]
+  },
+  {
+   "n": "hidden switch: the twelve new meshes are still drawn",
+   "ok": true
+  },
+  {
+   "n": "no page errors with the switch on",
+   "ok": true,
+   "d": []
+  }
+ ],
+ "extra": {
+  "sameStructureOverlaps_female": [],
+  "sameStructureOverlaps_male": [],
+  "visibleMeshCounts": {
+   "female": 906,
+   "male": 913
+  }
+ }
+}

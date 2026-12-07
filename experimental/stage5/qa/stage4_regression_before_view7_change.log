@@ -1,0 +1,366 @@
+PASS records: 1771 -> 1783 [1771,1783]
+PASS only the twelve Stage 4 records added ["coccygeus-left","coccygeus-right","external-anal-sphincter-left","external-anal-sphincter-right","iliococcygeus-left","iliococcygeus-right","puboanalis-left","puboanalis-right","pubococcygeus-left","pubococcygeus-right","tendinous-arch-of-levator-ani-left","tendinous-arch-of-levator-ani-right"]
+PASS 0 of 1,771 existing records changed 0
+PASS all new records pending-expert-review
+PASS 360: search finds Ejaculatory duct
+PASS 360: search result selects the duct "ejaculatory-duct"
+PASS 360: X-ray auto-enabled on select true
+PASS 360: sheet: pending review (draft record), in 3D model, L/R provisional label ["Expert review pending","In 3D model","Left/right by position · pending expert check","pelvis"]
+PASS 360: direct select also turns X-ray on {"sel":"ejaculatory-duct","iso":null,"hid":[],"xray":true,"sex":"male"}
+PASS 360: search "vas deferens" finds Ductus deferens record
+PASS 360: hide prostate works
+PASS 360: isolate duct ["ejaculatory-duct"]
+PASS 360: restore clears isolation {"sel":"ejaculatory-duct","iso":null,"hid":[],"xray":true,"sex":"male"}
+PASS 360: testicular-artery-left selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-artery-left","xray":true}
+PASS 360: testicular-artery-left isolate and restore [["testicular-artery-left"],null]
+PASS 360: testicular-artery-right selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-artery-right","xray":true}
+PASS 360: testicular-artery-right isolate and restore [["testicular-artery-right"],null]
+PASS 360: testicular-vein-left selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-vein-left","xray":true}
+PASS 360: testicular-vein-left isolate and restore [["testicular-vein-left"],null]
+PASS 360: testicular-vein-right selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-vein-right","xray":true}
+PASS 360: testicular-vein-right isolate and restore [["testicular-vein-right"],null]
+PASS 360: genital-branch-genitofemoral-nerve-left selects, X-ray auto-on, in 3D model, pending review {"sel":"genital-branch-genitofemoral-nerve-left","xray":true}
+PASS 360: genital-branch-genitofemoral-nerve-left isolate and restore [["genital-branch-genitofemoral-nerve-left"],null]
+PASS 360: genital-branch-genitofemoral-nerve-right selects, X-ray auto-on, in 3D model, pending review {"sel":"genital-branch-genitofemoral-nerve-right","xray":true}
+PASS 360: genital-branch-genitofemoral-nerve-right isolate and restore [["genital-branch-genitofemoral-nerve-right"],null]
+PASS 360: search "testicular artery" finds both sides
+PASS 360: female coccygeus-left selects, in 3D model, pending review {"sel":"coccygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: female coccygeus-left isolate and restore [["coccygeus-left"],null]
+PASS 360: female coccygeus-right selects, in 3D model, pending review {"sel":"coccygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: female coccygeus-right isolate and restore [["coccygeus-right"],null]
+PASS 360: female external-anal-sphincter-left selects, in 3D model, pending review {"sel":"external-anal-sphincter-left","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 360: female external-anal-sphincter-left isolate and restore [["external-anal-sphincter-left"],null]
+PASS 360: female external-anal-sphincter-right selects, in 3D model, pending review {"sel":"external-anal-sphincter-right","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 360: female external-anal-sphincter-right isolate and restore [["external-anal-sphincter-right"],null]
+PASS 360: female iliococcygeus-left selects, in 3D model, pending review {"sel":"iliococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: female iliococcygeus-left isolate and restore [["iliococcygeus-left"],null]
+PASS 360: female iliococcygeus-right selects, in 3D model, pending review {"sel":"iliococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: female iliococcygeus-right isolate and restore [["iliococcygeus-right"],null]
+PASS 360: female puboanalis-left selects, in 3D model, pending review {"sel":"puboanalis-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: female puboanalis-left isolate and restore [["puboanalis-left"],null]
+PASS 360: female puboanalis-right selects, in 3D model, pending review {"sel":"puboanalis-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: female puboanalis-right isolate and restore [["puboanalis-right"],null]
+PASS 360: female pubococcygeus-left selects, in 3D model, pending review {"sel":"pubococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: female pubococcygeus-left isolate and restore [["pubococcygeus-left"],null]
+PASS 360: female pubococcygeus-right selects, in 3D model, pending review {"sel":"pubococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: female pubococcygeus-right isolate and restore [["pubococcygeus-right"],null]
+PASS 360: female tendinous-arch-of-levator-ani-left selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: female tendinous-arch-of-levator-ani-left isolate and restore [["tendinous-arch-of-levator-ani-left"],null]
+PASS 360: female tendinous-arch-of-levator-ani-right selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: female tendinous-arch-of-levator-ani-right isolate and restore [["tendinous-arch-of-levator-ani-right"],null]
+PASS 360: male coccygeus-left selects, in 3D model, pending review {"sel":"coccygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: male coccygeus-left isolate and restore [["coccygeus-left"],null]
+PASS 360: male coccygeus-right selects, in 3D model, pending review {"sel":"coccygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: male coccygeus-right isolate and restore [["coccygeus-right"],null]
+PASS 360: male external-anal-sphincter-left selects, in 3D model, pending review {"sel":"external-anal-sphincter-left","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 360: male external-anal-sphincter-left isolate and restore [["external-anal-sphincter-left"],null]
+PASS 360: male external-anal-sphincter-right selects, in 3D model, pending review {"sel":"external-anal-sphincter-right","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 360: male external-anal-sphincter-right isolate and restore [["external-anal-sphincter-right"],null]
+PASS 360: male iliococcygeus-left selects, in 3D model, pending review {"sel":"iliococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: male iliococcygeus-left isolate and restore [["iliococcygeus-left"],null]
+PASS 360: male iliococcygeus-right selects, in 3D model, pending review {"sel":"iliococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: male iliococcygeus-right isolate and restore [["iliococcygeus-right"],null]
+PASS 360: male puboanalis-left selects, in 3D model, pending review {"sel":"puboanalis-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: male puboanalis-left isolate and restore [["puboanalis-left"],null]
+PASS 360: male puboanalis-right selects, in 3D model, pending review {"sel":"puboanalis-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: male puboanalis-right isolate and restore [["puboanalis-right"],null]
+PASS 360: male pubococcygeus-left selects, in 3D model, pending review {"sel":"pubococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: male pubococcygeus-left isolate and restore [["pubococcygeus-left"],null]
+PASS 360: male pubococcygeus-right selects, in 3D model, pending review {"sel":"pubococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: male pubococcygeus-right isolate and restore [["pubococcygeus-right"],null]
+PASS 360: male tendinous-arch-of-levator-ani-left selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 360: male tendinous-arch-of-levator-ani-left isolate and restore [["tendinous-arch-of-levator-ani-left"],null]
+PASS 360: male tendinous-arch-of-levator-ani-right selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 360: male tendinous-arch-of-levator-ani-right isolate and restore [["tendinous-arch-of-levator-ani-right"],null]
+PASS 360: search "pubococcygeus" finds left and right
+PASS 360: search "coccygeus" finds left and right
+PASS 360: search "external anal sphincter" finds left and right
+PASS 360: search "tendinous arch" finds left and right
+PASS 360: child record shows its parent in the breadcrumb
+PASS 360: vulva chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis"]
+PASS 360: mons-pubis chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 360: labia-majora chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 360: labia-minora chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 360: clitoris chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 360: vagina chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis"]
+PASS 360: vaginal-opening chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vagina"]
+PASS 360: uterus (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","TA2 ID 3500"]
+PASS 360: cervix (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","Uterus"]
+PASS 360: ovary (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","TA2 ID 3470"]
+PASS 360: uterine-tube (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","Uterus"]
+PASS 360: fimbriae-of-uterine-tube (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","Uterine tube"]
+PASS 360: female view 1: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":6}
+PASS 360: female view 1: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 360: female view 2: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":2}
+PASS 360: female view 2: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 360: female view 3: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":6}
+PASS 360: female view 3: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 360: female view 4: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":2}
+PASS 360: female view 4: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 360: female view 5: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":4}
+PASS 360: female view 5: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 360: female view 6: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":3}
+PASS 360: female view 6: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 360: female view 7: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":13}
+PASS 360: female view 7: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 360: female view 8: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":6}
+PASS 360: female view 8: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 360: neighbour structures (8) select
+PASS 360: scrotum chips ["Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model","Reviewed by experts","In 3D model","Schematic 3D shape","pelvis"]
+PASS 360: penis chips ["Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model","Reviewed by experts","In 3D model","Erect anatomical model","pelvis"]
+PASS 360: general structure shows Reviewed by experts ["Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model","Reviewed by experts","In 3D model","thorax","Right atrium","Right ventricle","Left atrium","Left ventricle","Cardiac veins","TA2 ID 3932"]
+PASS 360: sex female
+PASS 360: sex male
+PASS 360: female structure selects
+PASS 360: page app/lessons loads 791
+PASS 360: page app/lessons/heart-chambers-blood-flow loads 716
+PASS 360: page app/quiz loads 1099
+PASS 360: page app/fcps loads 1066
+PASS 360: page app/clinical loads 7991
+PASS 360: page app/clinical/em-heart-attack loads 3139
+PASS 360: page app/systems/reproductive loads 5213
+PASS 360: structure list includes Ejaculatory duct
+PASS 360: no page errors []
+PASS 393: search finds Ejaculatory duct
+PASS 393: search result selects the duct "ejaculatory-duct"
+PASS 393: X-ray auto-enabled on select true
+PASS 393: sheet: pending review (draft record), in 3D model, L/R provisional label ["Expert review pending","In 3D model","Left/right by position · pending expert check","pelvis"]
+PASS 393: direct select also turns X-ray on {"sel":"ejaculatory-duct","iso":null,"hid":[],"xray":true,"sex":"male"}
+PASS 393: search "vas deferens" finds Ductus deferens record
+PASS 393: hide prostate works
+PASS 393: isolate duct ["ejaculatory-duct"]
+PASS 393: restore clears isolation {"sel":"ejaculatory-duct","iso":null,"hid":[],"xray":true,"sex":"male"}
+PASS 393: testicular-artery-left selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-artery-left","xray":true}
+PASS 393: testicular-artery-left isolate and restore [["testicular-artery-left"],null]
+PASS 393: testicular-artery-right selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-artery-right","xray":true}
+PASS 393: testicular-artery-right isolate and restore [["testicular-artery-right"],null]
+PASS 393: testicular-vein-left selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-vein-left","xray":true}
+PASS 393: testicular-vein-left isolate and restore [["testicular-vein-left"],null]
+PASS 393: testicular-vein-right selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-vein-right","xray":true}
+PASS 393: testicular-vein-right isolate and restore [["testicular-vein-right"],null]
+PASS 393: genital-branch-genitofemoral-nerve-left selects, X-ray auto-on, in 3D model, pending review {"sel":"genital-branch-genitofemoral-nerve-left","xray":true}
+PASS 393: genital-branch-genitofemoral-nerve-left isolate and restore [["genital-branch-genitofemoral-nerve-left"],null]
+PASS 393: genital-branch-genitofemoral-nerve-right selects, X-ray auto-on, in 3D model, pending review {"sel":"genital-branch-genitofemoral-nerve-right","xray":true}
+PASS 393: genital-branch-genitofemoral-nerve-right isolate and restore [["genital-branch-genitofemoral-nerve-right"],null]
+PASS 393: search "testicular artery" finds both sides
+PASS 393: female coccygeus-left selects, in 3D model, pending review {"sel":"coccygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: female coccygeus-left isolate and restore [["coccygeus-left"],null]
+PASS 393: female coccygeus-right selects, in 3D model, pending review {"sel":"coccygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: female coccygeus-right isolate and restore [["coccygeus-right"],null]
+PASS 393: female external-anal-sphincter-left selects, in 3D model, pending review {"sel":"external-anal-sphincter-left","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 393: female external-anal-sphincter-left isolate and restore [["external-anal-sphincter-left"],null]
+PASS 393: female external-anal-sphincter-right selects, in 3D model, pending review {"sel":"external-anal-sphincter-right","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 393: female external-anal-sphincter-right isolate and restore [["external-anal-sphincter-right"],null]
+PASS 393: female iliococcygeus-left selects, in 3D model, pending review {"sel":"iliococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: female iliococcygeus-left isolate and restore [["iliococcygeus-left"],null]
+PASS 393: female iliococcygeus-right selects, in 3D model, pending review {"sel":"iliococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: female iliococcygeus-right isolate and restore [["iliococcygeus-right"],null]
+PASS 393: female puboanalis-left selects, in 3D model, pending review {"sel":"puboanalis-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: female puboanalis-left isolate and restore [["puboanalis-left"],null]
+PASS 393: female puboanalis-right selects, in 3D model, pending review {"sel":"puboanalis-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: female puboanalis-right isolate and restore [["puboanalis-right"],null]
+PASS 393: female pubococcygeus-left selects, in 3D model, pending review {"sel":"pubococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: female pubococcygeus-left isolate and restore [["pubococcygeus-left"],null]
+PASS 393: female pubococcygeus-right selects, in 3D model, pending review {"sel":"pubococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: female pubococcygeus-right isolate and restore [["pubococcygeus-right"],null]
+PASS 393: female tendinous-arch-of-levator-ani-left selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: female tendinous-arch-of-levator-ani-left isolate and restore [["tendinous-arch-of-levator-ani-left"],null]
+PASS 393: female tendinous-arch-of-levator-ani-right selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: female tendinous-arch-of-levator-ani-right isolate and restore [["tendinous-arch-of-levator-ani-right"],null]
+PASS 393: male coccygeus-left selects, in 3D model, pending review {"sel":"coccygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: male coccygeus-left isolate and restore [["coccygeus-left"],null]
+PASS 393: male coccygeus-right selects, in 3D model, pending review {"sel":"coccygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: male coccygeus-right isolate and restore [["coccygeus-right"],null]
+PASS 393: male external-anal-sphincter-left selects, in 3D model, pending review {"sel":"external-anal-sphincter-left","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 393: male external-anal-sphincter-left isolate and restore [["external-anal-sphincter-left"],null]
+PASS 393: male external-anal-sphincter-right selects, in 3D model, pending review {"sel":"external-anal-sphincter-right","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 393: male external-anal-sphincter-right isolate and restore [["external-anal-sphincter-right"],null]
+PASS 393: male iliococcygeus-left selects, in 3D model, pending review {"sel":"iliococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: male iliococcygeus-left isolate and restore [["iliococcygeus-left"],null]
+PASS 393: male iliococcygeus-right selects, in 3D model, pending review {"sel":"iliococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: male iliococcygeus-right isolate and restore [["iliococcygeus-right"],null]
+PASS 393: male puboanalis-left selects, in 3D model, pending review {"sel":"puboanalis-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: male puboanalis-left isolate and restore [["puboanalis-left"],null]
+PASS 393: male puboanalis-right selects, in 3D model, pending review {"sel":"puboanalis-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: male puboanalis-right isolate and restore [["puboanalis-right"],null]
+PASS 393: male pubococcygeus-left selects, in 3D model, pending review {"sel":"pubococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: male pubococcygeus-left isolate and restore [["pubococcygeus-left"],null]
+PASS 393: male pubococcygeus-right selects, in 3D model, pending review {"sel":"pubococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: male pubococcygeus-right isolate and restore [["pubococcygeus-right"],null]
+PASS 393: male tendinous-arch-of-levator-ani-left selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 393: male tendinous-arch-of-levator-ani-left isolate and restore [["tendinous-arch-of-levator-ani-left"],null]
+PASS 393: male tendinous-arch-of-levator-ani-right selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 393: male tendinous-arch-of-levator-ani-right isolate and restore [["tendinous-arch-of-levator-ani-right"],null]
+PASS 393: search "pubococcygeus" finds left and right
+PASS 393: search "coccygeus" finds left and right
+PASS 393: search "external anal sphincter" finds left and right
+PASS 393: search "tendinous arch" finds left and right
+PASS 393: child record shows its parent in the breadcrumb
+PASS 393: vulva chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis"]
+PASS 393: mons-pubis chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 393: labia-majora chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 393: labia-minora chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 393: clitoris chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 393: vagina chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis"]
+PASS 393: vaginal-opening chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vagina"]
+PASS 393: uterus (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","TA2 ID 3500"]
+PASS 393: cervix (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","Uterus"]
+PASS 393: ovary (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","TA2 ID 3470"]
+PASS 393: uterine-tube (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","Uterus"]
+PASS 393: fimbriae-of-uterine-tube (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","Uterine tube"]
+PASS 393: female view 1: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":6}
+PASS 393: female view 1: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 393: female view 2: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":2}
+PASS 393: female view 2: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 393: female view 3: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":6}
+PASS 393: female view 3: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 393: female view 4: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":2}
+PASS 393: female view 4: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 393: female view 5: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":4}
+PASS 393: female view 5: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 393: female view 6: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":3}
+PASS 393: female view 6: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 393: female view 7: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":13}
+PASS 393: female view 7: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 393: female view 8: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":6}
+PASS 393: female view 8: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 393: neighbour structures (8) select
+PASS 393: scrotum chips ["Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model","Reviewed by experts","In 3D model","Schematic 3D shape","pelvis"]
+PASS 393: penis chips ["Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model","Reviewed by experts","In 3D model","Erect anatomical model","pelvis"]
+PASS 393: general structure shows Reviewed by experts ["Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model","Reviewed by experts","In 3D model","thorax","Right atrium","Right ventricle","Left atrium","Left ventricle","Cardiac veins","TA2 ID 3932"]
+PASS 393: sex female
+PASS 393: sex male
+PASS 393: female structure selects
+PASS 393: page app/lessons loads 797
+PASS 393: page app/lessons/heart-chambers-blood-flow loads 722
+PASS 393: page app/quiz loads 1105
+PASS 393: page app/fcps loads 1072
+PASS 393: page app/clinical loads 7997
+PASS 393: page app/clinical/em-heart-attack loads 3145
+PASS 393: page app/systems/reproductive loads 5219
+PASS 393: structure list includes Ejaculatory duct
+PASS credits page lists the Z-Anatomy pelvic floor asset
+PASS credits page carries HuBMAP attribution
+PASS legal page keeps the dated 4 November statement
+PASS 393: no page errors []
+PASS 412: search finds Ejaculatory duct
+PASS 412: search result selects the duct "ejaculatory-duct"
+PASS 412: X-ray auto-enabled on select true
+PASS 412: sheet: pending review (draft record), in 3D model, L/R provisional label ["Expert review pending","In 3D model","Left/right by position · pending expert check","pelvis"]
+PASS 412: direct select also turns X-ray on {"sel":"ejaculatory-duct","iso":null,"hid":[],"xray":true,"sex":"male"}
+PASS 412: search "vas deferens" finds Ductus deferens record
+PASS 412: hide prostate works
+PASS 412: isolate duct ["ejaculatory-duct"]
+PASS 412: restore clears isolation {"sel":"ejaculatory-duct","iso":null,"hid":[],"xray":true,"sex":"male"}
+PASS 412: testicular-artery-left selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-artery-left","xray":true}
+PASS 412: testicular-artery-left isolate and restore [["testicular-artery-left"],null]
+PASS 412: testicular-artery-right selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-artery-right","xray":true}
+PASS 412: testicular-artery-right isolate and restore [["testicular-artery-right"],null]
+PASS 412: testicular-vein-left selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-vein-left","xray":true}
+PASS 412: testicular-vein-left isolate and restore [["testicular-vein-left"],null]
+PASS 412: testicular-vein-right selects, X-ray auto-on, in 3D model, pending review {"sel":"testicular-vein-right","xray":true}
+PASS 412: testicular-vein-right isolate and restore [["testicular-vein-right"],null]
+PASS 412: genital-branch-genitofemoral-nerve-left selects, X-ray auto-on, in 3D model, pending review {"sel":"genital-branch-genitofemoral-nerve-left","xray":true}
+PASS 412: genital-branch-genitofemoral-nerve-left isolate and restore [["genital-branch-genitofemoral-nerve-left"],null]
+PASS 412: genital-branch-genitofemoral-nerve-right selects, X-ray auto-on, in 3D model, pending review {"sel":"genital-branch-genitofemoral-nerve-right","xray":true}
+PASS 412: genital-branch-genitofemoral-nerve-right isolate and restore [["genital-branch-genitofemoral-nerve-right"],null]
+PASS 412: search "testicular artery" finds both sides
+PASS 412: female coccygeus-left selects, in 3D model, pending review {"sel":"coccygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: female coccygeus-left isolate and restore [["coccygeus-left"],null]
+PASS 412: female coccygeus-right selects, in 3D model, pending review {"sel":"coccygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: female coccygeus-right isolate and restore [["coccygeus-right"],null]
+PASS 412: female external-anal-sphincter-left selects, in 3D model, pending review {"sel":"external-anal-sphincter-left","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 412: female external-anal-sphincter-left isolate and restore [["external-anal-sphincter-left"],null]
+PASS 412: female external-anal-sphincter-right selects, in 3D model, pending review {"sel":"external-anal-sphincter-right","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 412: female external-anal-sphincter-right isolate and restore [["external-anal-sphincter-right"],null]
+PASS 412: female iliococcygeus-left selects, in 3D model, pending review {"sel":"iliococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: female iliococcygeus-left isolate and restore [["iliococcygeus-left"],null]
+PASS 412: female iliococcygeus-right selects, in 3D model, pending review {"sel":"iliococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: female iliococcygeus-right isolate and restore [["iliococcygeus-right"],null]
+PASS 412: female puboanalis-left selects, in 3D model, pending review {"sel":"puboanalis-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: female puboanalis-left isolate and restore [["puboanalis-left"],null]
+PASS 412: female puboanalis-right selects, in 3D model, pending review {"sel":"puboanalis-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: female puboanalis-right isolate and restore [["puboanalis-right"],null]
+PASS 412: female pubococcygeus-left selects, in 3D model, pending review {"sel":"pubococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: female pubococcygeus-left isolate and restore [["pubococcygeus-left"],null]
+PASS 412: female pubococcygeus-right selects, in 3D model, pending review {"sel":"pubococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: female pubococcygeus-right isolate and restore [["pubococcygeus-right"],null]
+PASS 412: female tendinous-arch-of-levator-ani-left selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: female tendinous-arch-of-levator-ani-left isolate and restore [["tendinous-arch-of-levator-ani-left"],null]
+PASS 412: female tendinous-arch-of-levator-ani-right selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: female tendinous-arch-of-levator-ani-right isolate and restore [["tendinous-arch-of-levator-ani-right"],null]
+PASS 412: male coccygeus-left selects, in 3D model, pending review {"sel":"coccygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: male coccygeus-left isolate and restore [["coccygeus-left"],null]
+PASS 412: male coccygeus-right selects, in 3D model, pending review {"sel":"coccygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: male coccygeus-right isolate and restore [["coccygeus-right"],null]
+PASS 412: male external-anal-sphincter-left selects, in 3D model, pending review {"sel":"external-anal-sphincter-left","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 412: male external-anal-sphincter-left isolate and restore [["external-anal-sphincter-left"],null]
+PASS 412: male external-anal-sphincter-right selects, in 3D model, pending review {"sel":"external-anal-sphincter-right","b":["Expert review pending","In 3D model","pelvis"]}
+PASS 412: male external-anal-sphincter-right isolate and restore [["external-anal-sphincter-right"],null]
+PASS 412: male iliococcygeus-left selects, in 3D model, pending review {"sel":"iliococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: male iliococcygeus-left isolate and restore [["iliococcygeus-left"],null]
+PASS 412: male iliococcygeus-right selects, in 3D model, pending review {"sel":"iliococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: male iliococcygeus-right isolate and restore [["iliococcygeus-right"],null]
+PASS 412: male puboanalis-left selects, in 3D model, pending review {"sel":"puboanalis-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: male puboanalis-left isolate and restore [["puboanalis-left"],null]
+PASS 412: male puboanalis-right selects, in 3D model, pending review {"sel":"puboanalis-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: male puboanalis-right isolate and restore [["puboanalis-right"],null]
+PASS 412: male pubococcygeus-left selects, in 3D model, pending review {"sel":"pubococcygeus-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: male pubococcygeus-left isolate and restore [["pubococcygeus-left"],null]
+PASS 412: male pubococcygeus-right selects, in 3D model, pending review {"sel":"pubococcygeus-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: male pubococcygeus-right isolate and restore [["pubococcygeus-right"],null]
+PASS 412: male tendinous-arch-of-levator-ani-left selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-left","b":["Expert review pending","In 3D model","pelvis","Left levator ani and coccygeus"]}
+PASS 412: male tendinous-arch-of-levator-ani-left isolate and restore [["tendinous-arch-of-levator-ani-left"],null]
+PASS 412: male tendinous-arch-of-levator-ani-right selects, in 3D model, pending review {"sel":"tendinous-arch-of-levator-ani-right","b":["Expert review pending","In 3D model","pelvis","Right levator ani and coccygeus"]}
+PASS 412: male tendinous-arch-of-levator-ani-right isolate and restore [["tendinous-arch-of-levator-ani-right"],null]
+PASS 412: search "pubococcygeus" finds left and right
+PASS 412: search "coccygeus" finds left and right
+PASS 412: search "external anal sphincter" finds left and right
+PASS 412: search "tendinous arch" finds left and right
+PASS 412: child record shows its parent in the breadcrumb
+PASS 412: vulva chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis"]
+PASS 412: mons-pubis chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 412: labia-majora chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 412: labia-minora chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 412: clitoris chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vulva"]
+PASS 412: vagina chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis"]
+PASS 412: vaginal-opening chip "Schematic 3D shape" and Reviewed by experts ["Reviewed by experts","In 3D model","Schematic 3D shape","pelvis","Vagina"]
+PASS 412: uterus (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","TA2 ID 3500"]
+PASS 412: cervix (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","Uterus"]
+PASS 412: ovary (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","TA2 ID 3470"]
+PASS 412: uterine-tube (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","Uterus"]
+PASS 412: fimbriae-of-uterine-tube (scan-derived) selects, no Schematic chip ["Reviewed by experts","In 3D model","pelvis","Uterine tube"]
+PASS 412: female view 1: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":6}
+PASS 412: female view 1: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 412: female view 2: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":2}
+PASS 412: female view 2: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 412: female view 3: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":6}
+PASS 412: female view 3: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 412: female view 4: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":2}
+PASS 412: female view 4: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 412: female view 5: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":4}
+PASS 412: female view 5: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 412: female view 6: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":3}
+PASS 412: female view 6: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 412: female view 7: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":13}
+PASS 412: female view 7: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 412: female view 8: runs from the Animate menu, switches to female, isolates its structures {"ok1":true,"sex":"female","n":6}
+PASS 412: female view 8: restore {"sel":null,"iso":null,"hid":[],"xray":false,"sex":"female"}
+PASS 412: neighbour structures (8) select
+PASS 412: scrotum chips ["Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model","Reviewed by experts","In 3D model","Schematic 3D shape","pelvis"]
+PASS 412: penis chips ["Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model","Reviewed by experts","In 3D model","Erect anatomical model","pelvis"]
+PASS 412: general structure shows Reviewed by experts ["Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model","Reviewed by experts","In 3D model","thorax","Right atrium","Right ventricle","Left atrium","Left ventricle","Cardiac veins","TA2 ID 3932"]
+PASS 412: sex female
+PASS 412: sex male
+PASS 412: female structure selects
+PASS 412: page app/lessons loads 797
+PASS 412: page app/lessons/heart-chambers-blood-flow loads 722
+PASS 412: page app/quiz loads 1105
+PASS 412: page app/fcps loads 1072
+PASS 412: page app/clinical loads 7997
+PASS 412: page app/clinical/em-heart-attack loads 3145
+PASS 412: page app/systems/reproductive loads 5219
+PASS 412: structure list includes Ejaculatory duct
+PASS 412: no page errors []
+
+364/364 passed
