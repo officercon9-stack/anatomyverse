@@ -1,5 +1,8 @@
 # Stage 4: commissioning specification and request for a non-binding quotation (DRAFT, NOT SENT)
 
+> **Regrouped on 7 Dec 2026:** the same items are now split into five priority packages in `COMMISSIONING_PACKAGES.md`, with supplier list and draft emails in `COMMISSIONING_SUPPLIERS_AND_RFQ_EMAILS.md`. Use those to request quotes; this file stays as the record of why each item is needed.
+
+
 7 Dec 2026. Nothing has been sent, bought or commissioned. A quote that comes back is information only; any order needs the owner's approval. It follows the same terms as `STAGE3_COMMISSIONING_SPEC.md` (technical requirements, rights, review and quote contents), which apply here unchanged. Items 1 to 28 below are numbered after the Stage 3 list (1 to 12) only for reference; this document stands alone.
 
 ## Why these items are commissioned
