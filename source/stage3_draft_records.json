@@ -1,0 +1,227 @@
+{
+ "_note": "DRAFT. All pending-expert-review; text written from standard anatomy; nothing is expert-verified.",
+ "records": [
+  {
+   "id": "testicular-artery-left",
+   "name": "Left testicular artery",
+   "latinName": "Arteria testicularis sinistra",
+   "synonyms": [
+    "left testicular artery",
+    "gonadal artery"
+   ],
+   "sex": "male",
+   "system": "cardiovascular",
+   "region": "abdomen",
+   "layer": "vessels",
+   "location": "Arises from the abdominal aorta just below the renal arteries, runs down on the psoas major behind the peritoneum, passes through the deep inguinal ring and continues in the spermatic cord to the testis.",
+   "description": "A long, slender artery that supplies the testis and epididymis. The 3D model is the centreline from Z-Anatomy drawn at its 1 mm calibre.",
+   "function": "Brings arterial blood to the testis and epididymis. It anastomoses with the artery of the ductus deferens and the cremasteric artery.",
+   "clinicalRelevance": "Torsion of the spermatic cord twists the testicular artery and vein and is a surgical emergency. Collateral supply from the deferential and cremasteric arteries exists but may not be enough to save a twisted testis.",
+   "landmarks": [
+    "Abdominal aorta",
+    "Psoas major",
+    "Deep inguinal ring",
+    "Spermatic cord"
+   ],
+   "learningObjectives": [
+    "Trace the testicular artery from the aorta to the testis.",
+    "Name the arteries that anastomose with it."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Arteria testicularis"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 27: The Reproductive System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review"
+  },
+  {
+   "id": "testicular-artery-right",
+   "name": "Right testicular artery",
+   "latinName": "Arteria testicularis dextra",
+   "synonyms": [
+    "right testicular artery",
+    "gonadal artery"
+   ],
+   "sex": "male",
+   "system": "cardiovascular",
+   "region": "abdomen",
+   "layer": "vessels",
+   "location": "Arises from the abdominal aorta just below the renal arteries, runs down on the psoas major behind the peritoneum, passes through the deep inguinal ring and continues in the spermatic cord to the testis.",
+   "description": "A long, slender artery that supplies the testis and epididymis. The 3D model is the centreline from Z-Anatomy drawn at its 1 mm calibre.",
+   "function": "Brings arterial blood to the testis and epididymis. It anastomoses with the artery of the ductus deferens and the cremasteric artery.",
+   "clinicalRelevance": "Torsion of the spermatic cord twists the testicular artery and vein and is a surgical emergency. Collateral supply from the deferential and cremasteric arteries exists but may not be enough to save a twisted testis.",
+   "landmarks": [
+    "Abdominal aorta",
+    "Psoas major",
+    "Deep inguinal ring",
+    "Spermatic cord"
+   ],
+   "learningObjectives": [
+    "Trace the testicular artery from the aorta to the testis.",
+    "Name the arteries that anastomose with it."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Arteria testicularis"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 27: The Reproductive System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review"
+  },
+  {
+   "id": "testicular-vein-left",
+   "name": "Left testicular vein",
+   "latinName": "Vena testicularis sinistra",
+   "synonyms": [
+    "left testicular vein",
+    "gonadal vein"
+   ],
+   "sex": "male",
+   "system": "cardiovascular",
+   "region": "abdomen",
+   "layer": "vessels",
+   "location": "Forms from the pampiniform plexus in the spermatic cord, passes through the inguinal canal and climbs the posterior abdominal wall beside the testicular artery. It drains into the left renal vein.",
+   "description": "The vein that collects blood from the pampiniform venous plexus. The 3D model shows the main vein only, not the whole plexus, as a Z-Anatomy centreline at 1 mm calibre.",
+   "function": "Drains the testis and epididymis. The plexus around the testicular artery helps cool the blood entering the testis.",
+   "clinicalRelevance": "A dilated pampiniform plexus is a varicocele, more common on the left, where the vein joins the left renal vein.",
+   "landmarks": [
+    "Pampiniform plexus",
+    "Deep inguinal ring",
+    "Left renal vein"
+   ],
+   "learningObjectives": [
+    "State where each testicular vein drains.",
+    "Define varicocele."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Vena testicularis"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 27: The Reproductive System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review"
+  },
+  {
+   "id": "testicular-vein-right",
+   "name": "Right testicular vein",
+   "latinName": "Vena testicularis dextra",
+   "synonyms": [
+    "right testicular vein",
+    "gonadal vein"
+   ],
+   "sex": "male",
+   "system": "cardiovascular",
+   "region": "abdomen",
+   "layer": "vessels",
+   "location": "Forms from the pampiniform plexus in the spermatic cord, passes through the inguinal canal and climbs the posterior abdominal wall beside the testicular artery. It drains into the inferior vena cava.",
+   "description": "The vein that collects blood from the pampiniform venous plexus. The 3D model shows the main vein only, not the whole plexus, as a Z-Anatomy centreline at 1 mm calibre.",
+   "function": "Drains the testis and epididymis. The plexus around the testicular artery helps cool the blood entering the testis.",
+   "clinicalRelevance": "A dilated pampiniform plexus is a varicocele, more common on the left, where the vein joins the left renal vein.",
+   "landmarks": [
+    "Pampiniform plexus",
+    "Deep inguinal ring",
+    "Inferior vena cava"
+   ],
+   "learningObjectives": [
+    "State where each testicular vein drains.",
+    "Define varicocele."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Vena testicularis"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 27: The Reproductive System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review"
+  },
+  {
+   "id": "genital-branch-genitofemoral-nerve-left",
+   "name": "Left genital branch of genitofemoral nerve",
+   "latinName": "Ramus genitalis nervi genitofemoralis",
+   "synonyms": [
+    "left genital branch of the genitofemoral nerve"
+   ],
+   "sex": "male",
+   "system": "nervous",
+   "region": "abdomen",
+   "layer": "nerves",
+   "location": "Arises from the genitofemoral nerve (L1 to L2) on the psoas major, enters the inguinal canal through the deep inguinal ring and runs in the spermatic cord.",
+   "description": "A small nerve of the spermatic cord. The 3D model is the Z-Anatomy centreline drawn at its 1 mm calibre.",
+   "function": "Supplies the cremaster muscle and a small area of scrotal skin. It carries the motor (efferent) limb of the cremasteric reflex.",
+   "clinicalRelevance": "It can be injured in groin surgery such as hernia repair, causing pain or numbness in the groin and scrotum.",
+   "landmarks": [
+    "Psoas major",
+    "Deep inguinal ring",
+    "Cremaster muscle"
+   ],
+   "learningObjectives": [
+    "Name the nerve that supplies the cremaster muscle.",
+    "Describe its course through the inguinal canal."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Ramus genitalis nervi genitofemoralis"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 27: The Reproductive System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review"
+  },
+  {
+   "id": "genital-branch-genitofemoral-nerve-right",
+   "name": "Right genital branch of genitofemoral nerve",
+   "latinName": "Ramus genitalis nervi genitofemoralis",
+   "synonyms": [
+    "right genital branch of the genitofemoral nerve"
+   ],
+   "sex": "male",
+   "system": "nervous",
+   "region": "abdomen",
+   "layer": "nerves",
+   "location": "Arises from the genitofemoral nerve (L1 to L2) on the psoas major, enters the inguinal canal through the deep inguinal ring and runs in the spermatic cord.",
+   "description": "A small nerve of the spermatic cord. The 3D model is the Z-Anatomy centreline drawn at its 1 mm calibre.",
+   "function": "Supplies the cremaster muscle and a small area of scrotal skin. It carries the motor (efferent) limb of the cremasteric reflex.",
+   "clinicalRelevance": "It can be injured in groin surgery such as hernia repair, causing pain or numbness in the groin and scrotum.",
+   "landmarks": [
+    "Psoas major",
+    "Deep inguinal ring",
+    "Cremaster muscle"
+   ],
+   "learningObjectives": [
+    "Name the nerve that supplies the cremaster muscle.",
+    "Describe its course through the inguinal canal."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Ramus genitalis nervi genitofemoralis"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 27: The Reproductive System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review"
+  }
+ ]
+}
