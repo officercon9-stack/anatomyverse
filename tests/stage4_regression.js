@@ -13,9 +13,10 @@ const pb=await mk(bsrv.address().port,393,852);const A=new Map((await rec(pb)).m
 const p0=await mk(srv.address().port,393,852);const B=new Map((await rec(p0)).map(s=>[JSON.parse(s).id,s]));
 let changed=0;for(const [k,v] of A)if(B.get(k)!==v)changed++;
 const added=[...B.keys()].filter(k=>!A.has(k)).sort();
-ck('records: 1771 -> 1783',A.size===1771&&B.size===1783,[A.size,B.size]);
-const S4=["coccygeus-left", "coccygeus-right", "external-anal-sphincter-left", "external-anal-sphincter-right", "iliococcygeus-left", "iliococcygeus-right", "puboanalis-left", "puboanalis-right", "pubococcygeus-left", "pubococcygeus-right", "tendinous-arch-of-levator-ani-left", "tendinous-arch-of-levator-ani-right"];
-ck('only the twelve Stage 4 records added',JSON.stringify(added)===JSON.stringify(S4),added);
+ck('records: 1771 -> 1792',A.size===1771&&B.size===1792,[A.size,B.size]);
+// twelve from the Stage 4 pelvic floor, nine from the rebuilt female external model
+const S4=["body-of-clitoris", "bulb-of-vestibule-left", "bulb-of-vestibule-right", "coccygeus-left", "coccygeus-right", "crus-of-clitoris-left", "crus-of-clitoris-right", "external-anal-sphincter-left", "external-anal-sphincter-right", "greater-vestibular-gland-left", "greater-vestibular-gland-right", "iliococcygeus-left", "iliococcygeus-right", "perineal-body", "puboanalis-left", "puboanalis-right", "pubococcygeus-left", "pubococcygeus-right", "tendinous-arch-of-levator-ani-left", "tendinous-arch-of-levator-ani-right", "vaginal-vestibule"];
+ck('only the expected 21 records added',JSON.stringify(added)===JSON.stringify(S4),added);
 ck('0 of 1,771 existing records changed',changed===0,changed);
 ck('all new records pending-expert-review',added.every(k=>JSON.parse(B.get(k)).reviewStatus==='pending-expert-review'));
 await pb.context().close();
