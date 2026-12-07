@@ -1,0 +1,242 @@
+{
+ "coccygeus-left": {
+  "source_object": "Coccygeus muscle.l",
+  "vertices": 521,
+  "triangles": 1034,
+  "components": 2,
+  "watertight": true,
+  "volume_cm3": 3.96,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   0.0026,
+   0.8671,
+   -0.069
+  ],
+  "bounds_max": [
+   0.0499,
+   0.9067,
+   -0.0381
+  ],
+  "euler_number": 4
+ },
+ "coccygeus-right": {
+  "source_object": "Coccygeus muscle.r",
+  "vertices": 521,
+  "triangles": 1034,
+  "components": 2,
+  "watertight": true,
+  "volume_cm3": 3.96,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   -0.0499,
+   0.8671,
+   -0.069
+  ],
+  "bounds_max": [
+   -0.0026,
+   0.9067,
+   -0.0381
+  ],
+  "euler_number": 4
+ },
+ "external-anal-sphincter-left": {
+  "source_object": "External anal sphincter.l",
+  "vertices": 103,
+  "triangles": 202,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 0.52,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   0.0001,
+   0.8319,
+   -0.0589
+  ],
+  "bounds_max": [
+   0.0129,
+   0.8528,
+   -0.0346
+  ],
+  "euler_number": 2
+ },
+ "external-anal-sphincter-right": {
+  "source_object": "External anal sphincter.r",
+  "vertices": 103,
+  "triangles": 202,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 0.52,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   -0.0129,
+   0.8319,
+   -0.0589
+  ],
+  "bounds_max": [
+   -0.0001,
+   0.8528,
+   -0.0346
+  ],
+  "euler_number": 2
+ },
+ "iliococcygeus-left": {
+  "source_object": "Iliococcygeus muscle.l",
+  "vertices": 979,
+  "triangles": 1962,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 8.14,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   0.0001,
+   0.8544,
+   -0.0615
+  ],
+  "bounds_max": [
+   0.049,
+   0.8976,
+   0.0193
+  ],
+  "euler_number": -2
+ },
+ "iliococcygeus-right": {
+  "source_object": "Iliococcygeus muscle.r",
+  "vertices": 979,
+  "triangles": 1962,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 8.14,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   -0.049,
+   0.8544,
+   -0.0615
+  ],
+  "bounds_max": [
+   -0.0001,
+   0.8976,
+   0.0193
+  ],
+  "euler_number": -2
+ },
+ "puboanalis-left": {
+  "source_object": "Pubo-analis muscle.l",
+  "vertices": 716,
+  "triangles": 1440,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 6.85,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   -0.0,
+   0.8414,
+   -0.0543
+  ],
+  "bounds_max": [
+   0.0324,
+   0.8707,
+   0.0356
+  ],
+  "euler_number": -4
+ },
+ "puboanalis-right": {
+  "source_object": "Pubo-analis muscle.r",
+  "vertices": 716,
+  "triangles": 1440,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 6.85,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   -0.0324,
+   0.8414,
+   -0.0543
+  ],
+  "bounds_max": [
+   0.0,
+   0.8707,
+   0.0356
+  ],
+  "euler_number": -4
+ },
+ "pubococcygeus-left": {
+  "source_object": "Pubococcygeus muscle.l",
+  "vertices": 1252,
+  "triangles": 2512,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 7.0,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   -0.0001,
+   0.8458,
+   -0.0669
+  ],
+  "bounds_max": [
+   0.0354,
+   0.8925,
+   0.033
+  ],
+  "euler_number": -4
+ },
+ "pubococcygeus-right": {
+  "source_object": "Pubococcygeus muscle.r",
+  "vertices": 1252,
+  "triangles": 2512,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 7.0,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   -0.0354,
+   0.8458,
+   -0.0669
+  ],
+  "bounds_max": [
+   0.0001,
+   0.8925,
+   0.033
+  ],
+  "euler_number": -4
+ },
+ "tendinous-arch-of-levator-ani-left": {
+  "source_object": "Tendinous arch of levator ani.l",
+  "vertices": 377,
+  "triangles": 750,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 0.91,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   0.0246,
+   0.8648,
+   -0.0365
+  ],
+  "bounds_max": [
+   0.0499,
+   0.8978,
+   0.0331
+  ],
+  "euler_number": 2
+ },
+ "tendinous-arch-of-levator-ani-right": {
+  "source_object": "Tendinous arch of levator ani.r",
+  "vertices": 377,
+  "triangles": 750,
+  "components": 1,
+  "watertight": true,
+  "volume_cm3": 0.91,
+  "degenerate_faces": 0,
+  "bounds_min": [
+   -0.0499,
+   0.8648,
+   -0.0365
+  ],
+  "bounds_max": [
+   -0.0246,
+   0.8978,
+   0.0331
+  ],
+  "euler_number": 2
+ }
+}

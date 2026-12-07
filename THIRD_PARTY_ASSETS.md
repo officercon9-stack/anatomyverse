@@ -296,3 +296,20 @@ Generated parts were built independently and contain no third-party vertices. Wh
 - Source: Z-Anatomy (Startup.blend), curve objects "Left testicular artery", "Right testicular artery.r", "Left testicular vein", "Right testicular vein", "Genital branch of genitofemoral nerve.l" and ".r". Licence CC BY-SA 4.0 (Z-Anatomy License.txt; these objects are not among the NC items it lists). Z-Anatomy credits BodyParts3D (CC BY-SA 2.1 Japan) as original model source, as for the other Z-Anatomy assets in the app.
 - Changes: curves evaluated to tube meshes at the source bevel (0.5 mm radius) and rotated to the app frame; no scaling or shifting; tube ends open. Distributed under CC BY-SA 4.0.
 - Rollback: `python3 source/duct_switch.py . off zanatomy-cord-vessels-nerve`.
+
+## Pelvic floor muscles, tendinous arch and external anal sphincter (Z-Anatomy) - Stage 4, pending approval to merge
+- Files: `models/zanatomy-pelvic-floor.glb` (+ `models/lite/`), asset id `zanatomy-pelvic-floor`, twelve records (`coccygeus`, `iliococcygeus`, `pubococcygeus`, `puboanalis`, `tendinous-arch-of-levator-ani`, `external-anal-sphincter`, each `-left` and `-right`).
+- Source: Z-Anatomy (Startup.blend), mesh objects "Coccygeus muscle", "Iliococcygeus muscle", "Pubococcygeus muscle", "Pubo-analis muscle", "Tendinous arch of levator ani", "External anal sphincter" (.l and .r). Licence CC BY-SA 4.0 (Z-Anatomy License.txt; these objects are not among the NC items it lists). Z-Anatomy credits BodyParts3D (CC BY-SA 2.1 Japan) as original model source, as for the other Z-Anatomy assets in the app.
+- Changes: rotated from the Blender frame to the app frame, then fitted with the same scale-and-shift used for the Z-Anatomy joints and ligaments (x 1.067, y 0.967 + 5.81 cm, z 1.067 + 1.36 cm; checked: the bounding boxes of the fitted Z-Anatomy hip bones and the app hip bones agree to within 2 mm). Meshes otherwise unchanged (12 closed meshes, 15,800 triangles in total). Distributed under CC BY-SA 4.0.
+- Rollback: `python3 source/duct_switch.py . off zanatomy-pelvic-floor`.
+
+## Sources checked in Stage 4 and not used (7 Dec 2026)
+| Source | Finding | Used? |
+|---|---|---|
+| Z-Anatomy | no uterus, ovary, tube, vagina, vulva, clitoris or female glands in the model (every object name in Startup.blend searched); pelvic floor muscles present | pelvic floor only |
+| HuBMAP CCF 3D Reference Library, Visible Human Female | uterus, uterine tubes, ovaries (already in the app), urinary bladder, ureters, pelvis, blood vasculature, placenta; no vagina, vulva, clitoris, glands, ligaments or uterine layers. Licence CC BY 4.0 | already used; bladder and pelvis not needed (app has Z-Anatomy bladder and bones) |
+| NIH 3D 3DPX-017321 v3 "Female Pelvis with Perineal Structures and Musculature" | page licence CC-BY; one merged mesh ("6-1-2018 Pelvis"); "Source Data Details" empty; attribution line names the NIH team, not the creator's source data. Provenance, uploader rights and component redistribution cannot be confirmed from the page | no |
+| NIH 3D 3DPX-015843, 3DPX-014841 (female pelvis bone sets) | CC BY-NC-SA | no (non-commercial) |
+| Geneva/HUG MRI-based pelvic models | no published commercial licence; permission request unanswered | no |
+| BodyParts3D 3.0 | licence for the exact files unconfirmed | no |
+| Commercial marketplaces (CGTrader, Cults3D, MakerWorld) | royalty-free or personal-use terms, not redistributable inside an app as modifiable models, provenance not documented | no |

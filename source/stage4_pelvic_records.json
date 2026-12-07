@@ -1,0 +1,505 @@
+{
+ "_note": "DRAFT. All pending-expert-review; text written from standard anatomy; nothing is expert-verified. 3D shapes are Z-Anatomy (CC BY-SA 4.0), fitted to the app pelvis.",
+ "records": [
+  {
+   "id": "pubococcygeus-left",
+   "name": "Left pubococcygeus",
+   "latinName": "Musculus pubococcygeus",
+   "synonyms": [
+    "PC muscle",
+    "part of levator ani"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "left",
+   "location": "The medial, anterior part of the levator ani. It runs backwards from the pubis on each side of the midline, beside the urethra, vagina (or prostate) and anal canal.",
+   "description": "A thin, band-like part of the levator ani. Its fibres pass backwards from the pubic bone and tendinous arch, blend with the walls of the urethra, vagina or prostate, the perineal body and the anal canal, and reach the anococcygeal raphe and coccyx.",
+   "function": "Supports the pelvic organs, helps keep the pelvic floor closed, and takes part in urinary and faecal continence. Its fibres around the vagina or prostate are sometimes named pubovaginalis and puboprostaticus.",
+   "origin": "Posterior surface of the body of the pubis and the anterior part of the tendinous arch of levator ani.",
+   "insertion": "Anococcygeal raphe and coccyx, with fibres into the perineal body and the walls of the urethra, vagina or prostate and anal canal.",
+   "innervation": "Nerve to levator ani (S3-S4) from the sacral plexus on its upper surface, and branches of the pudendal nerve on its lower surface.",
+   "bloodSupply": "Inferior gluteal, internal pudendal and inferior vesical (or vaginal) arteries.",
+   "clinicalRelevance": "Stretching or tearing of the levator ani in childbirth is linked to pelvic organ prolapse and stress urinary incontinence.",
+   "landmarks": [
+    "Pubic bone",
+    "Tendinous arch of levator ani",
+    "Perineal body",
+    "Anococcygeal raphe",
+    "Coccyx"
+   ],
+   "learningObjectives": [
+    "Name the three main parts of the levator ani and the bones and arch they come from.",
+    "Explain how the pubococcygeus supports the urethra, vagina or prostate and anal canal."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus pubococcygeus"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "pubococcygeus-right",
+   "name": "Right pubococcygeus",
+   "latinName": "Musculus pubococcygeus",
+   "synonyms": [
+    "PC muscle",
+    "part of levator ani"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "right",
+   "location": "The medial, anterior part of the levator ani. It runs backwards from the pubis on each side of the midline, beside the urethra, vagina (or prostate) and anal canal.",
+   "description": "A thin, band-like part of the levator ani. Its fibres pass backwards from the pubic bone and tendinous arch, blend with the walls of the urethra, vagina or prostate, the perineal body and the anal canal, and reach the anococcygeal raphe and coccyx.",
+   "function": "Supports the pelvic organs, helps keep the pelvic floor closed, and takes part in urinary and faecal continence. Its fibres around the vagina or prostate are sometimes named pubovaginalis and puboprostaticus.",
+   "origin": "Posterior surface of the body of the pubis and the anterior part of the tendinous arch of levator ani.",
+   "insertion": "Anococcygeal raphe and coccyx, with fibres into the perineal body and the walls of the urethra, vagina or prostate and anal canal.",
+   "innervation": "Nerve to levator ani (S3-S4) from the sacral plexus on its upper surface, and branches of the pudendal nerve on its lower surface.",
+   "bloodSupply": "Inferior gluteal, internal pudendal and inferior vesical (or vaginal) arteries.",
+   "clinicalRelevance": "Stretching or tearing of the levator ani in childbirth is linked to pelvic organ prolapse and stress urinary incontinence.",
+   "landmarks": [
+    "Pubic bone",
+    "Tendinous arch of levator ani",
+    "Perineal body",
+    "Anococcygeal raphe",
+    "Coccyx"
+   ],
+   "learningObjectives": [
+    "Name the three main parts of the levator ani and the bones and arch they come from.",
+    "Explain how the pubococcygeus supports the urethra, vagina or prostate and anal canal."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus pubococcygeus"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "iliococcygeus-left",
+   "name": "Left iliococcygeus",
+   "latinName": "Musculus iliococcygeus",
+   "synonyms": [
+    "part of levator ani"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "left",
+   "location": "The lateral, posterior part of the levator ani, forming a thin horizontal sheet that slopes down from the pelvic side wall to the midline behind the anal canal.",
+   "description": "A thin sheet of muscle that arises from the tendinous arch of levator ani and the ischial spine and runs to the anococcygeal raphe and the coccyx. It forms the posterior and lateral part of the pelvic diaphragm.",
+   "function": "Holds up the pelvic organs and forms a supporting hammock behind the rectum together with the other parts of the levator ani.",
+   "origin": "Posterior part of the tendinous arch of levator ani and the ischial spine.",
+   "insertion": "Anococcygeal raphe and the lower part of the coccyx.",
+   "innervation": "Nerve to levator ani (S3-S4) and branches of the pudendal nerve.",
+   "bloodSupply": "Inferior gluteal and internal pudendal arteries.",
+   "clinicalRelevance": "It is often thin and may be torn or stretched in childbirth or weakened with age, contributing to pelvic floor weakness.",
+   "landmarks": [
+    "Tendinous arch of levator ani",
+    "Ischial spine",
+    "Anococcygeal raphe",
+    "Coccyx"
+   ],
+   "learningObjectives": [
+    "Describe the origin and insertion of iliococcygeus.",
+    "Say which part of the pelvic diaphragm lies behind the anal canal."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus iliococcygeus"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "iliococcygeus-right",
+   "name": "Right iliococcygeus",
+   "latinName": "Musculus iliococcygeus",
+   "synonyms": [
+    "part of levator ani"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "right",
+   "location": "The lateral, posterior part of the levator ani, forming a thin horizontal sheet that slopes down from the pelvic side wall to the midline behind the anal canal.",
+   "description": "A thin sheet of muscle that arises from the tendinous arch of levator ani and the ischial spine and runs to the anococcygeal raphe and the coccyx. It forms the posterior and lateral part of the pelvic diaphragm.",
+   "function": "Holds up the pelvic organs and forms a supporting hammock behind the rectum together with the other parts of the levator ani.",
+   "origin": "Posterior part of the tendinous arch of levator ani and the ischial spine.",
+   "insertion": "Anococcygeal raphe and the lower part of the coccyx.",
+   "innervation": "Nerve to levator ani (S3-S4) and branches of the pudendal nerve.",
+   "bloodSupply": "Inferior gluteal and internal pudendal arteries.",
+   "clinicalRelevance": "It is often thin and may be torn or stretched in childbirth or weakened with age, contributing to pelvic floor weakness.",
+   "landmarks": [
+    "Tendinous arch of levator ani",
+    "Ischial spine",
+    "Anococcygeal raphe",
+    "Coccyx"
+   ],
+   "learningObjectives": [
+    "Describe the origin and insertion of iliococcygeus.",
+    "Say which part of the pelvic diaphragm lies behind the anal canal."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus iliococcygeus"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "coccygeus-left",
+   "name": "Left coccygeus",
+   "latinName": "Musculus coccygeus (ischiococcygeus)",
+   "synonyms": [
+    "ischiococcygeus"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "left",
+   "location": "Behind the levator ani at the back of the pelvic floor, lying on the sacrospinous ligament between the ischial spine and the sides of the lower sacrum and coccyx.",
+   "description": "A small triangular muscle with tendinous fibres on the sacrospinous ligament. It completes the pelvic diaphragm behind the levator ani.",
+   "function": "Supports the pelvic floor, and pulls the coccyx forward after it has been pushed back, for example in defecation and childbirth.",
+   "origin": "Ischial spine and the pelvic surface of the sacrospinous ligament.",
+   "insertion": "Lateral margin of the coccyx and the lowest part of the sacrum.",
+   "innervation": "Branches of the anterior rami of S3-S4 (nerve to coccygeus).",
+   "bloodSupply": "Inferior gluteal and lateral sacral arteries.",
+   "clinicalRelevance": "Pain around the coccyx (coccydynia) may involve the coccygeus and the nearby pelvic floor muscles.",
+   "landmarks": [
+    "Ischial spine",
+    "Sacrospinous ligament",
+    "Coccyx",
+    "Sacrum"
+   ],
+   "learningObjectives": [
+    "State the origin and insertion of coccygeus.",
+    "Explain how it differs from the levator ani."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus coccygeus"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "coccygeus-right",
+   "name": "Right coccygeus",
+   "latinName": "Musculus coccygeus (ischiococcygeus)",
+   "synonyms": [
+    "ischiococcygeus"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "right",
+   "location": "Behind the levator ani at the back of the pelvic floor, lying on the sacrospinous ligament between the ischial spine and the sides of the lower sacrum and coccyx.",
+   "description": "A small triangular muscle with tendinous fibres on the sacrospinous ligament. It completes the pelvic diaphragm behind the levator ani.",
+   "function": "Supports the pelvic floor, and pulls the coccyx forward after it has been pushed back, for example in defecation and childbirth.",
+   "origin": "Ischial spine and the pelvic surface of the sacrospinous ligament.",
+   "insertion": "Lateral margin of the coccyx and the lowest part of the sacrum.",
+   "innervation": "Branches of the anterior rami of S3-S4 (nerve to coccygeus).",
+   "bloodSupply": "Inferior gluteal and lateral sacral arteries.",
+   "clinicalRelevance": "Pain around the coccyx (coccydynia) may involve the coccygeus and the nearby pelvic floor muscles.",
+   "landmarks": [
+    "Ischial spine",
+    "Sacrospinous ligament",
+    "Coccyx",
+    "Sacrum"
+   ],
+   "learningObjectives": [
+    "State the origin and insertion of coccygeus.",
+    "Explain how it differs from the levator ani."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus coccygeus"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "puboanalis-left",
+   "name": "Left puboanalis",
+   "latinName": "Musculus puboanalis",
+   "synonyms": [
+    "pubo-analis muscle"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "left",
+   "location": "Beside the anal canal, running from the pubis backwards to the wall of the anal canal.",
+   "description": "The part of the levator ani whose fibres end in the wall of the anal canal. In the Terminologia Anatomica it is listed under the pubococcygeus. Z-Anatomy models it as a separate muscle, so it is shown separately here.",
+   "function": "Helps close the anal canal and supports the pelvic floor.",
+   "origin": "Posterior surface of the pubis.",
+   "insertion": "Wall of the anal canal, between the internal and external anal sphincters.",
+   "innervation": "Nerve to levator ani (S3-S4) and branches of the pudendal nerve.",
+   "bloodSupply": "Inferior gluteal and internal pudendal arteries.",
+   "clinicalRelevance": "Its fibres contribute to anal continence; injury to the levator ani and anal sphincters at childbirth can reduce continence.",
+   "landmarks": [
+    "Pubic bone",
+    "Anal canal",
+    "External anal sphincter"
+   ],
+   "learningObjectives": [
+    "Say where the puboanalis ends.",
+    "Explain why this part of the levator ani matters for faecal continence."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus puboanalis"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "puboanalis-right",
+   "name": "Right puboanalis",
+   "latinName": "Musculus puboanalis",
+   "synonyms": [
+    "pubo-analis muscle"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "right",
+   "location": "Beside the anal canal, running from the pubis backwards to the wall of the anal canal.",
+   "description": "The part of the levator ani whose fibres end in the wall of the anal canal. In the Terminologia Anatomica it is listed under the pubococcygeus. Z-Anatomy models it as a separate muscle, so it is shown separately here.",
+   "function": "Helps close the anal canal and supports the pelvic floor.",
+   "origin": "Posterior surface of the pubis.",
+   "insertion": "Wall of the anal canal, between the internal and external anal sphincters.",
+   "innervation": "Nerve to levator ani (S3-S4) and branches of the pudendal nerve.",
+   "bloodSupply": "Inferior gluteal and internal pudendal arteries.",
+   "clinicalRelevance": "Its fibres contribute to anal continence; injury to the levator ani and anal sphincters at childbirth can reduce continence.",
+   "landmarks": [
+    "Pubic bone",
+    "Anal canal",
+    "External anal sphincter"
+   ],
+   "learningObjectives": [
+    "Say where the puboanalis ends.",
+    "Explain why this part of the levator ani matters for faecal continence."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus puboanalis"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "tendinous-arch-of-levator-ani-left",
+   "name": "Left tendinous arch of levator ani",
+   "latinName": "Arcus tendineus musculi levatoris ani",
+   "synonyms": [
+    "white line of the pelvis (part)"
+   ],
+   "system": "skeletal",
+   "region": "pelvis",
+   "layer": "bones",
+   "side": "left",
+   "location": "A thickened band in the fascia covering the obturator internus on the pelvic side wall, from near the back of the pubic body to the ischial spine.",
+   "description": "A fibrous band in the obturator internus fascia from which the iliococcygeus and part of the pubococcygeus arise.",
+   "function": "Gives the levator ani a line of origin on the pelvic side wall, so the muscle can span the pelvis without arising from bone.",
+   "origin": "Posterior part of the pubic body near the pubic symphysis.",
+   "insertion": "Ischial spine.",
+   "innervation": "Not applicable; a fibrous band.",
+   "bloodSupply": "Supplied by branches of the internal pudendal and obturator arteries.",
+   "clinicalRelevance": "Its main importance is as the line of origin of the levator ani, so damage to the levator ani can involve its attachment here.",
+   "landmarks": [
+    "Pubic symphysis",
+    "Ischial spine",
+    "Obturator internus"
+   ],
+   "learningObjectives": [
+    "Say what the tendinous arch of levator ani is and which muscle parts arise from it."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Arcus tendineus musculi levatoris ani"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "tendinous-arch-of-levator-ani-right",
+   "name": "Right tendinous arch of levator ani",
+   "latinName": "Arcus tendineus musculi levatoris ani",
+   "synonyms": [
+    "white line of the pelvis (part)"
+   ],
+   "system": "skeletal",
+   "region": "pelvis",
+   "layer": "bones",
+   "side": "right",
+   "location": "A thickened band in the fascia covering the obturator internus on the pelvic side wall, from near the back of the pubic body to the ischial spine.",
+   "description": "A fibrous band in the obturator internus fascia from which the iliococcygeus and part of the pubococcygeus arise.",
+   "function": "Gives the levator ani a line of origin on the pelvic side wall, so the muscle can span the pelvis without arising from bone.",
+   "origin": "Posterior part of the pubic body near the pubic symphysis.",
+   "insertion": "Ischial spine.",
+   "innervation": "Not applicable; a fibrous band.",
+   "bloodSupply": "Supplied by branches of the internal pudendal and obturator arteries.",
+   "clinicalRelevance": "Its main importance is as the line of origin of the levator ani, so damage to the levator ani can involve its attachment here.",
+   "landmarks": [
+    "Pubic symphysis",
+    "Ischial spine",
+    "Obturator internus"
+   ],
+   "learningObjectives": [
+    "Say what the tendinous arch of levator ani is and which muscle parts arise from it."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Arcus tendineus musculi levatoris ani"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review",
+   "parentId": "pelvic-floor-muscles"
+  },
+  {
+   "id": "external-anal-sphincter-left",
+   "name": "Left external anal sphincter",
+   "latinName": "Musculus sphincter ani externus",
+   "synonyms": [
+    "anal sphincter, external"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "left",
+   "location": "A ring of striated muscle around the lower anal canal, outside the internal anal sphincter, at the anal verge.",
+   "description": "A voluntary striated muscle ring around the anal canal, described with subcutaneous, superficial and deep parts. Z-Anatomy models it as left and right halves, so it is shown as two parts.",
+   "function": "Closes the anal canal voluntarily and maintains faecal continence, especially when the rectum fills.",
+   "origin": "Anococcygeal ligament and the coccyx (back); perineal body (front).",
+   "insertion": "Forms a ring around the anal canal.",
+   "innervation": "Inferior rectal nerve (branch of the pudendal nerve, S2-S4) and the perineal branch of S4.",
+   "bloodSupply": "Inferior rectal artery (internal pudendal).",
+   "clinicalRelevance": "Tears of the external anal sphincter at childbirth (obstetric anal sphincter injury) can cause faecal incontinence if not repaired.",
+   "landmarks": [
+    "Anal canal",
+    "Perineal body",
+    "Anococcygeal ligament",
+    "Levator ani"
+   ],
+   "learningObjectives": [
+    "Name the nerve supply of the external anal sphincter.",
+    "Contrast it with the internal anal sphincter."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus sphincter ani externus"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review"
+  },
+  {
+   "id": "external-anal-sphincter-right",
+   "name": "Right external anal sphincter",
+   "latinName": "Musculus sphincter ani externus",
+   "synonyms": [
+    "anal sphincter, external"
+   ],
+   "system": "muscular",
+   "region": "pelvis",
+   "layer": "muscles",
+   "side": "right",
+   "location": "A ring of striated muscle around the lower anal canal, outside the internal anal sphincter, at the anal verge.",
+   "description": "A voluntary striated muscle ring around the anal canal, described with subcutaneous, superficial and deep parts. Z-Anatomy models it as left and right halves, so it is shown as two parts.",
+   "function": "Closes the anal canal voluntarily and maintains faecal continence, especially when the rectum fills.",
+   "origin": "Anococcygeal ligament and the coccyx (back); perineal body (front).",
+   "insertion": "Forms a ring around the anal canal.",
+   "innervation": "Inferior rectal nerve (branch of the pudendal nerve, S2-S4) and the perineal branch of S4.",
+   "bloodSupply": "Inferior rectal artery (internal pudendal).",
+   "clinicalRelevance": "Tears of the external anal sphincter at childbirth (obstetric anal sphincter injury) can cause faecal incontinence if not repaired.",
+   "landmarks": [
+    "Anal canal",
+    "Perineal body",
+    "Anococcygeal ligament",
+    "Levator ani"
+   ],
+   "learningObjectives": [
+    "Name the nerve supply of the external anal sphincter.",
+    "Contrast it with the internal anal sphincter."
+   ],
+   "sources": [
+    {
+     "sourceId": "fipat-ta2",
+     "locator": "Musculus sphincter ani externus"
+    },
+    {
+     "sourceId": "openstax-ap2e",
+     "locator": "Chapter 11: The Muscular System"
+    }
+   ],
+   "reviewStatus": "pending-expert-review"
+  }
+ ]
+}
