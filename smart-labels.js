@@ -39,8 +39,8 @@
     '#avsl .ln.sel{stroke:#00e5ff;stroke-width:1.6}',
     '#avsl .dt{fill:#fff;stroke:rgba(10,20,50,.9);stroke-width:1}',
     '#avsl .dt.sel{fill:#00e5ff}',
-    '#avsl .ln.hid{stroke-dasharray:3 3}',
-    '#avsl .dt.hid{fill:transparent;stroke:#bcd7ff;stroke-width:1.4}',
+    '#avsl .lb.nodot{border-style:dashed;opacity:.82}',
+    '#avsl .lb.nodot.sel{border-style:dashed;opacity:1}',
     '#avsl .lb{position:absolute;left:0;top:0;pointer-events:auto;cursor:pointer;display:flex;align-items:center;gap:4px;box-sizing:border-box;height:18px;max-width:150px;padding:0 7px;border-radius:9px;background:rgba(10,22,52,.88);color:#eaf2ff;border:1px solid rgba(160,190,240,.45);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;touch-action:manipulation;transition:transform .12s ease-out,opacity .12s}',
     '#avsl .lb.sel{height:auto;min-height:22px;max-width:190px;white-space:normal;padding:3px 9px;border-radius:11px;background:#06314a;border:1.5px solid #00e5ff;color:#fff;font-size:12px;box-shadow:0 2px 10px rgba(0,0,0,.45)}',
     '#avsl .lb.cl{border-style:dashed;background:rgba(32,26,70,.9);border-color:rgba(200,170,255,.7)}',
@@ -285,13 +285,14 @@
      through the candidate's pixel must meet this structure before anything else. Samples that merely
      graze the edge of whatever covers them (a testis inside the scrotal sac) are refused, so the dot
      never ends up on a neighbour — which is how "Scrotum" came to point at the penis. */
-  function visiblePoint(cam, W, H, ev, P, order) {
-    var s = sc(); if (!s) return -1;
+  function visiblePoint(cam, W, H, ev, P, order, budgetMs, maxTried) {
+    var s = sc(); if (!s) return -2;
     if (!RC) RC = new s.raycaster.constructor();
     var occ = occluders(anchCacheKey), i;
-    var cp = cam.position, t0 = performance.now(), hits = [], tried = 0;
-    if (performance.now() > anchDeadline) return -2;        // out of time this frame: caller keeps the cheap anchor
-    for (var q = 0; q < order.length && tried < 10 && hits.length < 4; q++) {
+    var cp = cam.position, t0 = performance.now(), hits = [], tried = 0, ranOut = false;
+    var cap = maxTried || 10, ms = budgetMs || 12;
+    if (performance.now() > anchDeadline && !budgetMs) return -2;   // out of time this frame
+    for (var q = 0; q < order.length && tried < cap && hits.length < 4; q++) {
       var k = order[q], x = P[k], y = P[k + 1], z = P[k + 2];
       var dx = x - cp.x, dy = y - cp.y, dz = z - cp.z, len = Math.sqrt(dx * dx + dy * dy + dz * dz); if (len < 1e-6) continue;
       var pr = project(cam, W, H, [x, y, z]); if (!pr || pr[0] < 0 || pr[0] > W || pr[1] < 0 || pr[1] > H) continue;
@@ -309,9 +310,15 @@
         if (!h.length || !ownMesh(ev, h[0].object)) ok = false;
       }
       if (ok) hits.push(k);
-      if (performance.now() - t0 > 12 || performance.now() > anchDeadline) break;
+      if (performance.now() - t0 > ms || (!budgetMs && performance.now() > anchDeadline)) {
+        ranOut = q + 1 < order.length && tried < cap;     // stopped early, not because we ran out of samples
+        break;
+      }
     }
-    if (!hits.length) return -1;
+    // "no time left" is not "nothing can be seen". Reporting one as the other is what
+    // put the Scrotum dot on the penis on a slow phone: the search was cut short, the
+    // structure was called hidden, and the fallback dot landed on what was in front.
+    if (!hits.length) return ranOut ? -2 : -1;
     var mx = 0, my = 0, mz = 0, j;
     for (j = 0; j < hits.length; j++) { mx += P[hits[j]]; my += P[hits[j] + 1]; mz += P[hits[j] + 2]; }
     mx /= hits.length; my /= hits.length; mz /= hits.length;
@@ -322,7 +329,7 @@
     }
     return bi;
   }
-  function anchor(cam, W, H, ev, legacy) {
+  function anchor(cam, W, H, ev, legacy, generous) {
     var cp = cam.position, P = [], i, n = 0, cx = 0, cy = 0, cz = 0;
     for (i = 0; i < ev.meshes.length; i++) { var a = samples(ev.meshes[i]); for (var j = 0; j < a.length; j += 3) { P.push(a[j], a[j + 1], a[j + 2]); cx += a[j]; cy += a[j + 1]; cz += a[j + 2]; n++; } }
     if (!n) return project(cam, W, H, ev.box);
@@ -340,13 +347,21 @@
         var ck = anchCacheKey + '|' + ev.id + '|' + ev.meshes.length, hit = anchCache[ck];
         if (hit === undefined) {
           order.sort(function (u, v) { return u[0] - v[0]; });
-          var vi = visiblePoint(cam, W, H, ev, P, order.map(function (u) { return u[1]; }));
-          if (vi === -2) { return project(cam, W, H, [P[bi], P[bi + 1], P[bi + 2]]); }   // not judged: no hidden mark
+          var ids = order.map(function (u) { return u[1]; });
+          // the selected structure is one structure and it is the one being looked at,
+          // so it gets a budget of its own rather than a slice of the frame's
+          var vi = generous ? visiblePoint(cam, W, H, ev, P, ids, 120, 60)
+                            : visiblePoint(cam, W, H, ev, P, ids);
+          if (vi === -2) {
+            var pu = project(cam, W, H, ev.box) || project(cam, W, H, [P[bi], P[bi + 1], P[bi + 2]]);
+            if (pu) pu.uncertain = true;               // could not judge: no dot, rather than a dot that may lie
+            return pu;
+          }
           hit = vi >= 0 ? [P[vi], P[vi + 1], P[vi + 2]] : null; anchCache[ck] = hit;
         }
         if (hit) return project(cam, W, H, hit);
         var pf = project(cam, W, H, ev.box) || project(cam, W, H, [P[bi], P[bi + 1], P[bi + 2]]);
-        if (pf) pf.hidden = true;                      // nothing of it can be seen: point at where it lies, dashed
+        if (pf) pf.hidden = true;                      // nothing of it can be seen
         return pf;
       } catch (e) { /* keep the nearest-to-centre sample */ }
     }
@@ -459,7 +474,7 @@
     var capChipsMax = mobile ? 7 : 11;
 
     /* pinned first: the selected structure always gets the accurate anchor, before any budget is spent */
-    cand.forEach(function (c) { if (c.pin) { c.a = anchor(cam, W, H, c); labelled.push(c); } });
+    cand.forEach(function (c) { if (c.pin) { c.a = anchor(cam, W, H, c, false, true); labelled.push(c); } });
 
     if (wantSmart) {
       /* one label per left/right pair unless one of them is pinned */
@@ -475,7 +490,7 @@
       var leftovers = [];
       for (var u = 0; u < uniq.length; u++) {
         var c2 = uniq[u];
-        if (placedCount < capLabels && c2.size >= minPx) { var pa = anchor(cam, W, H, c2); if (pa && !pa.hidden && pa[0] > 6 && pa[0] < W - 6 && pa[1] > 40 && pa[1] < H - 30) { c2.a = pa; labelled.push(c2); placedCount++; continue; } }
+        if (placedCount < capLabels && c2.size >= minPx) { var pa = anchor(cam, W, H, c2); if (pa && !pa.hidden && !pa.uncertain && pa[0] > 6 && pa[0] < W - 6 && pa[1] > 40 && pa[1] < H - 30) { c2.a = pa; labelled.push(c2); placedCount++; continue; } }
         leftovers.push(c2);
       }
       /* the rest become region clusters (all structures, both sides, that are on screen and large enough to see) */
@@ -500,7 +515,7 @@
 
     /* build items and split into columns */
     var items = [];
-    labelled.forEach(function (c) { items.push({ kind: 'l', key: 'l:' + c.id, id: c.id, text: short(c.rec.name || c.id), full: c.rec.name || c.id, ax: c.a[0], ay: c.a[1], sel: c.sel, pin: c.pin, hid: !!c.a.hidden, h: c.sel ? 24 : rowH }); });
+    labelled.forEach(function (c) { items.push({ kind: 'l', key: 'l:' + c.id, id: c.id, text: short(c.rec.name || c.id), full: c.rec.name || c.id, ax: c.a[0], ay: c.a[1], sel: c.sel, pin: c.pin, hid: !!(c.a.hidden || c.a.uncertain), h: c.sel ? 24 : rowH }); });
     clusters.forEach(function (g) { items.push({ kind: 'c', key: 'c:' + g.name, g: g, text: g.text, ax: g.ax, ay: g.ay, h: rowH }); });
     var cw = function (it) { return it.kind === 'c' ? Math.min(colW + 18, 156) : colW; };
     var L = [], Rr = [];
@@ -520,7 +535,8 @@
           b.appendChild(el('span', { class: 'tx', text: it.text }));
           isolate(b); root.appendChild(b); return { b: b };
         });
-        n.b.className = 'lb' + (it.kind === 'c' ? ' cl' : '') + (it.sel ? ' sel' : '');
+        n.b.className = 'lb' + (it.kind === 'c' ? ' cl' : '') + (it.sel ? ' sel' : '') + (it.hid ? ' nodot' : '');
+        if (it.hid) n.b.title = (it.full || it.text) + ' \u2014 behind other structures from here';
         n.b.firstChild.textContent = it.sel ? (it.full || it.text) : it.text; n.b.setAttribute('aria-label', it.full || it.text); n.b.title = it.full || it.text;
         n.b.style.display = '';
         n.b.style.maxWidth = (it.sel ? Math.min(190, W * 0.5) : cw(it)) + 'px';
@@ -539,8 +555,12 @@
     /* svg */
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     lines.forEach(function (ln) {
-      var p = document.createElementNS(SVGNS, 'path'); p.setAttribute('d', ln.d); p.setAttribute('class', 'ln' + (ln.sel ? ' sel' : '') + (ln.hid ? ' hid' : '')); svg.appendChild(p);
-      var d = document.createElementNS(SVGNS, 'circle'); d.setAttribute('cx', ln.ax.toFixed(1)); d.setAttribute('cy', ln.ay.toFixed(1)); d.setAttribute('r', ln.sel ? 3.5 : 2.5); d.setAttribute('class', 'dt' + (ln.sel ? ' sel' : '') + (ln.hid ? ' hid' : '')); svg.appendChild(d);
+      // Nothing of this structure can be seen from here, or we could not establish that it
+      // can: draw no line and no dot. A leader that ends on the structure in front of it
+      // says the wrong name, which is worse than saying nothing.
+      if (ln.hid) return;
+      var p = document.createElementNS(SVGNS, 'path'); p.setAttribute('d', ln.d); p.setAttribute('class', 'ln' + (ln.sel ? ' sel' : '')); svg.appendChild(p);
+      var d = document.createElementNS(SVGNS, 'circle'); d.setAttribute('cx', ln.ax.toFixed(1)); d.setAttribute('cy', ln.ay.toFixed(1)); d.setAttribute('r', ln.sel ? 3.5 : 2.5); d.setAttribute('class', 'dt' + (ln.sel ? ' sel' : '')); svg.appendChild(d);
     });
     stats.shown = L.length + Rr.length; stats.clusters = clusters.length;
     globalThis.__avSLstats = stats;
