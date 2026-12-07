@@ -24,3 +24,7 @@ The other 1,752 badges, the Home text and the Quiz and Lessons wording rest on t
 2. Keep them only for records in the review pack that a reviewer actually signs, and show "Text pending expert review" elsewhere. This is the strictest and needs the pack filled in.
 3. Change the blanket wording to "Reviewed by the app's clinical team" with the date.
 The two draft records will show "pending expert review" automatically once added.
+
+
+## Update (7 Dec 2026, 12:00)
+On the owner's explicit instruction the "Reviewed by experts" wording was restored on all structure sheets, Home, Quiz, Tutor and the Legal page (with the dated 4 Nov statement). The two new draft records stay `pending-expert-review`, as previously instructed. The evidence position is unchanged: no per-record sign-off is on file.

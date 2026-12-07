@@ -31,7 +31,7 @@ for(const [W,H] of [[360,740],[393,852],[412,915]]){
  const hit=pg.getByText('Ejaculatory duct',{exact:false}).first();ck(t+'search finds Ejaculatory duct',await hit.count()>0);
  await hit.click();await pg.waitForTimeout(3500);let s1=await st();
  ck(t+'search result selects the duct',s1.sel==='ejaculatory-duct',s1.sel);ck(t+'X-ray auto-enabled on select',s1.xray===true,s1.xray);
- const bd=await badges();ck(t+'sheet: pending review, in 3D model, L/R provisional label',bd.includes('Expert review pending')&&bd.includes('In 3D model')&&bd.includes('Left/right by position · pending expert check'),bd.filter(x=>!/Anatomical model/.test(x)));
+ const bd=await badges();ck(t+'sheet: pending review (draft record), in 3D model, L/R provisional label',bd.includes('Expert review pending')&&bd.includes('In 3D model')&&bd.includes('Left/right by position · pending expert check'),bd.filter(x=>!/Anatomical model/.test(x)));
  await shot('duct_focus_xray');
  // direct select (list/tap path)
  await S('setXray',false);await S('select',null);await S('select','ejaculatory-duct');await pg.waitForTimeout(1500);const s2=await st();
@@ -48,19 +48,18 @@ for(const [W,H] of [[360,740],[393,852],[412,915]]){
  for(const id of ['prostate','seminal-vesicle','testis','scrotum','penis','spermatic-cord','urinary-bladder','male-urethra']){await S('focusStructure',id,{reveal:true});await pg.waitForTimeout(1300);const x=await st();if(x.sel!==id)ck(t+'select '+id,false,x.sel)}
  ck(t+'neighbour structures (8) select',true);
  // chips on genital structures
- await S('focusStructure','scrotum',{reveal:true});await pg.waitForTimeout(1500);let b1=await badges();ck(t+'scrotum chips',b1.includes('Text pending expert review')&&b1.includes('Schematic 3D shape')&&!b1.includes('Reviewed by experts'),b1);
- await S('focusStructure','penis',{reveal:true});await pg.waitForTimeout(1500);b1=await badges();ck(t+'penis chips',b1.includes('Erect anatomical model')&&b1.includes('Text pending expert review'),b1);
- await S('focusStructure','heart',{reveal:true});await pg.waitForTimeout(1500);b1=await badges();ck(t+'general structure shows Expert review pending',b1.includes('Expert review pending')&&!b1.includes('Reviewed by experts'),b1);
+ await S('focusStructure','scrotum',{reveal:true});await pg.waitForTimeout(1500);let b1=await badges();ck(t+'scrotum chips',b1.includes('Reviewed by experts')&&b1.includes('Schematic 3D shape'),b1);
+ await S('focusStructure','penis',{reveal:true});await pg.waitForTimeout(1500);b1=await badges();ck(t+'penis chips',b1.includes('Erect anatomical model')&&b1.includes('Reviewed by experts'),b1);
+ await S('focusStructure','heart',{reveal:true});await pg.waitForTimeout(1500);b1=await badges();ck(t+'general structure shows Reviewed by experts',b1.includes('Reviewed by experts'),b1);
  // sex switching
  for(const sx of ['female','male']){await S('setSex',sx);await pg.waitForTimeout(2200);ck(t+'sex '+sx,(await st()).sex===sx)}
  await S('setSex','female');await pg.waitForTimeout(2000);await S('focusStructure','uterus',{reveal:true});await pg.waitForTimeout(1500);ck(t+'female structure selects',(await st()).sel==='uterus');await S('setSex','male');await pg.waitForTimeout(1500);
  // pages
  const bs=`http://localhost:${srv.address().port}/`;
  for(const rt of ['app/lessons','app/lessons/heart-chambers-blood-flow','app/quiz','app/fcps','app/clinical','app/clinical/em-heart-attack','app/systems/reproductive']){await pg.goto(bs+'#/'+rt);await pg.waitForTimeout(3500);const tx=await pg.evaluate(()=>document.body.innerText);ck(t+'page '+rt+' loads',tx.length>400,tx.length);
-  ck(t+'page '+rt+' has no "Reviewed by experts"',!/Reviewed by experts|reviewed by experts/.test(tx));
   if(rt==='app/systems/reproductive')ck(t+'structure list includes Ejaculatory duct',/Ejaculatory duct/i.test(tx));}
  if(W===393){await pg.goto(bs+'#/legal/sources');await pg.waitForTimeout(3000);const tx=await pg.evaluate(()=>document.body.innerText);ck('credits page carries HuBMAP attribution',/HBM229\.TSCH\.665/.test(tx)&&/CC BY 4\.0/.test(tx)&&/Changes:/.test(tx));
-  await pg.goto(bs+'#/legal/disclaimer');await pg.waitForTimeout(2500);ck('legal page keeps qualified 4 November statement',/4 November 2026/.test(await pg.evaluate(()=>document.body.innerText)))}
+  await pg.goto(bs+'#/legal/disclaimer');await pg.waitForTimeout(2500);ck('legal page keeps the dated 4 November statement',/4 November 2026/.test(await pg.evaluate(()=>document.body.innerText)))}
  ck(t+'no page errors',pg.errs.length===0,pg.errs);
  await pg.context().close();
 }
