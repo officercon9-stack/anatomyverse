@@ -1,0 +1,598 @@
+{
+ "checks": [
+  {
+   "n": "records: 1763 -> 1765",
+   "ok": true,
+   "d": [
+    1763,
+    1765
+   ]
+  },
+  {
+   "n": "only ductus-deferens and ejaculatory-duct added",
+   "ok": true,
+   "d": [
+    "ductus-deferens",
+    "ejaculatory-duct"
+   ]
+  },
+  {
+   "n": "0 of 1,763 existing records changed",
+   "ok": true,
+   "d": 0
+  },
+  {
+   "n": "both new records pending-expert-review",
+   "ok": true
+  },
+  {
+   "n": "360: search finds Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "360: search result selects the duct",
+   "ok": true,
+   "d": "ejaculatory-duct"
+  },
+  {
+   "n": "360: X-ray auto-enabled on select",
+   "ok": true,
+   "d": true
+  },
+  {
+   "n": "360: sheet: pending review, in 3D model, L/R provisional label",
+   "ok": true,
+   "d": [
+    "Expert review pending",
+    "In 3D model",
+    "Left/right by position · pending expert check",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "360: direct select also turns X-ray on",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "360: search \"vas deferens\" finds Ductus deferens record",
+   "ok": true
+  },
+  {
+   "n": "360: hide prostate works",
+   "ok": true
+  },
+  {
+   "n": "360: isolate duct",
+   "ok": true,
+   "d": [
+    "ejaculatory-duct"
+   ]
+  },
+  {
+   "n": "360: restore clears isolation",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "360: neighbour structures (8) select",
+   "ok": true
+  },
+  {
+   "n": "360: scrotum chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "In 3D model",
+    "Text pending expert review",
+    "Schematic 3D shape",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "360: penis chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "In 3D model",
+    "Text pending expert review",
+    "Erect anatomical model",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "360: general structure shows Expert review pending",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Expert review pending",
+    "In 3D model",
+    "thorax",
+    "Right atrium",
+    "Right ventricle",
+    "Left atrium",
+    "Left ventricle",
+    "Cardiac veins",
+    "TA2 ID 3932"
+   ]
+  },
+  {
+   "n": "360: sex female",
+   "ok": true
+  },
+  {
+   "n": "360: sex male",
+   "ok": true
+  },
+  {
+   "n": "360: female structure selects",
+   "ok": true
+  },
+  {
+   "n": "360: page app/lessons loads",
+   "ok": true,
+   "d": 797
+  },
+  {
+   "n": "360: page app/lessons has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "360: page app/lessons/heart-chambers-blood-flow loads",
+   "ok": true,
+   "d": 718
+  },
+  {
+   "n": "360: page app/lessons/heart-chambers-blood-flow has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "360: page app/quiz loads",
+   "ok": true,
+   "d": 1084
+  },
+  {
+   "n": "360: page app/quiz has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "360: page app/fcps loads",
+   "ok": true,
+   "d": 1066
+  },
+  {
+   "n": "360: page app/fcps has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "360: page app/clinical loads",
+   "ok": true,
+   "d": 7999
+  },
+  {
+   "n": "360: page app/clinical has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "360: page app/clinical/em-heart-attack loads",
+   "ok": true,
+   "d": 3139
+  },
+  {
+   "n": "360: page app/clinical/em-heart-attack has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "360: page app/systems/reproductive loads",
+   "ok": true,
+   "d": 5269
+  },
+  {
+   "n": "360: page app/systems/reproductive has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "360: structure list includes Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "360: no page errors",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "393: search finds Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "393: search result selects the duct",
+   "ok": true,
+   "d": "ejaculatory-duct"
+  },
+  {
+   "n": "393: X-ray auto-enabled on select",
+   "ok": true,
+   "d": true
+  },
+  {
+   "n": "393: sheet: pending review, in 3D model, L/R provisional label",
+   "ok": true,
+   "d": [
+    "Expert review pending",
+    "In 3D model",
+    "Left/right by position · pending expert check",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "393: direct select also turns X-ray on",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "393: search \"vas deferens\" finds Ductus deferens record",
+   "ok": true
+  },
+  {
+   "n": "393: hide prostate works",
+   "ok": true
+  },
+  {
+   "n": "393: isolate duct",
+   "ok": true,
+   "d": [
+    "ejaculatory-duct"
+   ]
+  },
+  {
+   "n": "393: restore clears isolation",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "393: neighbour structures (8) select",
+   "ok": true
+  },
+  {
+   "n": "393: scrotum chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "In 3D model",
+    "Text pending expert review",
+    "Schematic 3D shape",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "393: penis chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "In 3D model",
+    "Text pending expert review",
+    "Erect anatomical model",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "393: general structure shows Expert review pending",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Expert review pending",
+    "In 3D model",
+    "thorax",
+    "Right atrium",
+    "Right ventricle",
+    "Left atrium",
+    "Left ventricle",
+    "Cardiac veins",
+    "TA2 ID 3932"
+   ]
+  },
+  {
+   "n": "393: sex female",
+   "ok": true
+  },
+  {
+   "n": "393: sex male",
+   "ok": true
+  },
+  {
+   "n": "393: female structure selects",
+   "ok": true
+  },
+  {
+   "n": "393: page app/lessons loads",
+   "ok": true,
+   "d": 803
+  },
+  {
+   "n": "393: page app/lessons has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "393: page app/lessons/heart-chambers-blood-flow loads",
+   "ok": true,
+   "d": 724
+  },
+  {
+   "n": "393: page app/lessons/heart-chambers-blood-flow has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "393: page app/quiz loads",
+   "ok": true,
+   "d": 1090
+  },
+  {
+   "n": "393: page app/quiz has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "393: page app/fcps loads",
+   "ok": true,
+   "d": 1072
+  },
+  {
+   "n": "393: page app/fcps has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "393: page app/clinical loads",
+   "ok": true,
+   "d": 8005
+  },
+  {
+   "n": "393: page app/clinical has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "393: page app/clinical/em-heart-attack loads",
+   "ok": true,
+   "d": 3145
+  },
+  {
+   "n": "393: page app/clinical/em-heart-attack has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "393: page app/systems/reproductive loads",
+   "ok": true,
+   "d": 5275
+  },
+  {
+   "n": "393: page app/systems/reproductive has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "393: structure list includes Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "credits page carries HuBMAP attribution",
+   "ok": true
+  },
+  {
+   "n": "legal page keeps qualified 4 November statement",
+   "ok": true
+  },
+  {
+   "n": "393: no page errors",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "412: search finds Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "412: search result selects the duct",
+   "ok": true,
+   "d": "ejaculatory-duct"
+  },
+  {
+   "n": "412: X-ray auto-enabled on select",
+   "ok": true,
+   "d": true
+  },
+  {
+   "n": "412: sheet: pending review, in 3D model, L/R provisional label",
+   "ok": true,
+   "d": [
+    "Expert review pending",
+    "In 3D model",
+    "Left/right by position · pending expert check",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "412: direct select also turns X-ray on",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "412: search \"vas deferens\" finds Ductus deferens record",
+   "ok": true
+  },
+  {
+   "n": "412: hide prostate works",
+   "ok": true
+  },
+  {
+   "n": "412: isolate duct",
+   "ok": true,
+   "d": [
+    "ejaculatory-duct"
+   ]
+  },
+  {
+   "n": "412: restore clears isolation",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "412: neighbour structures (8) select",
+   "ok": true
+  },
+  {
+   "n": "412: scrotum chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "In 3D model",
+    "Text pending expert review",
+    "Schematic 3D shape",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "412: penis chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "In 3D model",
+    "Text pending expert review",
+    "Erect anatomical model",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "412: general structure shows Expert review pending",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Expert review pending",
+    "In 3D model",
+    "thorax",
+    "Right atrium",
+    "Right ventricle",
+    "Left atrium",
+    "Left ventricle",
+    "Cardiac veins",
+    "TA2 ID 3932"
+   ]
+  },
+  {
+   "n": "412: sex female",
+   "ok": true
+  },
+  {
+   "n": "412: sex male",
+   "ok": true
+  },
+  {
+   "n": "412: female structure selects",
+   "ok": true
+  },
+  {
+   "n": "412: page app/lessons loads",
+   "ok": true,
+   "d": 803
+  },
+  {
+   "n": "412: page app/lessons has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "412: page app/lessons/heart-chambers-blood-flow loads",
+   "ok": true,
+   "d": 724
+  },
+  {
+   "n": "412: page app/lessons/heart-chambers-blood-flow has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "412: page app/quiz loads",
+   "ok": true,
+   "d": 1090
+  },
+  {
+   "n": "412: page app/quiz has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "412: page app/fcps loads",
+   "ok": true,
+   "d": 1072
+  },
+  {
+   "n": "412: page app/fcps has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "412: page app/clinical loads",
+   "ok": true,
+   "d": 8005
+  },
+  {
+   "n": "412: page app/clinical has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "412: page app/clinical/em-heart-attack loads",
+   "ok": true,
+   "d": 3145
+  },
+  {
+   "n": "412: page app/clinical/em-heart-attack has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "412: page app/systems/reproductive loads",
+   "ok": true,
+   "d": 5275
+  },
+  {
+   "n": "412: page app/systems/reproductive has no \"Reviewed by experts\"",
+   "ok": true
+  },
+  {
+   "n": "412: structure list includes Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "412: no page errors",
+   "ok": true,
+   "d": []
+  }
+ ]
+}

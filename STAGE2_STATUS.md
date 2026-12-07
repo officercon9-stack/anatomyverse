@@ -1,38 +1,29 @@
-# Stage 2 status (branch `claude/stage2-male-anatomy`)
+# Stage 2 status (branch `claude/stage2-male-anatomy`, 7 Dec 2026)
 
-Not merged, built, deployed or published. 7 Dec 2026.
+Not merged, built, deployed, published or uploaded. Main untouched (baseline `c437880ae88a9f41e251bee8523a71a8dc96af9b`).
+
+## What is in the branch
+1. **Records:** `ductus-deferens` and `ejaculatory-duct` added (both `pending-expert-review`). 1,763 -> 1,765 records, the 1,763 existing ones unchanged (checked field by field in the running app). `ductus-deferens` has no 3D object.
+2. **HuBMAP ejaculatory duct** in the app, true size, CC BY 4.0 attribution and modification note on the credits page. Sheet chips: "Expert review pending", "Left/right by position · pending expert check". X-ray turns on automatically when it is selected (search, list or tap). Camera can go close (5 cm focus, 3 cm zoom limit, this structure only).
+3. **Review claims** corrected app-wide to "Expert review pending"; 4 Nov 2026 statement kept with its qualification (Legal page, AUDIT_REPORT.md). Scrotum, spermatic cord, penis parts keep "Text pending expert review"; scrotum and cord "Schematic 3D shape"; penis parts "Erect anatomical model".
+4. Cache names bumped to `b197`/`b198` chunks, service worker `av-v163`.
+
+## Changed files (vs main)
+- Chunks (renamed by the cache-bust, content changes in four): `assetManifest` (records, duct asset, overlay), `index` (badge, Home, Legal text), `LabPage` (sheet chips), `AnatomyViewer` (close focus, auto X-ray), `QuizPage`, `TutorPage` (wording); all other chunks renamed only. `index.html`, `sw.js`.
+- New: `models/hubmap-ejaculatory-duct.glb`, `models/lite/hubmap-ejaculatory-duct.glb`.
+- Tools: `source/add_draft_records.py`, `source/stage2_draft_records.json`, `source/duct_switch.py`, `tests/stage2_regression.js`.
+- Docs: `STAGE2_STATUS.md`, `STAGE2_RECORDS_PATCH_REVIEW.md`, `REVIEW_CLAIMS_AUDIT.md`, `THIRD_PARTY_ASSETS.md` (entry added), `experimental/hubmap-ejaculatory-duct/` (research, experiment, final screenshots in `final/`).
 
 ## Rollback
-- Baseline (current main, production): `c437880ae88a9f41e251bee8523a71a8dc96af9b`.
-- Nothing on main changed. To abandon Stage 2: `git checkout main && git branch -D claude/stage2-male-anatomy`.
-- If it is ever merged and must be undone: `git revert -m 1 <merge commit>`, or reset the deploy to c437880.
-- Original generated duct (`mc_ductus` in `anatomyverse-scrotum.glb`) is untouched and still drawn.
+- **Switch the duct off only:** `python3 source/duct_switch.py . off`, then `python3 source/bump.py . b199 assetManifest-D3o27EUe-b197.js` and change `av-v163` to `av-v164` in `sw.js`. The record stays and shows "No 3D object in current model". `... on` reverses it. Tested.
+- **Remove everything from Stage 2:** `git checkout main` and delete the branch (`git branch -D claude/stage2-male-anatomy`); main was never changed. If merged later: `git revert -m 1 <merge commit>`, or redeploy c437880.
+- Original models and meshes were not modified or removed (the duct is an addition).
 
-## Done on this branch
-| Item | State |
-|---|---|
-| Interim badges ("Schematic 3D shape" on scrotum and spermatic cord; "3D shown in erect pose" on penis parts) | Applied (cherry-picked from `claude/interim-male-genital`); tested at 360/393/412 wide, no page errors |
-| Draft records `ductus-deferens`, `ejaculatory-duct` (both `pending-expert-review`) | Text in `source/stage2_draft_records.json`; patch script `source/add_draft_records.py` written, **not yet run** (see blocker 1) |
+## Tests (all pass, 102 of 102; `tests/stage2_regression.js`, results in `experimental/.../final/regression_results.json`)
+At 360x740, 393x852 and 412x915: records vs main; search (ejaculatory duct, vas deferens); select, focus, X-ray auto-on, hide prostate, isolate and restore; 8 neighbouring structures; scrotum, penis and heart sheet chips; male/female switching; lessons, a lesson, quiz, FCPS, clinical list and case, reproductive system list; no "Reviewed by experts" text on any of them; credits attribution; qualified 4 Nov statement; no page errors.
 
-## Also done since
-- Badge change on scrotum, penis parts and spermatic cord (commit 94977a5); see `REVIEW_CLAIMS_AUDIT.md`.
-- HuBMAP ejaculatory-duct experiment in `experimental/hubmap-ejaculatory-duct/` (not wired in).
-- Regression at 393 px: search, selection, isolation, male/female switching, lessons, quiz, FCPS and clinical pages load with no page errors.
-
-## Blockers
-1. **Records patch not applied, awaiting your approval.** Review pack: `STAGE2_RECORDS_PATCH_REVIEW.md`. I can run it myself; the records live in the asset-manifest chunk, which I can read.
-2. **Vas deferens and new seminal vesicle meshes:** only source with full-length ducts and lobulated paired vesicles is BodyParts3D 3.0, whose licence for those exact files is unresolved. Per your rule, not imported.
-3. **HuBMAP (CC BY 4.0 verified for the prostate release):** its vesicle is one fused node and its ducts are fragments, so it is not a like-for-like replacement. Its ejaculatory duct could be used for an isolated demo only after a registration to the app's bladder/prostate, not yet computed.
-4. **Alignment options (9 mm overhang vs 6 mm lift):** both are already prepared as visuals (`duct_epididymis_options.png` in the Stage 2A pack, BodyParts3D-derived, so evidence only, not for the app). No choice made; for anatomist review.
-5. Scrotum, penile, bulbourethral models: not introduced, still being investigated separately.
-
-## Licence record for new assets
-No new asset has been added to the app on this branch, so there is nothing new to attribute. The two draft records are original text from OpenStax A&P 2e and FIPAT TA2 (both already used by existing records).
-
-## Issues for expert review
-- Duct-to-epididymis connection: app testes and epididymides are about 1.4x the source scale; the real duct ends about 9 mm off the app's epididymal tail.
-- Draft record text for both new records (nothing in them is expert-verified).
-- "Reviewed by experts" badge still shows on scrotum and penis parts next to the schematic chip; decision pending.
-
-## Test report so far
-Interim badges: shown only on the intended structures; testis, prostate and seminal vesicle unchanged; no page errors at three phone sizes. Search, isolation, lessons and male/female switching were **not** re-run for this branch yet; they will be run after the records patch.
+## Needs expert review (unresolved)
+- Duct placement and left/right assignment (ducts converge near the midline; sides differ by under 1 mm).
+- The app's prostate is a smooth egg, the HuBMAP duct was fitted to it by centre and uniform scale only.
+- Duct to epididymis connection (9 mm overhang vs 6 mm lift) not decided; BodyParts3D vas deferens and vesicles not imported (licence unresolved).
+- Text of both new records. Scrotum, penile and bulbourethral models still missing or schematic.

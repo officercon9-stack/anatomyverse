@@ -284,3 +284,9 @@ Generated parts were built independently and contain no third-party vertices. Wh
 
 ## Scrotum (MakeHuman, 12 Nov 2026)
 - File: `models/makehuman-scrotum.glb` (+ lite). MakeHuman 1.1 base-mesh genital helper, sac part only (CC0). Posed with the body, lengthened and widened to enclose the app's testes and epididymides, openings capped, subdivided and smoothed. Replaces the procedurally generated scrotum node in `anatomyverse-scrotum.glb` (spermatic cord parts there are unchanged). Artist-made, not a scan.
+
+## Ejaculatory ducts (HuBMAP) - Stage 2, pending approval to merge
+- Files: `models/hubmap-ejaculatory-duct.glb` (+ `models/lite/`), asset id `hubmap-ejaculatory-duct`, record `ejaculatory-duct`.
+- Source: HuBMAP Human Reference Atlas, 3D Reference Organ for Prostate, Male v1.1 (HBM229.TSCH.665, DOI 10.48539/HBM229.TSCH.665), node `VH_M_ejaculatory_duct`. Licence CC BY 4.0. Creators Kristen Browne and Heidi Schlehlein; data from the Visible Human Male (US National Library of Medicine).
+- Changes: two ducts separated, rotated to the app frame, scaled 0.945, positioned to the app prostate, simplified to 6,000 triangles each. True size (about 22 mm long, 0.4 mm wide); not enlarged. Left and right assigned by position, pending expert verification. Not expert-validated; the record is pending expert review.
+- Rollback: `python3 source/duct_switch.py . off`.
