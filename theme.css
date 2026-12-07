@@ -325,6 +325,20 @@ html.avx-st .av-panel[aria-label="Structure details"]{display:none !important}
   .avl-tog[aria-pressed=true] { border-color: rgba(0,229,255,.55); color: #fff; }
   /* Back / Next bar clears the Android gesture area */
   body[data-av-lesson] main aside.av-panel > div:last-child { padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+
+  /* Lesson text collapsed ("Hide text"): the reading pane folds away and the 3D view
+     takes the space. The title, the step dots and Back / Next stay, so the lesson can
+     still be followed while the model is being studied. */
+  body[data-av-lesson][data-av-txt=off] main aside.av-panel { flex: 0 0 auto; min-height: 0; }
+  body[data-av-lesson][data-av-txt=off] main aside.av-panel > div.min-h-0 { display: none; }
+  body[data-av-lesson][data-av-txt=off] main section.shrink-0 { height: auto; flex: 1 1 auto; min-height: 0; }
+  body[data-av-lesson][data-av-txt=off] main aside.av-panel > div.border-b { padding: 8px 12px; }
+  body[data-av-lesson][data-av-txt=off] main aside.av-panel > div.border-b > a,
+  body[data-av-lesson][data-av-txt=off] main aside.av-panel > div.border-b > div.mt-2 { display: none; }
+  body[data-av-lesson][data-av-txt=off] main aside.av-panel > div.border-b h1 {
+    font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  body[data-av-lesson][data-av-txt=off] main aside.av-panel > div.border-b ol.mt-3 { margin-top: 6px; }
+  body[data-av-lesson][data-av-txt=off] #avl-bar { margin-top: 6px; }
 }
 @media (max-width: 380px) {
   header.h-14.lg\:hidden span[aria-hidden=true] { display: none !important; } /* "Terms" label; the select keeps its aria-label */
