@@ -1,0 +1,854 @@
+{
+ "checks": [
+  {
+   "n": "records: 1765 -> 1771",
+   "ok": true,
+   "d": [
+    1765,
+    1771
+   ]
+  },
+  {
+   "n": "only the six Stage 3 records added",
+   "ok": true,
+   "d": [
+    "genital-branch-genitofemoral-nerve-left",
+    "genital-branch-genitofemoral-nerve-right",
+    "testicular-artery-left",
+    "testicular-artery-right",
+    "testicular-vein-left",
+    "testicular-vein-right"
+   ]
+  },
+  {
+   "n": "0 of 1,765 existing records changed",
+   "ok": true,
+   "d": 0
+  },
+  {
+   "n": "all new records pending-expert-review",
+   "ok": true
+  },
+  {
+   "n": "360: search finds Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "360: search result selects the duct",
+   "ok": true,
+   "d": "ejaculatory-duct"
+  },
+  {
+   "n": "360: X-ray auto-enabled on select",
+   "ok": true,
+   "d": true
+  },
+  {
+   "n": "360: sheet: pending review (draft record), in 3D model, L/R provisional label",
+   "ok": true,
+   "d": [
+    "Expert review pending",
+    "In 3D model",
+    "Left/right by position · pending expert check",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "360: direct select also turns X-ray on",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "360: search \"vas deferens\" finds Ductus deferens record",
+   "ok": true
+  },
+  {
+   "n": "360: hide prostate works",
+   "ok": true
+  },
+  {
+   "n": "360: isolate duct",
+   "ok": true,
+   "d": [
+    "ejaculatory-duct"
+   ]
+  },
+  {
+   "n": "360: restore clears isolation",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "360: testicular-artery-left selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-artery-left",
+    "xray": true
+   }
+  },
+  {
+   "n": "360: testicular-artery-left isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-artery-left"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "360: testicular-artery-right selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-artery-right",
+    "xray": true
+   }
+  },
+  {
+   "n": "360: testicular-artery-right isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-artery-right"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "360: testicular-vein-left selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-vein-left",
+    "xray": true
+   }
+  },
+  {
+   "n": "360: testicular-vein-left isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-vein-left"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "360: testicular-vein-right selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-vein-right",
+    "xray": true
+   }
+  },
+  {
+   "n": "360: testicular-vein-right isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-vein-right"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "360: genital-branch-genitofemoral-nerve-left selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "genital-branch-genitofemoral-nerve-left",
+    "xray": true
+   }
+  },
+  {
+   "n": "360: genital-branch-genitofemoral-nerve-left isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "genital-branch-genitofemoral-nerve-left"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "360: genital-branch-genitofemoral-nerve-right selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "genital-branch-genitofemoral-nerve-right",
+    "xray": true
+   }
+  },
+  {
+   "n": "360: genital-branch-genitofemoral-nerve-right isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "genital-branch-genitofemoral-nerve-right"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "360: search \"testicular artery\" finds both sides",
+   "ok": true
+  },
+  {
+   "n": "360: neighbour structures (8) select",
+   "ok": true
+  },
+  {
+   "n": "360: scrotum chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Reviewed by experts",
+    "In 3D model",
+    "Schematic 3D shape",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "360: penis chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Reviewed by experts",
+    "In 3D model",
+    "Erect anatomical model",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "360: general structure shows Reviewed by experts",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Reviewed by experts",
+    "In 3D model",
+    "thorax",
+    "Right atrium",
+    "Right ventricle",
+    "Left atrium",
+    "Left ventricle",
+    "Cardiac veins",
+    "TA2 ID 3932"
+   ]
+  },
+  {
+   "n": "360: sex female",
+   "ok": true
+  },
+  {
+   "n": "360: sex male",
+   "ok": true
+  },
+  {
+   "n": "360: female structure selects",
+   "ok": true
+  },
+  {
+   "n": "360: page app/lessons loads",
+   "ok": true,
+   "d": 791
+  },
+  {
+   "n": "360: page app/lessons/heart-chambers-blood-flow loads",
+   "ok": true,
+   "d": 716
+  },
+  {
+   "n": "360: page app/quiz loads",
+   "ok": true,
+   "d": 1099
+  },
+  {
+   "n": "360: page app/fcps loads",
+   "ok": true,
+   "d": 1066
+  },
+  {
+   "n": "360: page app/clinical loads",
+   "ok": true,
+   "d": 7991
+  },
+  {
+   "n": "360: page app/clinical/em-heart-attack loads",
+   "ok": true,
+   "d": 3139
+  },
+  {
+   "n": "360: page app/systems/reproductive loads",
+   "ok": true,
+   "d": 5213
+  },
+  {
+   "n": "360: structure list includes Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "360: no page errors",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "393: search finds Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "393: search result selects the duct",
+   "ok": true,
+   "d": "ejaculatory-duct"
+  },
+  {
+   "n": "393: X-ray auto-enabled on select",
+   "ok": true,
+   "d": true
+  },
+  {
+   "n": "393: sheet: pending review (draft record), in 3D model, L/R provisional label",
+   "ok": true,
+   "d": [
+    "Expert review pending",
+    "In 3D model",
+    "Left/right by position · pending expert check",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "393: direct select also turns X-ray on",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "393: search \"vas deferens\" finds Ductus deferens record",
+   "ok": true
+  },
+  {
+   "n": "393: hide prostate works",
+   "ok": true
+  },
+  {
+   "n": "393: isolate duct",
+   "ok": true,
+   "d": [
+    "ejaculatory-duct"
+   ]
+  },
+  {
+   "n": "393: restore clears isolation",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "393: testicular-artery-left selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-artery-left",
+    "xray": true
+   }
+  },
+  {
+   "n": "393: testicular-artery-left isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-artery-left"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "393: testicular-artery-right selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-artery-right",
+    "xray": true
+   }
+  },
+  {
+   "n": "393: testicular-artery-right isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-artery-right"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "393: testicular-vein-left selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-vein-left",
+    "xray": true
+   }
+  },
+  {
+   "n": "393: testicular-vein-left isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-vein-left"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "393: testicular-vein-right selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-vein-right",
+    "xray": true
+   }
+  },
+  {
+   "n": "393: testicular-vein-right isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-vein-right"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "393: genital-branch-genitofemoral-nerve-left selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "genital-branch-genitofemoral-nerve-left",
+    "xray": true
+   }
+  },
+  {
+   "n": "393: genital-branch-genitofemoral-nerve-left isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "genital-branch-genitofemoral-nerve-left"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "393: genital-branch-genitofemoral-nerve-right selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "genital-branch-genitofemoral-nerve-right",
+    "xray": true
+   }
+  },
+  {
+   "n": "393: genital-branch-genitofemoral-nerve-right isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "genital-branch-genitofemoral-nerve-right"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "393: search \"testicular artery\" finds both sides",
+   "ok": true
+  },
+  {
+   "n": "393: neighbour structures (8) select",
+   "ok": true
+  },
+  {
+   "n": "393: scrotum chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Reviewed by experts",
+    "In 3D model",
+    "Schematic 3D shape",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "393: penis chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Reviewed by experts",
+    "In 3D model",
+    "Erect anatomical model",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "393: general structure shows Reviewed by experts",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Reviewed by experts",
+    "In 3D model",
+    "thorax",
+    "Right atrium",
+    "Right ventricle",
+    "Left atrium",
+    "Left ventricle",
+    "Cardiac veins",
+    "TA2 ID 3932"
+   ]
+  },
+  {
+   "n": "393: sex female",
+   "ok": true
+  },
+  {
+   "n": "393: sex male",
+   "ok": true
+  },
+  {
+   "n": "393: female structure selects",
+   "ok": true
+  },
+  {
+   "n": "393: page app/lessons loads",
+   "ok": true,
+   "d": 797
+  },
+  {
+   "n": "393: page app/lessons/heart-chambers-blood-flow loads",
+   "ok": true,
+   "d": 722
+  },
+  {
+   "n": "393: page app/quiz loads",
+   "ok": true,
+   "d": 1105
+  },
+  {
+   "n": "393: page app/fcps loads",
+   "ok": true,
+   "d": 1072
+  },
+  {
+   "n": "393: page app/clinical loads",
+   "ok": true,
+   "d": 7997
+  },
+  {
+   "n": "393: page app/clinical/em-heart-attack loads",
+   "ok": true,
+   "d": 3145
+  },
+  {
+   "n": "393: page app/systems/reproductive loads",
+   "ok": true,
+   "d": 5219
+  },
+  {
+   "n": "393: structure list includes Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "credits page carries HuBMAP attribution",
+   "ok": true
+  },
+  {
+   "n": "legal page keeps the dated 4 November statement",
+   "ok": true
+  },
+  {
+   "n": "393: no page errors",
+   "ok": true,
+   "d": []
+  },
+  {
+   "n": "412: search finds Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "412: search result selects the duct",
+   "ok": true,
+   "d": "ejaculatory-duct"
+  },
+  {
+   "n": "412: X-ray auto-enabled on select",
+   "ok": true,
+   "d": true
+  },
+  {
+   "n": "412: sheet: pending review (draft record), in 3D model, L/R provisional label",
+   "ok": true,
+   "d": [
+    "Expert review pending",
+    "In 3D model",
+    "Left/right by position · pending expert check",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "412: direct select also turns X-ray on",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "412: search \"vas deferens\" finds Ductus deferens record",
+   "ok": true
+  },
+  {
+   "n": "412: hide prostate works",
+   "ok": true
+  },
+  {
+   "n": "412: isolate duct",
+   "ok": true,
+   "d": [
+    "ejaculatory-duct"
+   ]
+  },
+  {
+   "n": "412: restore clears isolation",
+   "ok": true,
+   "d": {
+    "sel": "ejaculatory-duct",
+    "iso": null,
+    "hid": [],
+    "xray": true,
+    "sex": "male"
+   }
+  },
+  {
+   "n": "412: testicular-artery-left selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-artery-left",
+    "xray": true
+   }
+  },
+  {
+   "n": "412: testicular-artery-left isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-artery-left"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "412: testicular-artery-right selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-artery-right",
+    "xray": true
+   }
+  },
+  {
+   "n": "412: testicular-artery-right isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-artery-right"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "412: testicular-vein-left selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-vein-left",
+    "xray": true
+   }
+  },
+  {
+   "n": "412: testicular-vein-left isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-vein-left"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "412: testicular-vein-right selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "testicular-vein-right",
+    "xray": true
+   }
+  },
+  {
+   "n": "412: testicular-vein-right isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "testicular-vein-right"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "412: genital-branch-genitofemoral-nerve-left selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "genital-branch-genitofemoral-nerve-left",
+    "xray": true
+   }
+  },
+  {
+   "n": "412: genital-branch-genitofemoral-nerve-left isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "genital-branch-genitofemoral-nerve-left"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "412: genital-branch-genitofemoral-nerve-right selects, X-ray auto-on, in 3D model, pending review",
+   "ok": true,
+   "d": {
+    "sel": "genital-branch-genitofemoral-nerve-right",
+    "xray": true
+   }
+  },
+  {
+   "n": "412: genital-branch-genitofemoral-nerve-right isolate and restore",
+   "ok": true,
+   "d": [
+    [
+     "genital-branch-genitofemoral-nerve-right"
+    ],
+    null
+   ]
+  },
+  {
+   "n": "412: search \"testicular artery\" finds both sides",
+   "ok": true
+  },
+  {
+   "n": "412: neighbour structures (8) select",
+   "ok": true
+  },
+  {
+   "n": "412: scrotum chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Reviewed by experts",
+    "In 3D model",
+    "Schematic 3D shape",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "412: penis chips",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Reviewed by experts",
+    "In 3D model",
+    "Erect anatomical model",
+    "pelvis"
+   ]
+  },
+  {
+   "n": "412: general structure shows Reviewed by experts",
+   "ok": true,
+   "d": [
+    "Anatomical model + detailed heart — scan-derived limbs, organs and skull — limbs, organs and skull are scan-derived models; the body surface is an artist-made MakeHuman model; the heart is a scan-derived model",
+    "Reviewed by experts",
+    "In 3D model",
+    "thorax",
+    "Right atrium",
+    "Right ventricle",
+    "Left atrium",
+    "Left ventricle",
+    "Cardiac veins",
+    "TA2 ID 3932"
+   ]
+  },
+  {
+   "n": "412: sex female",
+   "ok": true
+  },
+  {
+   "n": "412: sex male",
+   "ok": true
+  },
+  {
+   "n": "412: female structure selects",
+   "ok": true
+  },
+  {
+   "n": "412: page app/lessons loads",
+   "ok": true,
+   "d": 797
+  },
+  {
+   "n": "412: page app/lessons/heart-chambers-blood-flow loads",
+   "ok": true,
+   "d": 722
+  },
+  {
+   "n": "412: page app/quiz loads",
+   "ok": true,
+   "d": 1105
+  },
+  {
+   "n": "412: page app/fcps loads",
+   "ok": true,
+   "d": 1072
+  },
+  {
+   "n": "412: page app/clinical loads",
+   "ok": true,
+   "d": 7997
+  },
+  {
+   "n": "412: page app/clinical/em-heart-attack loads",
+   "ok": true,
+   "d": 3145
+  },
+  {
+   "n": "412: page app/systems/reproductive loads",
+   "ok": true,
+   "d": 5219
+  },
+  {
+   "n": "412: structure list includes Ejaculatory duct",
+   "ok": true
+  },
+  {
+   "n": "412: no page errors",
+   "ok": true,
+   "d": []
+  }
+ ]
+}

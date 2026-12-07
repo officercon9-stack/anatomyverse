@@ -1,0 +1,128 @@
+{
+ "genital-branch-genitofemoral-nerve-left": {
+  "verts": 876,
+  "tris": 1728,
+  "watertight": false,
+  "open_boundary_edges": 24,
+  "degenerate": 0,
+  "components": 1,
+  "bounds_cm": [
+   [
+    1.6,
+    75.9,
+    2.0
+   ],
+   [
+    4.5,
+    101.6,
+    5.4
+   ]
+  ],
+  "x_mean_cm": 3.3
+ },
+ "genital-branch-genitofemoral-nerve-right": {
+  "verts": 876,
+  "tris": 1728,
+  "watertight": false,
+  "open_boundary_edges": 24,
+  "degenerate": 0,
+  "components": 1,
+  "bounds_cm": [
+   [
+    -4.5,
+    75.9,
+    2.0
+   ],
+   [
+    -1.6,
+    101.6,
+    5.4
+   ]
+  ],
+  "x_mean_cm": -3.3
+ },
+ "testicular-artery-left": {
+  "verts": 4476,
+  "tris": 8928,
+  "watertight": false,
+  "open_boundary_edges": 24,
+  "degenerate": 0,
+  "components": 1,
+  "bounds_cm": [
+   [
+    1.2,
+    72.8,
+    -1.8
+   ],
+   [
+    6.7,
+    108.5,
+    5.1
+   ]
+  ],
+  "x_mean_cm": 4.2
+ },
+ "testicular-vein-left": {
+  "verts": 4908,
+  "tris": 9792,
+  "watertight": false,
+  "open_boundary_edges": 24,
+  "degenerate": 0,
+  "components": 1,
+  "bounds_cm": [
+   [
+    1.0,
+    72.8,
+    -1.8
+   ],
+   [
+    6.9,
+    110.5,
+    5.1
+   ]
+  ],
+  "x_mean_cm": 4.2
+ },
+ "testicular-artery-right": {
+  "verts": 5052,
+  "tris": 10080,
+  "watertight": false,
+  "open_boundary_edges": 24,
+  "degenerate": 0,
+  "components": 1,
+  "bounds_cm": [
+   [
+    -6.7,
+    72.8,
+    -1.8
+   ],
+   [
+    0.5,
+    110.1,
+    5.1
+   ]
+  ],
+  "x_mean_cm": -3.8
+ },
+ "testicular-vein-right": {
+  "verts": 4908,
+  "tris": 9792,
+  "watertight": false,
+  "open_boundary_edges": 24,
+  "degenerate": 0,
+  "components": 1,
+  "bounds_cm": [
+   [
+    -6.9,
+    72.8,
+    -1.8
+   ],
+   [
+    -1.0,
+    109.5,
+    5.1
+   ]
+  ],
+  "x_mean_cm": -4.3
+ }
+}
