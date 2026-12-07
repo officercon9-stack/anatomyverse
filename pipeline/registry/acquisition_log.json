@@ -1,0 +1,84 @@
+{
+ "cache": "/root/acq",
+ "targets": {
+  "hubmap-v1.2-uterus": {
+   "id": "hubmap-v1.2-uterus",
+   "structure": "Uterus (Visible Human Female)",
+   "source_key": "hubmap-ccf",
+   "channel": "git",
+   "origin": "github:hubmapconsortium/ccf-releases/v1.2/models/VH_F_Uterus.glb",
+   "licence_page": "https://github.com/hubmapconsortium/ccf-releases",
+   "dest": "hubmap/VH_F_Uterus.glb",
+   "status": "downloaded",
+   "path": "/root/acq/downloads/hubmap/VH_F_Uterus.glb",
+   "bytes": 909772,
+   "sha256": "a484956788ecc2ab05ca7720d9b33d265677e238f144cc28481aad2f7a0c9a95",
+   "commit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412"
+  },
+  "hubmap-v1.2-ovary-l": {
+   "id": "hubmap-v1.2-ovary-l",
+   "structure": "Left ovary (Visible Human Female)",
+   "source_key": "hubmap-ccf",
+   "channel": "git",
+   "origin": "github:hubmapconsortium/ccf-releases/v1.2/models/VH_F_Ovary_L.glb",
+   "licence_page": "https://github.com/hubmapconsortium/ccf-releases",
+   "dest": "hubmap/VH_F_Ovary_L.glb",
+   "status": "downloaded",
+   "path": "/root/acq/downloads/hubmap/VH_F_Ovary_L.glb",
+   "bytes": 8984,
+   "sha256": "ed91414a667dec5e4e14aeaa2f8641731f06725dbc914bc0da3dd8b5d77f5062",
+   "commit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412"
+  },
+  "hubmap-v1.3-female-pelvis": {
+   "id": "hubmap-v1.3-female-pelvis",
+   "structure": "Female bony pelvis (Visible Human Female) - candidate reference frame for pelvic floor fitting",
+   "source_key": "hubmap-ccf",
+   "channel": "git",
+   "origin": "github:hubmapconsortium/ccf-releases/v1.3/models/VH_F_Pelvis.glb",
+   "licence_page": "https://github.com/hubmapconsortium/ccf-releases",
+   "dest": "hubmap/VH_F_Pelvis.glb",
+   "status": "downloaded",
+   "path": "/root/acq/downloads/hubmap/VH_F_Pelvis.glb",
+   "bytes": 1593336,
+   "sha256": "155603d0c44a8ed1e0ca307f1ec3037941304f29f4187631135a9a150fab048d",
+   "commit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412"
+  },
+  "hubmap-release-readme": {
+   "id": "hubmap-release-readme",
+   "structure": "Release documentation (licence evidence)",
+   "source_key": "hubmap-ccf",
+   "channel": "http",
+   "origin": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/main/README.md",
+   "licence_page": "https://github.com/hubmapconsortium/ccf-releases",
+   "dest": "hubmap/ccf-releases-README.md",
+   "status": "downloaded",
+   "path": "/root/acq/downloads/hubmap/ccf-releases-README.md",
+   "bytes": 649,
+   "sha256": "5b49fa8bfd6cdeaf7bef9e175eb03359b56506f26ad574891a198393271fd575"
+  },
+  "z-anatomy-startup-blend": {
+   "id": "z-anatomy-startup-blend",
+   "structure": "Z-Anatomy Startup.blend (whole atlas, source for individual structures)",
+   "source_key": "z-anatomy",
+   "channel": "manual",
+   "origin": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "licence_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+   "dest": "z-anatomy/Startup.blend",
+   "status": "present-locally",
+   "path": "/home/claude/work/male/zz/Z-Anatomy/Startup.blend",
+   "bytes": 306838281,
+   "sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd"
+  },
+  "bodyparts3d-2.1-release": {
+   "id": "bodyparts3d-2.1-release",
+   "structure": "BodyParts3D 2.1 STL release (upstream of the limb and organ meshes)",
+   "source_key": "bodyparts3d",
+   "channel": "manual",
+   "origin": "https://lifesciencedb.jp/bp3d/",
+   "licence_page": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+   "dest": "bodyparts3d/bp3d-2.1.zip",
+   "status": "manual-download-required",
+   "error": "lifesciencedb.jp is refused by this environment's outbound proxy (403). The meshes already in the app came from this release; re-download is only needed to re-derive them."
+  }
+ }
+}

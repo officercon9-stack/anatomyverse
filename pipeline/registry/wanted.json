@@ -1,0 +1,69 @@
+{
+  "_comment": "Acquisition targets. 'structure' is what we are trying to obtain; 'source_key' indexes pipeline/registry/sources.json. Channels: http (direct URL), git (path in a public GitHub repo), manual (host this environment cannot reach; a download manifest is produced instead).",
+  "targets": [
+    {
+      "id": "hubmap-v1.2-uterus",
+      "structure": "Uterus (Visible Human Female)",
+      "source_key": "hubmap-ccf",
+      "channel": "git",
+      "repo": "hubmapconsortium/ccf-releases",
+      "path": "v1.2/models/VH_F_Uterus.glb",
+      "dest": "hubmap/VH_F_Uterus.glb",
+      "licence_page": "https://github.com/hubmapconsortium/ccf-releases",
+      "note": "Upstream of the uterus already shipped in hubmap-female-repro.glb. Fetched to prove the chain and to compare against what ships."
+    },
+    {
+      "id": "hubmap-v1.2-ovary-l",
+      "structure": "Left ovary (Visible Human Female)",
+      "source_key": "hubmap-ccf",
+      "channel": "git",
+      "repo": "hubmapconsortium/ccf-releases",
+      "path": "v1.2/models/VH_F_Ovary_L.glb",
+      "dest": "hubmap/VH_F_Ovary_L.glb",
+      "licence_page": "https://github.com/hubmapconsortium/ccf-releases"
+    },
+    {
+      "id": "hubmap-v1.3-female-pelvis",
+      "structure": "Female bony pelvis (Visible Human Female) - candidate reference frame for pelvic floor fitting",
+      "source_key": "hubmap-ccf",
+      "channel": "git",
+      "repo": "hubmapconsortium/ccf-releases",
+      "path": "v1.3/models/VH_F_Pelvis.glb",
+      "dest": "hubmap/VH_F_Pelvis.glb",
+      "licence_page": "https://github.com/hubmapconsortium/ccf-releases",
+      "note": "Not in the app. Acquired for inspection only; no integration without approval."
+    },
+    {
+      "id": "hubmap-release-readme",
+      "structure": "Release documentation (licence evidence)",
+      "source_key": "hubmap-ccf",
+      "channel": "http",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/main/README.md",
+      "dest": "hubmap/ccf-releases-README.md",
+      "licence_page": "https://github.com/hubmapconsortium/ccf-releases"
+    },
+    {
+      "id": "z-anatomy-startup-blend",
+      "structure": "Z-Anatomy Startup.blend (whole atlas, source for individual structures)",
+      "source_key": "z-anatomy",
+      "channel": "manual",
+      "page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+      "file_name": "Z-Anatomy.zip (contains Startup.blend)",
+      "dest": "z-anatomy/Startup.blend",
+      "local_path": "/home/claude/work/male/zz/Z-Anatomy/Startup.blend",
+      "licence_page": "https://github.com/Z-Anatomy/models-of-human-anatomy",
+      "why_manual": "Release asset, not a file in the git tree; this environment reaches GitHub git and raw only. A copy obtained earlier is on disk and is checksummed in place."
+    },
+    {
+      "id": "bodyparts3d-2.1-release",
+      "structure": "BodyParts3D 2.1 STL release (upstream of the limb and organ meshes)",
+      "source_key": "bodyparts3d",
+      "channel": "manual",
+      "page": "https://lifesciencedb.jp/bp3d/",
+      "file_name": "BodyParts3D 2.1 STL archive",
+      "dest": "bodyparts3d/bp3d-2.1.zip",
+      "licence_page": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+      "why_manual": "lifesciencedb.jp is refused by this environment's outbound proxy (403). The meshes already in the app came from this release; re-download is only needed to re-derive them."
+    }
+  ]
+}

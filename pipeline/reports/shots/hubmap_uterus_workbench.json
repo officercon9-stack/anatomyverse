@@ -1,0 +1,18 @@
+{
+ "asset": "/root/acq/downloads/hubmap/VH_F_Uterus.glb",
+ "compare": "pipeline/reports/demo_hubmap_uterus_opt.glb",
+ "licence": "CC BY 4.0 — HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human Female)",
+ "measured": "file      VH_F_Uterus.glb\nstructures 10 of 10 shown\ntriangles  37,184 shown / 37,184 total\nsize       52.5 x 47.0 x 58.7 mm\ncentre     -13.5, 29.7, -56.8 mm\ncompare    demo_hubmap_uterus_opt.glb (hidden)",
+ "views": [
+  "front",
+  "left"
+ ],
+ "files": [
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/hubmap_uterus_front.png",
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/hubmap_uterus_left.png",
+  "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/shots/hubmap_uterus_overlay.png"
+ ],
+ "errors": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ]
+}

@@ -1,0 +1,564 @@
+{
+ "command": "extract",
+ "source": "/home/claude/work/male/zz/Z-Anatomy/Startup.blend",
+ "source_bytes": 306838281,
+ "blender": "5.3.0",
+ "objects_considered": 12,
+ "missing_names": [],
+ "objects": [
+  {
+   "name": "Coccygeus muscle.l",
+   "vertices": 521,
+   "faces": 1034,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    0.00244,
+    0.04847,
+    0.8366
+   ],
+   "bounds_max": [
+    0.04675,
+    0.07739,
+    0.87761
+   ],
+   "size": [
+    0.0443,
+    0.02892,
+    0.04101
+   ],
+   "centre": [
+    0.0246,
+    0.06293,
+    0.85711
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 3.599e-06,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Coccygeus muscle.r",
+   "vertices": 521,
+   "faces": 1034,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    -0.04675,
+    0.04847,
+    0.8366
+   ],
+   "bounds_max": [
+    -0.00244,
+    0.07739,
+    0.87761
+   ],
+   "size": [
+    0.0443,
+    0.02892,
+    0.04101
+   ],
+   "centre": [
+    -0.0246,
+    0.06293,
+    0.85711
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 3.599e-06,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Iliococcygeus muscle.l",
+   "vertices": 979,
+   "faces": 1962,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    5e-05,
+    -0.00535,
+    0.82346
+   ],
+   "bounds_max": [
+    0.0459,
+    0.07037,
+    0.86818
+   ],
+   "size": [
+    0.04585,
+    0.07572,
+    0.04473
+   ],
+   "centre": [
+    0.02297,
+    0.03251,
+    0.84582
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 7.391e-06,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Iliococcygeus muscle.r",
+   "vertices": 979,
+   "faces": 1962,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    -0.0459,
+    -0.00535,
+    0.82346
+   ],
+   "bounds_max": [
+    -5e-05,
+    0.07037,
+    0.86818
+   ],
+   "size": [
+    0.04585,
+    0.07572,
+    0.04473
+   ],
+   "centre": [
+    -0.02297,
+    0.03251,
+    0.84582
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 7.391e-06,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Pubococcygeus muscle.l",
+   "vertices": 1252,
+   "faces": 2512,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    -0.0001,
+    -0.01815,
+    0.81454
+   ],
+   "bounds_max": [
+    0.03322,
+    0.07541,
+    0.86283
+   ],
+   "size": [
+    0.03332,
+    0.09356,
+    0.04829
+   ],
+   "centre": [
+    0.01656,
+    0.02863,
+    0.83868
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 6.362e-06,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Pubococcygeus muscle.r",
+   "vertices": 1252,
+   "faces": 2512,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    -0.03322,
+    -0.01815,
+    0.81454
+   ],
+   "bounds_max": [
+    0.0001,
+    0.07541,
+    0.86283
+   ],
+   "size": [
+    0.03332,
+    0.09356,
+    0.04829
+   ],
+   "centre": [
+    -0.01656,
+    0.02863,
+    0.83868
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 6.362e-06,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Pubo-analis muscle.l",
+   "vertices": 716,
+   "faces": 1440,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    -2e-05,
+    -0.02059,
+    0.81007
+   ],
+   "bounds_max": [
+    0.03035,
+    0.06367,
+    0.84031
+   ],
+   "size": [
+    0.03037,
+    0.08426,
+    0.03024
+   ],
+   "centre": [
+    0.01517,
+    0.02154,
+    0.82519
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 6.221e-06,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Pubo-analis muscle.r",
+   "vertices": 716,
+   "faces": 1440,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    -0.03035,
+    -0.02059,
+    0.81007
+   ],
+   "bounds_max": [
+    2e-05,
+    0.06367,
+    0.84031
+   ],
+   "size": [
+    0.03037,
+    0.08426,
+    0.03024
+   ],
+   "centre": [
+    -0.01517,
+    0.02154,
+    0.82519
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 6.221e-06,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Tendinous arch of levator ani.l",
+   "vertices": 377,
+   "faces": 750,
+   "modifiers": [],
+   "materials": [
+    "Tendon"
+   ],
+   "bounds_min": [
+    0.02301,
+    -0.01832,
+    0.83427
+   ],
+   "bounds_max": [
+    0.0468,
+    0.04699,
+    0.86837
+   ],
+   "size": [
+    0.02379,
+    0.06532,
+    0.0341
+   ],
+   "centre": [
+    0.0349,
+    0.01434,
+    0.85132
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 8.3e-07,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Tendinous arch of levator ani.r",
+   "vertices": 377,
+   "faces": 750,
+   "modifiers": [],
+   "materials": [
+    "Tendon"
+   ],
+   "bounds_min": [
+    -0.0468,
+    -0.01832,
+    0.83427
+   ],
+   "bounds_max": [
+    -0.02301,
+    0.04699,
+    0.86837
+   ],
+   "size": [
+    0.02379,
+    0.06532,
+    0.0341
+   ],
+   "centre": [
+    -0.0349,
+    0.01434,
+    0.85132
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 8.3e-07,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "External anal sphincter.l",
+   "vertices": 103,
+   "faces": 202,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    5e-05,
+    0.04514,
+    0.80019
+   ],
+   "bounds_max": [
+    0.01209,
+    0.06796,
+    0.82179
+   ],
+   "size": [
+    0.01204,
+    0.02282,
+    0.0216
+   ],
+   "centre": [
+    0.00607,
+    0.05655,
+    0.81099
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 4.76e-07,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "External anal sphincter.r",
+   "vertices": 103,
+   "faces": 202,
+   "modifiers": [],
+   "materials": [
+    "Orbicularis/Constrictor",
+    "Tendon"
+   ],
+   "bounds_min": [
+    -0.01209,
+    0.04514,
+    0.80019
+   ],
+   "bounds_max": [
+    -5e-05,
+    0.06796,
+    0.82179
+   ],
+   "size": [
+    0.01204,
+    0.02282,
+    0.0216
+   ],
+   "centre": [
+    -0.00607,
+    0.05655,
+    0.81099
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 4.76e-07,
+   "inverted_normals": false,
+   "watertight": true
+  }
+ ],
+ "decimation": [
+  {
+   "name": "Coccygeus muscle.l",
+   "faces": 1034,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "Coccygeus muscle.r",
+   "faces": 1034,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "Iliococcygeus muscle.l",
+   "faces": 1962,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "Iliococcygeus muscle.r",
+   "faces": 1962,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "Pubococcygeus muscle.l",
+   "faces": 2512,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "Pubococcygeus muscle.r",
+   "faces": 2512,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "Pubo-analis muscle.l",
+   "faces": 1440,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "Pubo-analis muscle.r",
+   "faces": 1440,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "Tendinous arch of levator ani.l",
+   "faces": 750,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "Tendinous arch of levator ani.r",
+   "faces": 750,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "External anal sphincter.l",
+   "faces": 202,
+   "decimated": false,
+   "why": "no reduction requested"
+  },
+  {
+   "name": "External anal sphincter.r",
+   "faces": 202,
+   "decimated": false,
+   "why": "no reduction requested"
+  }
+ ],
+ "renames": [],
+ "output": "/home/claude/officercon9-stack/anatomyverse/pipeline/reports/demo_z_pelvic_floor.glb",
+ "output_bytes": 247192,
+ "output_summary": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "copyright": null,
+  "extensionsUsed": [
+   "KHR_materials_anisotropy",
+   "KHR_materials_ior",
+   "KHR_materials_specular"
+  ],
+  "compressed": false,
+  "quantized": false,
+  "nodes": 12,
+  "meshNodes": 12,
+  "meshes": 12,
+  "triangles": 15800,
+  "vertices": 7902,
+  "materials": 2,
+  "bounds": {
+   "min": [
+    -0.0468,
+    0.798,
+    -0.0923
+   ],
+   "max": [
+    0.0468,
+    0.893,
+    0.0206
+   ],
+   "size": [
+    0.0936,
+    0.095,
+    0.1129
+   ]
+  }
+ },
+ "source_untouched": true
+}

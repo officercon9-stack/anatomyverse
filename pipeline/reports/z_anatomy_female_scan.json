@@ -1,0 +1,906 @@
+{
+ "command": "inspect",
+ "source": "/home/claude/work/male/zz/Z-Anatomy/Startup.blend",
+ "source_bytes": 306838281,
+ "blender": "5.3.0",
+ "objects_considered": 25,
+ "missing_names": [],
+ "objects": [
+  {
+   "name": "Labial commissure.l",
+   "vertices": 36,
+   "faces": 22,
+   "modifiers": [
+    "SOLIDIFY"
+   ],
+   "materials": [
+    "Skin-5'",
+    "Skin-5''",
+    "Skin-in"
+   ],
+   "bounds_min": [
+    -0.00012,
+    -0.0974,
+    1.52762
+   ],
+   "bounds_max": [
+    0.0246,
+    -0.07991,
+    1.53261
+   ],
+   "size": [
+    0.02472,
+    0.01749,
+    0.00498
+   ],
+   "centre": [
+    0.01224,
+    -0.08866,
+    1.53012
+   ],
+   "non_manifold_edges": 26,
+   "boundary_edges": 26,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 3.7e-08,
+   "inverted_normals": false,
+   "watertight": false
+  },
+  {
+   "name": "Labial commissure.r",
+   "vertices": 36,
+   "faces": 22,
+   "modifiers": [
+    "SOLIDIFY"
+   ],
+   "materials": [
+    "Skin-5'",
+    "Skin-5''",
+    "Skin-in"
+   ],
+   "bounds_min": [
+    -0.0246,
+    -0.0974,
+    1.52762
+   ],
+   "bounds_max": [
+    0.00012,
+    -0.07991,
+    1.53261
+   ],
+   "size": [
+    0.02472,
+    0.01749,
+    0.00498
+   ],
+   "centre": [
+    -0.01224,
+    -0.08866,
+    1.53012
+   ],
+   "non_manifold_edges": 26,
+   "boundary_edges": 26,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 3.7e-08,
+   "inverted_normals": false,
+   "watertight": false
+  },
+  {
+   "name": "Lateral vestibulospinal tract",
+   "vertices": 48,
+   "faces": 24,
+   "modifiers": [
+    "MIRROR",
+    "ARRAY",
+    "CURVE"
+   ],
+   "materials": [
+    "White matter"
+   ],
+   "bounds_min": [
+    -0.0056,
+    0.03929,
+    1.34757
+   ],
+   "bounds_max": [
+    -0.00241,
+    0.04058,
+    1.35257
+   ],
+   "size": [
+    0.00319,
+    0.00129,
+    0.005
+   ],
+   "centre": [
+    -0.004,
+    0.03994,
+    1.35007
+   ],
+   "non_manifold_edges": 48,
+   "boundary_edges": 48,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 6e-09,
+   "inverted_normals": false,
+   "watertight": false
+  },
+  {
+   "name": "Levator nasolabialis.l",
+   "vertices": 88,
+   "faces": 172,
+   "modifiers": [],
+   "materials": [
+    "Levator",
+    "Tendon"
+   ],
+   "bounds_min": [
+    0.01064,
+    -0.08438,
+    1.55756
+   ],
+   "bounds_max": [
+    0.01609,
+    -0.07715,
+    1.58667
+   ],
+   "size": [
+    0.00545,
+    0.00723,
+    0.02911
+   ],
+   "centre": [
+    0.01336,
+    -0.08076,
+    1.57211
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 9.9e-08,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Levator nasolabialis.ol",
+   "vertices": 22,
+   "faces": 24,
+   "modifiers": [
+    "SOLIDIFY",
+    "SUBSURF"
+   ],
+   "materials": [
+    "Origin-Levator"
+   ],
+   "bounds_min": [
+    0.01048,
+    -0.08146,
+    1.57469
+   ],
+   "bounds_max": [
+    0.01605,
+    -0.0768,
+    1.58655
+   ],
+   "size": [
+    0.00557,
+    0.00466,
+    0.01186
+   ],
+   "centre": [
+    0.01327,
+    -0.07913,
+    1.58062
+   ],
+   "non_manifold_edges": 18,
+   "boundary_edges": 18,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": -1.4e-08,
+   "inverted_normals": true,
+   "watertight": false
+  },
+  {
+   "name": "Levator nasolabialis.or",
+   "vertices": 22,
+   "faces": 24,
+   "modifiers": [
+    "SOLIDIFY",
+    "SUBSURF"
+   ],
+   "materials": [
+    "Origin-Levator"
+   ],
+   "bounds_min": [
+    -0.01605,
+    -0.08146,
+    1.57469
+   ],
+   "bounds_max": [
+    -0.01048,
+    -0.0768,
+    1.58655
+   ],
+   "size": [
+    0.00557,
+    0.00466,
+    0.01186
+   ],
+   "centre": [
+    -0.01327,
+    -0.07913,
+    1.58062
+   ],
+   "non_manifold_edges": 18,
+   "boundary_edges": 18,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": -1.4e-08,
+   "inverted_normals": true,
+   "watertight": false
+  },
+  {
+   "name": "Levator nasolabialis.r",
+   "vertices": 88,
+   "faces": 172,
+   "modifiers": [],
+   "materials": [
+    "Levator",
+    "Tendon"
+   ],
+   "bounds_min": [
+    -0.01609,
+    -0.08438,
+    1.55756
+   ],
+   "bounds_max": [
+    -0.01064,
+    -0.07715,
+    1.58667
+   ],
+   "size": [
+    0.00545,
+    0.00723,
+    0.02911
+   ],
+   "centre": [
+    -0.01336,
+    -0.08076,
+    1.57211
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 9.9e-08,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Medial vestibulospinal tract",
+   "vertices": 16,
+   "faces": 8,
+   "modifiers": [
+    "MIRROR",
+    "ARRAY",
+    "CURVE"
+   ],
+   "materials": [
+    "White matter"
+   ],
+   "bounds_min": [
+    -0.00144,
+    0.0449,
+    1.34757
+   ],
+   "bounds_max": [
+    -0.00088,
+    0.0454,
+    1.35257
+   ],
+   "size": [
+    0.00055,
+    0.0005,
+    0.005
+   ],
+   "centre": [
+    -0.00116,
+    0.04515,
+    1.35007
+   ],
+   "non_manifold_edges": 16,
+   "boundary_edges": 16,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 1e-09,
+   "inverted_normals": false,
+   "watertight": false
+  },
+  {
+   "name": "Nasolabial node.l",
+   "vertices": 86,
+   "faces": 96,
+   "modifiers": [],
+   "materials": [
+    "Lymph-6"
+   ],
+   "bounds_min": [
+    0.0195,
+    -0.08127,
+    1.56366
+   ],
+   "bounds_max": [
+    0.02208,
+    -0.07868,
+    1.56626
+   ],
+   "size": [
+    0.00258,
+    0.00258,
+    0.0026
+   ],
+   "centre": [
+    0.02079,
+    -0.07997,
+    1.56496
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 4e-09,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Nasolabial node.r",
+   "vertices": 86,
+   "faces": 96,
+   "modifiers": [],
+   "materials": [
+    "Lymph-6"
+   ],
+   "bounds_min": [
+    -0.02208,
+    -0.08127,
+    1.56366
+   ],
+   "bounds_max": [
+    -0.0195,
+    -0.07868,
+    1.56626
+   ],
+   "size": [
+    0.00258,
+    0.00258,
+    0.0026
+   ],
+   "centre": [
+    -0.02079,
+    -0.07997,
+    1.56496
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 4e-09,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Outer lip of iliac crest.i",
+   "vertices": 2,
+   "faces": 0,
+   "modifiers": [
+    "HOOK"
+   ],
+   "materials": [],
+   "bounds_min": [
+    0.0,
+    0.0,
+    -0.0232
+   ],
+   "bounds_max": [
+    0.01275,
+    0.0,
+    -0.0005
+   ],
+   "size": [
+    0.01275,
+    0.0,
+    0.0227
+   ],
+   "centre": [
+    0.00637,
+    0.0,
+    -0.01185
+   ]
+  },
+  {
+   "name": "Perineal muscles.j",
+   "vertices": 2,
+   "faces": 0,
+   "modifiers": [],
+   "materials": [],
+   "bounds_min": [
+    -0.00011,
+    0.06798,
+    0.78993
+   ],
+   "bounds_max": [
+    -0.00011,
+    0.13281,
+    0.8203
+   ],
+   "size": [
+    0.0,
+    0.06483,
+    0.03036
+   ],
+   "centre": [
+    -0.00011,
+    0.1004,
+    0.80512
+   ]
+  },
+  {
+   "name": "Outer lip of iliac crest.j",
+   "vertices": 2,
+   "faces": 0,
+   "modifiers": [
+    "HOOK"
+   ],
+   "materials": [],
+   "bounds_min": [
+    -0.1272,
+    0.01499,
+    1.00407
+   ],
+   "bounds_max": [
+    -0.11445,
+    0.01499,
+    1.02677
+   ],
+   "size": [
+    0.01275,
+    0.0,
+    0.0227
+   ],
+   "centre": [
+    -0.12082,
+    0.01499,
+    1.01542
+   ]
+  },
+  {
+   "name": "Regions of perineum.j",
+   "vertices": 2,
+   "faces": 0,
+   "modifiers": [],
+   "materials": [],
+   "bounds_min": [
+    -0.0,
+    -0.02306,
+    0.77923
+   ],
+   "bounds_max": [
+    -0.0,
+    0.21649,
+    0.77973
+   ],
+   "size": [
+    0.0,
+    0.23955,
+    0.0005
+   ],
+   "centre": [
+    -0.0,
+    0.09671,
+    0.77948
+   ]
+  },
+  {
+   "name": "Mentolabial sulcus.l",
+   "vertices": 28,
+   "faces": 18,
+   "modifiers": [
+    "SOLIDIFY"
+   ],
+   "materials": [
+    "Skin-5''",
+    "Skin-in"
+   ],
+   "bounds_min": [
+    0.0,
+    -0.09348,
+    1.51221
+   ],
+   "bounds_max": [
+    0.01269,
+    -0.08627,
+    1.51753
+   ],
+   "size": [
+    0.01269,
+    0.00721,
+    0.00532
+   ],
+   "centre": [
+    0.00634,
+    -0.08987,
+    1.51487
+   ],
+   "non_manifold_edges": 18,
+   "boundary_edges": 18,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 6e-09,
+   "inverted_normals": false,
+   "watertight": false
+  },
+  {
+   "name": "Mentolabial sulcus.r",
+   "vertices": 28,
+   "faces": 18,
+   "modifiers": [
+    "SOLIDIFY"
+   ],
+   "materials": [
+    "Skin-5''",
+    "Skin-in"
+   ],
+   "bounds_min": [
+    -0.01269,
+    -0.09348,
+    1.51221
+   ],
+   "bounds_max": [
+    0.0,
+    -0.08627,
+    1.51753
+   ],
+   "size": [
+    0.01269,
+    0.00721,
+    0.00532
+   ],
+   "centre": [
+    -0.00634,
+    -0.08987,
+    1.51487
+   ],
+   "non_manifold_edges": 18,
+   "boundary_edges": 18,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 6e-09,
+   "inverted_normals": false,
+   "watertight": false
+  },
+  {
+   "name": "Nasolabial sulcus.l",
+   "vertices": 25,
+   "faces": 15,
+   "modifiers": [
+    "SOLIDIFY"
+   ],
+   "materials": [
+    "Skin-5'",
+    "Skin-5''",
+    "Skin-in"
+   ],
+   "bounds_min": [
+    0.01656,
+    -0.09074,
+    1.52624
+   ],
+   "bounds_max": [
+    0.03588,
+    -0.07972,
+    1.55662
+   ],
+   "size": [
+    0.01932,
+    0.01102,
+    0.03038
+   ],
+   "centre": [
+    0.02622,
+    -0.08523,
+    1.54143
+   ],
+   "non_manifold_edges": 18,
+   "boundary_edges": 18,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 9.2e-08,
+   "inverted_normals": false,
+   "watertight": false
+  },
+  {
+   "name": "Nasolabial sulcus.r",
+   "vertices": 25,
+   "faces": 15,
+   "modifiers": [
+    "SOLIDIFY"
+   ],
+   "materials": [
+    "Skin-5'",
+    "Skin-5''",
+    "Skin-in"
+   ],
+   "bounds_min": [
+    -0.03588,
+    -0.09074,
+    1.52624
+   ],
+   "bounds_max": [
+    -0.01656,
+    -0.07972,
+    1.55662
+   ],
+   "size": [
+    0.01932,
+    0.01102,
+    0.03038
+   ],
+   "centre": [
+    -0.02622,
+    -0.08523,
+    1.54143
+   ],
+   "non_manifold_edges": 18,
+   "boundary_edges": 18,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 9.2e-08,
+   "inverted_normals": false,
+   "watertight": false
+  },
+  {
+   "name": "Vaginal process of sphenoid bone.j",
+   "vertices": 2,
+   "faces": 0,
+   "modifiers": [
+    "HOOK"
+   ],
+   "materials": [],
+   "bounds_min": [
+    0.00771,
+    -0.01789,
+    1.49907
+   ],
+   "bounds_max": [
+    0.00771,
+    -0.01789,
+    1.54957
+   ],
+   "size": [
+    0.0,
+    0.0,
+    0.0505
+   ],
+   "centre": [
+    0.00771,
+    -0.01789,
+    1.52432
+   ]
+  },
+  {
+   "name": "Vestibular nuclei.l",
+   "vertices": 190,
+   "faces": 204,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "materials": [
+    "Nucleus (afferent fibers)"
+   ],
+   "bounds_min": [
+    0.00206,
+    0.00831,
+    1.58359
+   ],
+   "bounds_max": [
+    0.00898,
+    0.01293,
+    1.5974
+   ],
+   "size": [
+    0.00692,
+    0.00462,
+    0.01381
+   ],
+   "centre": [
+    0.00552,
+    0.01062,
+    1.59049
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 7.5e-08,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Vestibular nuclei.r",
+   "vertices": 190,
+   "faces": 204,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "materials": [
+    "Nucleus (afferent fibers)"
+   ],
+   "bounds_min": [
+    -0.00898,
+    0.00831,
+    1.58359
+   ],
+   "bounds_max": [
+    -0.00206,
+    0.01293,
+    1.5974
+   ],
+   "size": [
+    0.00692,
+    0.00462,
+    0.01381
+   ],
+   "centre": [
+    -0.00552,
+    0.01062,
+    1.59049
+   ],
+   "non_manifold_edges": 0,
+   "boundary_edges": 0,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": 7.5e-08,
+   "inverted_normals": false,
+   "watertight": true
+  },
+  {
+   "name": "Vestibular surface of tooth.i",
+   "vertices": 2,
+   "faces": 0,
+   "modifiers": [
+    "HOOK"
+   ],
+   "materials": [],
+   "bounds_min": [
+    -0.0,
+    -0.0,
+    -0.05
+   ],
+   "bounds_max": [
+    0.0,
+    0.0,
+    -0.0005
+   ],
+   "size": [
+    0.0,
+    0.0,
+    0.0495
+   ],
+   "centre": [
+    -0.0,
+    -0.0,
+    -0.02525
+   ]
+  },
+  {
+   "name": "Vestibular surface of tooth.j",
+   "vertices": 2,
+   "faces": 0,
+   "modifiers": [
+    "HOOK"
+   ],
+   "materials": [],
+   "bounds_min": [
+    -0.03629,
+    -0.06146,
+    1.47717
+   ],
+   "bounds_max": [
+    -0.03629,
+    -0.06146,
+    1.52667
+   ],
+   "size": [
+    0.0,
+    0.0,
+    0.0495
+   ],
+   "centre": [
+    -0.03629,
+    -0.06146,
+    1.50192
+   ]
+  },
+  {
+   "name": "Vestibule.l",
+   "vertices": 1086,
+   "faces": 1069,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "materials": [
+    "Bone-1"
+   ],
+   "bounds_min": [
+    0.03461,
+    0.00207,
+    1.57715
+   ],
+   "bounds_max": [
+    0.04497,
+    0.0142,
+    1.59009
+   ],
+   "size": [
+    0.01036,
+    0.01213,
+    0.01294
+   ],
+   "centre": [
+    0.03979,
+    0.00814,
+    1.58362
+   ],
+   "non_manifold_edges": 32,
+   "boundary_edges": 32,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": -1.19e-07,
+   "inverted_normals": true,
+   "watertight": false
+  },
+  {
+   "name": "Vestibule.r",
+   "vertices": 1086,
+   "faces": 1069,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "materials": [
+    "Bone-1"
+   ],
+   "bounds_min": [
+    -0.04497,
+    0.00207,
+    1.57715
+   ],
+   "bounds_max": [
+    -0.03461,
+    0.0142,
+    1.59009
+   ],
+   "size": [
+    0.01036,
+    0.01213,
+    0.01294
+   ],
+   "centre": [
+    -0.03979,
+    0.00814,
+    1.58362
+   ],
+   "non_manifold_edges": 32,
+   "boundary_edges": 32,
+   "loose_vertices": 0,
+   "degenerate_faces": 0,
+   "volume": -1.19e-07,
+   "inverted_normals": true,
+   "watertight": false
+  }
+ ],
+ "decimation": [],
+ "renames": [],
+ "source_untouched": true
+}

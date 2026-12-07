@@ -1,0 +1,53 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>3D Anatomy — asset preview workbench</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0a1430; color:#eaf2ff; font:14px/1.4 system-ui,-apple-system,Segoe UI,sans-serif; display:flex; height:100vh; overflow:hidden }
+  #side { width:300px; flex:none; padding:12px; overflow:auto; background:#0b1838; border-right:1px solid #22407a }
+  #side h1 { font-size:15px; margin:0 0 10px }
+  #stage { flex:1; position:relative; min-width:0 }
+  canvas { display:block }
+  #hud { position:absolute; left:10px; top:10px; font:12px/1.5 ui-monospace,monospace; background:rgba(5,14,38,.78); padding:8px 10px; border-radius:8px; white-space:pre; pointer-events:none }
+  #lic { position:absolute; left:10px; bottom:10px; right:10px; font-size:11px; background:rgba(5,14,38,.82); padding:8px 10px; border-radius:8px }
+  .row { display:flex; flex-wrap:wrap; gap:5px; margin:8px 0 }
+  button { all:unset; cursor:pointer; padding:6px 10px; border-radius:7px; background:#16305e; border:1px solid #2d5496; font-size:12px }
+  button:hover { background:#1d3e78 }
+  button[aria-pressed=true] { background:#0e6b9a; border-color:#2dd4bf }
+  label.f { display:flex; align-items:center; gap:6px; font-size:12px; margin:4px 0 }
+  ul { list-style:none; margin:6px 0; padding:0; max-height:36vh; overflow:auto; border:1px solid #22407a; border-radius:8px }
+  li button { display:block; width:100%; border:0; border-radius:0; border-bottom:1px solid #16305e; font-size:12px; padding:6px 8px }
+  li button[aria-pressed=true] { background:#0e6b9a }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:#9fb3d6; margin:14px 0 4px }
+  input[type=range] { width:100% }
+  a { color:#7fc9ff }
+</style>
+<div id="side">
+  <h1>Asset preview workbench</h1>
+  <div id="files"></div>
+  <h2>View</h2>
+  <div class="row">
+    <button data-view="front">Front</button><button data-view="back">Back</button>
+    <button data-view="left">Left</button><button data-view="right">Right</button>
+    <button data-view="top">Top</button><button data-view="bottom">Bottom</button>
+  </div>
+  <h2>Display</h2>
+  <label class="f"><input type="checkbox" id="wire"> Wireframe</label>
+  <label class="f"><input type="checkbox" id="xray"> Transparency</label>
+  <label class="f"><input type="checkbox" id="normals"> Flat-shade (show facets)</label>
+  <label class="f"><input type="checkbox" id="axes" checked> Axes and 10 cm grid</label>
+  <label class="f">Cross-section <input type="range" id="clip" min="0" max="100" value="100"></label>
+  <label class="f"><input type="checkbox" id="clipax"> Cut front-to-back instead of left-to-right</label>
+  <h2>Compare</h2>
+  <label class="f"><input type="checkbox" id="overlay"> Overlay the second file</label>
+  <h2>Structures</h2>
+  <div class="row"><button id="allon">Show all</button><button id="pair">Compare L/R</button></div>
+  <ul id="list"></ul>
+</div>
+<div id="stage"><div id="hud"></div><div id="lic"></div></div>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/jsm/" } }
+</script>
+<script type="module" src="./workbench.js"></script>
