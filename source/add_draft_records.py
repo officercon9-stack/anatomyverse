@@ -1,26 +1,26 @@
 #!/usr/bin/env python3
-"""Stage 2: add the two DRAFT records (ductus-deferens, ejaculatory-duct) to the records
-array in the compiled index chunk, directly after the `seminal-vesicle` record.
+"""Stage 2: add the two DRAFT records (ductus-deferens, ejaculatory-duct) to the structure
+records in the asset-manifest chunk, directly after the `seminal-vesicle` record.
 
-Both stay reviewStatus `pending-expert-review`. No other record, objectMap or manifest entry
-is touched. Dry run by default; pass --write to apply.
+Both stay reviewStatus `pending-expert-review`. It is a pure insertion: no existing byte of the
+chunk is changed, so no id, objectMap entry, overlay, asset or other record can be overwritten.
+The script proves this before writing (see CHECKS) and refuses to run if any check fails.
 
-  python3 source/add_draft_records.py .            # dry run: checks only
-  python3 source/add_draft_records.py . --write    # apply, then cache-bust with source/bump.py
+  python3 source/add_draft_records.py .            # dry run: runs every check, prints preview
+  python3 source/add_draft_records.py . --write    # apply (then cache-bust with source/bump.py)
 """
 import glob, json, os, re, subprocess, sys, tempfile
 
 ROOT = sys.argv[1]
 WRITE = "--write" in sys.argv
 DRAFT = os.path.join(ROOT, "source", "stage2_draft_records.json")
-chunk = glob.glob(os.path.join(ROOT, "assets", "index-*.js"))
-assert len(chunk) == 1, chunk
-chunk = chunk[0]
+chunks = glob.glob(os.path.join(ROOT, "assets", "assetManifest-*.js"))
+assert len(chunks) == 1, chunks
+chunk = chunks[0]
 src = open(chunk, encoding="utf-8").read()
 recs = json.load(open(DRAFT, encoding="utf-8"))["records"]
-for r in recs:
-    assert r["reviewStatus"] == "pending-expert-review", r["id"]
-    assert ("id:`%s`" % r["id"]) not in src, "already present: " + r["id"]
+ANCHOR = "{id:`seminal-vesicle`,bloodSupply:"
+ID_RE = re.compile(r"\{id:`([a-z0-9\-]+)`,")
 
 
 def lit(v):
@@ -34,7 +34,7 @@ def lit(v):
 
 
 def match_end(s, j):
-    """index just past the } that closes the { at s[j]; honours ` ' \" strings."""
+    """index just past the } closing the { at s[j]; honours ` ' \" strings and template ${}."""
     depth, i, q = 0, j, None
     while i < len(s):
         c = s[i]
@@ -55,33 +55,51 @@ def match_end(s, j):
     raise ValueError("unbalanced")
 
 
-k = src.index("id:`seminal-vesicle`")
-start = end = None
-j = k
-while j > k - 4000:
-    j = src.rfind("{", 0, j)
-    if j < 0:
-        break
-    try:
-        e = match_end(src, j)
-    except ValueError:
-        continue
-    if e > k:
-        start, end = j, e
-        break
-assert start is not None, "seminal-vesicle record object not found"
-assert src[end] == ",", "record is not an array element: %r" % src[end:end + 20]
+def check(ok, msg):
+    print(("PASS  " if ok else "FAIL  ") + msg)
+    if not ok:
+        sys.exit("refusing to continue: " + msg)
+
+
+# ---- CHECKS before anything is built
+check(all(r["reviewStatus"] == "pending-expert-review" for r in recs), "both new records are pending-expert-review")
+check(src.count(ANCHOR) == 1, "anchor (seminal-vesicle record) occurs exactly once")
+for r in recs:
+    check(not re.search(r"(?<![\w\-])%s(?![\w\-])" % re.escape(r["id"]), src), "id '%s' is not used anywhere in the chunk (no id, objectMap, overlay or text clash)" % r["id"])
+for f in glob.glob(os.path.join(ROOT, "assets", "*.js")):
+    if f != chunk:
+        t = open(f, encoding="utf-8").read()
+        for r in recs:
+            check(("`%s`" % r["id"]) not in t, "id '%s' is not used in %s" % (r["id"], os.path.basename(f)))
+
+start = src.index(ANCHOR)
+end = match_end(src, start)
+check(src[end] == ",", "anchor record is an array element followed by a comma")
+anchor_rec = src[start:end]
+check(anchor_rec.rstrip().endswith("reviewStatus:`reviewed`}"), "anchor record parsed to its own closing brace")
 new = "".join("," + lit(r) for r in recs)
 out = src[:end] + new + src[end:]
+
+check(out[:end] == src[:end] and out[end + len(new):] == src[end:], "pure insertion: every original byte is unchanged (nothing overwritten)")
+ids_before = ID_RE.findall(src)
+ids_after = ID_RE.findall(out)
+check(len(ids_after) == len(ids_before) + 2 and ids_after.count("ductus-deferens") == 1 and ids_after.count("ejaculatory-duct") == 1, "record ids: %d before, %d after, new ids appear once" % (len(ids_before), len(ids_after)))
+check(sorted(set(ids_after) - set(ids_before)) == ["ductus-deferens", "ejaculatory-duct"], "the only new ids are the two draft records")
+check(src.count("objectMap") == out.count("objectMap") and len(re.findall(r"objectMap:\{[^}]*\}", src)) == len(re.findall(r"objectMap:\{[^}]*\}", out)), "objectMap blocks: count unchanged")
 
 tmp = tempfile.mktemp(suffix=".mjs")
 open(tmp, "w", encoding="utf-8").write(out)
 chk = subprocess.run(["node", "--check", tmp], capture_output=True, text=True)
 os.unlink(tmp)
-assert chk.returncode == 0, "syntax check failed: " + chk.stderr[:300]
-print("anchor record: %d chars; adding %d records; syntax OK" % (end - start, len(recs)))
+check(chk.returncode == 0, "JavaScript syntax check of the patched chunk")
+
+print("\n--- PREVIEW (neighbouring records, then the two inserted) ---")
+print("BEFORE: ...%s ->  next record starts: %s" % (anchor_rec[:60] + "..." + anchor_rec[-40:], src[end + 1:end + 40]))
+print("AFTER : seminal-vesicle ->  ductus-deferens ->  ejaculatory-duct ->  %s" % src[end + 1:end + 40])
+for r in recs:
+    print("\nNEW RECORD %s (%d chars): reviewStatus=%s" % (r["id"], len(lit(r)), r["reviewStatus"]))
 if WRITE:
     open(chunk, "w", encoding="utf-8").write(out)
-    print("written. Now run: python3 source/bump.py . b194 %s and bump sw.js" % os.path.basename(chunk))
+    print("\nwritten. Now: python3 source/bump.py . <new-suffix> %s ; bump the sw.js version" % os.path.basename(chunk))
 else:
-    print("dry run only (no file changed)")
+    print("\ndry run only (no file changed)")
