@@ -171,6 +171,16 @@ def decimate(o, ratio, min_faces, protect_rx, log):
                 "target_faces": target, "ratio": round(target / n, 4)})
 
 
+def shade_smooth(o):
+    """Smooth shading. Without it a swept surface reads as a stack of rings."""
+    try:
+        for poly in o.data.polygons:
+            poly.use_smooth = True
+    except Exception:
+        pass
+    return o
+
+
 def evaluated_copy(o):
     """A mesh with modifiers applied, as a new object, leaving o alone."""
     dg = bpy.context.evaluated_depsgraph_get()
@@ -187,7 +197,7 @@ def export(objs, out, apply_modifiers=True):
     # the unmodified mesh, so decimation would be reported but not applied.
     bpy.context.view_layer.update()
     wanted_names = [o.name for o in objs]
-    made = [evaluated_copy(o) if apply_modifiers else o.copy() for o in objs]
+    made = [shade_smooth(evaluated_copy(o) if apply_modifiers else o.copy()) for o in objs]
 
     scene = bpy.data.scenes.new("avExport")
     bpy.context.window.scene = scene
