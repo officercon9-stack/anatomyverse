@@ -18,7 +18,7 @@ VIEWS = [
     ("4", "4. Uterus and cervix", "Wall layers and cavity are not yet modelled.", ["uterus", "cervix"], "anterior"),
     ("5", "5. Uterine tubes and ovaries", "Follicles are not shown separately.", ["uterus", "uterine-tube", "fimbriae-of-uterine-tube", "ovary"], "anterior"),
     ("6", "6. Female urinary anatomy", "Bladder, urethra and its opening.", ["urinary-bladder", "urethra", "external-urethral-orifice"], "left"),
-    ("7", "7. Pelvic floor and perineum", "Levator ani parts, coccygeus, anal sphincter.", ["pubococcygeus-left", "pubococcygeus-right", "iliococcygeus-left", "iliococcygeus-right", "coccygeus-left", "coccygeus-right", "puboanalis-left", "puboanalis-right", "tendinous-arch-of-levator-ani-left", "tendinous-arch-of-levator-ani-right", "external-anal-sphincter-left", "external-anal-sphincter-right", "rectum"], "inferior"),
+    ("7", "7. Pelvic floor and perineum", "Levator ani parts, coccygeus, anal sphincter.", ["pubococcygeus-left", "pubococcygeus-right", "iliococcygeus-left", "iliococcygeus-right", "coccygeus-left", "coccygeus-right", "puboanalis-left", "puboanalis-right", "tendinous-arch-of-levator-ani-left", "tendinous-arch-of-levator-ani-right", "external-anal-sphincter-left", "external-anal-sphincter-right", "rectum"], "superior"),
     ("8", "8. Midline order (sagittal)", "Bladder, urethra, vagina, uterus, rectum from the side.", ["urinary-bladder", "urethra", "vagina", "cervix", "uterus", "rectum"], "left"),
 ]
 

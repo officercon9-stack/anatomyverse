@@ -72,7 +72,7 @@ Known small differences:
 
 ## 6. Dry run
 
-`python3 source/migrate_repro_split.py .` (default is dry run, writes nothing). Current result: **125 checks, 0 failures**. Output: `experimental/stage5/migration_dry_run.txt`. It proves:
+`python3 source/migrate_repro_split.py .` (default is dry run, writes nothing). Current result (re-run on the 7 Dec tree after the levator ani change): see the numbers in `experimental/stage5/migration_dry_run.txt`, 0 failures. Output: `experimental/stage5/migration_dry_run.txt`. It proves:
 - the four ids are not used anywhere in the app;
 - only the 8 listed objectMap values differ, every other entry is identical;
 - record count 1,549 to 1,553, none removed;
@@ -83,7 +83,7 @@ Known small differences:
 ## 7. Rollback plan
 
 1. Before applying: nothing to undo.
-2. After applying, before commit: `python3 source/migrate_repro_split.py . --rollback --write`. It is the exact inverse. Tested on the scratch copy: the manifest returned to sha256 `74f75b07748ac867…`, byte-identical to the original.
+2. After applying, before commit: `python3 source/migrate_repro_split.py . --rollback --write`. It is the exact inverse. Tested on the scratch copy: the manifest returned byte-identical to the original (sha256 compared).
 3. After commit: `git revert <migration commit>`.
 4. Cache: bump the chunk suffix again with `source/bump.py` and raise the service-worker version, so devices do not keep the migrated chunk.
 
@@ -91,7 +91,7 @@ Known small differences:
 
 ```
 python3 source/migrate_repro_split.py . --write
-python3 source/bump.py . b207 assetManifest-D3o27EUe-b203.js
-# sw.js const V: av-v171 -> av-v172
-node tests/stage4_regression.js . <baselineRoot> <outDir>
+python3 source/bump.py . b209 assetManifest-D3o27EUe-b207.js
+# sw.js const V: av-v173 -> av-v174
+node tests/stage4_regression.js . <stage3 tree> <outDir>   # its two hard-coded record-count checks (1,783) must be updated to 1,787
 ```
