@@ -1,0 +1,34 @@
+{
+ "search:right ovary": [
+  "Right ovary 3D Reproductive · pelvis The right female gonad,",
+  "Right uterine tube 3D Reproductive · pelvis A muscular tube "
+ ],
+ "search:left ovary": [
+  "Left ovary 3D Reproductive · pelvis The left female gonad, a",
+  "Left uterine tube 3D Reproductive · pelvis A muscular tube a"
+ ],
+ "search:left uterine tube": [
+  "Left uterine tube 3D Reproductive · pelvis A muscular tube a"
+ ],
+ "search:right fallopian": [
+  "Right uterine tube 3D Reproductive · pelvis · matched synony"
+ ],
+ "search:ovary": [
+  "Ovary 3D Reproductive · pelvis The female gonad, containing ",
+  "Left ovary 3D Reproductive · pelvis The left female gonad, a",
+  "Right ovary 3D Reproductive · pelvis The right female gonad,",
+  "Fimbriae of the uterine tube 3D Reproductive · pelvis Delica",
+  "Left uterine tube 3D Reproductive · pelvis A muscular tube a",
+  "Right uterine tube 3D Reproductive · pelvis A muscular tube "
+ ],
+ "search:uterine tube": [
+  "Uterine tube 3D Reproductive · pelvis A muscular tube about ",
+  "Fimbriae of the uterine tube 3D Reproductive · pelvis Delica",
+  "Left uterine tube 3D Reproductive · pelvis A muscular tube a",
+  "Right uterine tube 3D Reproductive · pelvis A muscular tube "
+ ],
+ "tap:screen-left-mesh": "ovary-right",
+ "tap:screen-right-mesh": "ovary-left",
+ "tap:tube-screen-left": null,
+ "tap:tube-screen-right": null
+}

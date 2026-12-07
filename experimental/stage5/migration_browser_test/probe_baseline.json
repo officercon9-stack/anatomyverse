@@ -1,0 +1,178 @@
+{
+ "ovary": {
+  "sel": "ovary",
+  "iso": [
+   "ovary"
+  ],
+  "visible": "hm_ovary_l",
+  "raw": {
+   "hm_ovary_l": 1,
+   "hm_ovary_r": 0,
+   "hm_tube_ampulla_l": 0,
+   "hm_tube_ampulla_r": 0,
+   "hm_tube_isthmus_l": 0,
+   "hm_tube_isthmus_r": 0,
+   "hm_tube_infundibulum_l": 0,
+   "hm_tube_infundibulum_r": 0,
+   "hm_tube_intramural": 0,
+   "hm_fimbriae_l": 0,
+   "hm_fimbriae_r": 0,
+   "hm_uterus_body": 0,
+   "hm_cervix": 0
+  }
+ },
+ "ovary-left": {
+  "sel": "ovary-left",
+  "iso": [
+   "ovary-left"
+  ],
+  "visible": "(none flagged visible)",
+  "raw": {
+   "hm_ovary_l": 0,
+   "hm_ovary_r": 0,
+   "hm_tube_ampulla_l": 0,
+   "hm_tube_ampulla_r": 0,
+   "hm_tube_isthmus_l": 0,
+   "hm_tube_isthmus_r": 0,
+   "hm_tube_infundibulum_l": 0,
+   "hm_tube_infundibulum_r": 0,
+   "hm_tube_intramural": 0,
+   "hm_fimbriae_l": 0,
+   "hm_fimbriae_r": 0,
+   "hm_uterus_body": 0,
+   "hm_cervix": 0
+  }
+ },
+ "ovary-right": {
+  "sel": "ovary-right",
+  "iso": [
+   "ovary-right"
+  ],
+  "visible": "(none flagged visible)",
+  "raw": {
+   "hm_ovary_l": 0,
+   "hm_ovary_r": 0,
+   "hm_tube_ampulla_l": 0,
+   "hm_tube_ampulla_r": 0,
+   "hm_tube_isthmus_l": 0,
+   "hm_tube_isthmus_r": 0,
+   "hm_tube_infundibulum_l": 0,
+   "hm_tube_infundibulum_r": 0,
+   "hm_tube_intramural": 0,
+   "hm_fimbriae_l": 0,
+   "hm_fimbriae_r": 0,
+   "hm_uterus_body": 0,
+   "hm_cervix": 0
+  }
+ },
+ "uterine-tube": {
+  "sel": "uterine-tube",
+  "iso": [
+   "uterine-tube"
+  ],
+  "visible": "hm_tube_intramural hm_fimbriae_l",
+  "raw": {
+   "hm_ovary_l": 0,
+   "hm_ovary_r": 0,
+   "hm_tube_ampulla_l": 0,
+   "hm_tube_ampulla_r": 0,
+   "hm_tube_isthmus_l": 0,
+   "hm_tube_isthmus_r": 0,
+   "hm_tube_infundibulum_l": 0,
+   "hm_tube_infundibulum_r": 0,
+   "hm_tube_intramural": 1,
+   "hm_fimbriae_l": 1,
+   "hm_fimbriae_r": 0,
+   "hm_uterus_body": 0,
+   "hm_cervix": 0
+  }
+ },
+ "uterine-tube-left": {
+  "sel": "uterine-tube-left",
+  "iso": [
+   "uterine-tube-left"
+  ],
+  "visible": "(none flagged visible)",
+  "raw": {
+   "hm_ovary_l": 0,
+   "hm_ovary_r": 0,
+   "hm_tube_ampulla_l": 0,
+   "hm_tube_ampulla_r": 0,
+   "hm_tube_isthmus_l": 0,
+   "hm_tube_isthmus_r": 0,
+   "hm_tube_infundibulum_l": 0,
+   "hm_tube_infundibulum_r": 0,
+   "hm_tube_intramural": 0,
+   "hm_fimbriae_l": 0,
+   "hm_fimbriae_r": 0,
+   "hm_uterus_body": 0,
+   "hm_cervix": 0
+  }
+ },
+ "uterine-tube-right": {
+  "sel": "uterine-tube-right",
+  "iso": [
+   "uterine-tube-right"
+  ],
+  "visible": "(none flagged visible)",
+  "raw": {
+   "hm_ovary_l": 0,
+   "hm_ovary_r": 0,
+   "hm_tube_ampulla_l": 0,
+   "hm_tube_ampulla_r": 0,
+   "hm_tube_isthmus_l": 0,
+   "hm_tube_isthmus_r": 0,
+   "hm_tube_infundibulum_l": 0,
+   "hm_tube_infundibulum_r": 0,
+   "hm_tube_intramural": 0,
+   "hm_fimbriae_l": 0,
+   "hm_fimbriae_r": 0,
+   "hm_uterus_body": 0,
+   "hm_cervix": 0
+  }
+ },
+ "uterus": {
+  "sel": "uterus",
+  "iso": [
+   "uterus"
+  ],
+  "visible": "hm_tube_intramural hm_fimbriae_l hm_uterus_body hm_cervix",
+  "raw": {
+   "hm_ovary_l": 0,
+   "hm_ovary_r": 0,
+   "hm_tube_ampulla_l": 0,
+   "hm_tube_ampulla_r": 0,
+   "hm_tube_isthmus_l": 0,
+   "hm_tube_isthmus_r": 0,
+   "hm_tube_infundibulum_l": 0,
+   "hm_tube_infundibulum_r": 0,
+   "hm_tube_intramural": 1,
+   "hm_fimbriae_l": 1,
+   "hm_fimbriae_r": 0,
+   "hm_uterus_body": 1,
+   "hm_cervix": 1
+  }
+ },
+ "fimbriae-of-uterine-tube": {
+  "sel": "fimbriae-of-uterine-tube",
+  "iso": [
+   "fimbriae-of-uterine-tube"
+  ],
+  "visible": "hm_fimbriae_l",
+  "raw": {
+   "hm_ovary_l": 0,
+   "hm_ovary_r": 0,
+   "hm_tube_ampulla_l": 0,
+   "hm_tube_ampulla_r": 0,
+   "hm_tube_isthmus_l": 0,
+   "hm_tube_isthmus_r": 0,
+   "hm_tube_infundibulum_l": 0,
+   "hm_tube_infundibulum_r": 0,
+   "hm_tube_intramural": 0,
+   "hm_fimbriae_l": 1,
+   "hm_fimbriae_r": 0,
+   "hm_uterus_body": 0,
+   "hm_cervix": 0
+  }
+ }
+}

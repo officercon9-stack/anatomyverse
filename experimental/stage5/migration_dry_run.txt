@@ -1,0 +1,151 @@
+=== DRY RUN: split ovary and uterine-tube into right/left ===
+chunk assetManifest-D3o27EUe-b203.js  sha256 74f75b07748ac867
+PASS  anchor record `ovary` occurs exactly once
+PASS  existing record `ovary` present exactly once
+PASS  existing record `uterine-tube` present exactly once
+PASS  existing record `uterus` present exactly once
+PASS  existing record `cervix` present exactly once
+PASS  existing record `fimbriae-of-uterine-tube` present exactly once
+PASS  new id 'ovary-right' is not used anywhere in the manifest chunk
+PASS  parent 'ovary' of ovary-right exists
+PASS  ovary-right is pending-expert-review
+PASS  new id 'ovary-left' is not used anywhere in the manifest chunk
+PASS  parent 'ovary' of ovary-left exists
+PASS  ovary-left is pending-expert-review
+PASS  new id 'uterine-tube-right' is not used anywhere in the manifest chunk
+PASS  parent 'uterine-tube' of uterine-tube-right exists
+PASS  uterine-tube-right is pending-expert-review
+PASS  new id 'uterine-tube-left' is not used anywhere in the manifest chunk
+PASS  parent 'uterine-tube' of uterine-tube-left exists
+PASS  uterine-tube-left is pending-expert-review
+PASS  no record 'ovary-right' defined in FcpsBank-ana-bd68dc4f.js
+PASS  no record 'ovary-left' defined in FcpsBank-ana-bd68dc4f.js
+PASS  no record 'uterine-tube-right' defined in FcpsBank-ana-bd68dc4f.js
+PASS  no record 'uterine-tube-left' defined in FcpsBank-ana-bd68dc4f.js
+PASS  no record 'ovary-right' defined in DictionaryPage-DlS4hjTR-b206.js
+PASS  no record 'ovary-left' defined in DictionaryPage-DlS4hjTR-b206.js
+PASS  no record 'uterine-tube-right' defined in DictionaryPage-DlS4hjTR-b206.js
+PASS  no record 'uterine-tube-left' defined in DictionaryPage-DlS4hjTR-b206.js
+PASS  no record 'ovary-right' defined in LabPage-zPU8vhVB-b206.js
+PASS  no record 'ovary-left' defined in LabPage-zPU8vhVB-b206.js
+PASS  no record 'uterine-tube-right' defined in LabPage-zPU8vhVB-b206.js
+PASS  no record 'uterine-tube-left' defined in LabPage-zPU8vhVB-b206.js
+PASS  no record 'ovary-right' defined in index-DAxCahJm-b206.js
+PASS  no record 'ovary-left' defined in index-DAxCahJm-b206.js
+PASS  no record 'uterine-tube-right' defined in index-DAxCahJm-b206.js
+PASS  no record 'uterine-tube-left' defined in index-DAxCahJm-b206.js
+PASS  no record 'ovary-right' defined in AdminPage-CnoKsHWf-b206.js
+PASS  no record 'ovary-left' defined in AdminPage-CnoKsHWf-b206.js
+PASS  no record 'uterine-tube-right' defined in AdminPage-CnoKsHWf-b206.js
+PASS  no record 'uterine-tube-left' defined in AdminPage-CnoKsHWf-b206.js
+PASS  no record 'ovary-right' defined in info-iXqhKiJV-b203.js
+PASS  no record 'ovary-left' defined in info-iXqhKiJV-b203.js
+PASS  no record 'uterine-tube-right' defined in info-iXqhKiJV-b203.js
+PASS  no record 'uterine-tube-left' defined in info-iXqhKiJV-b203.js
+PASS  no record 'ovary-right' defined in LessonPlayerPage-DKkvH1Ng-b206.js
+PASS  no record 'ovary-left' defined in LessonPlayerPage-DKkvH1Ng-b206.js
+PASS  no record 'uterine-tube-right' defined in LessonPlayerPage-DKkvH1Ng-b206.js
+PASS  no record 'uterine-tube-left' defined in LessonPlayerPage-DKkvH1Ng-b206.js
+PASS  no record 'ovary-right' defined in SearchBox-CXYvX0ai-b206.js
+PASS  no record 'ovary-left' defined in SearchBox-CXYvX0ai-b206.js
+PASS  no record 'uterine-tube-right' defined in SearchBox-CXYvX0ai-b206.js
+PASS  no record 'uterine-tube-left' defined in SearchBox-CXYvX0ai-b206.js
+PASS  no record 'ovary-right' defined in three-Bl2eHk-_-b71.js
+PASS  no record 'ovary-left' defined in three-Bl2eHk-_-b71.js
+PASS  no record 'uterine-tube-right' defined in three-Bl2eHk-_-b71.js
+PASS  no record 'uterine-tube-left' defined in three-Bl2eHk-_-b71.js
+PASS  no record 'ovary-right' defined in ViewerPreview-D6qEvvvM-b206.js
+PASS  no record 'ovary-left' defined in ViewerPreview-D6qEvvvM-b206.js
+PASS  no record 'uterine-tube-right' defined in ViewerPreview-D6qEvvvM-b206.js
+PASS  no record 'uterine-tube-left' defined in ViewerPreview-D6qEvvvM-b206.js
+PASS  no record 'ovary-right' defined in TutorPage-C4YcKkov-b206.js
+PASS  no record 'ovary-left' defined in TutorPage-C4YcKkov-b206.js
+PASS  no record 'uterine-tube-right' defined in TutorPage-C4YcKkov-b206.js
+PASS  no record 'uterine-tube-left' defined in TutorPage-C4YcKkov-b206.js
+PASS  no record 'ovary-right' defined in AnatomyViewer-C5q0xwNu-b206.js
+PASS  no record 'ovary-left' defined in AnatomyViewer-C5q0xwNu-b206.js
+PASS  no record 'uterine-tube-right' defined in AnatomyViewer-C5q0xwNu-b206.js
+PASS  no record 'uterine-tube-left' defined in AnatomyViewer-C5q0xwNu-b206.js
+PASS  no record 'ovary-right' defined in rolldown-runtime-XKyaHtl9.js
+PASS  no record 'ovary-left' defined in rolldown-runtime-XKyaHtl9.js
+PASS  no record 'uterine-tube-right' defined in rolldown-runtime-XKyaHtl9.js
+PASS  no record 'uterine-tube-left' defined in rolldown-runtime-XKyaHtl9.js
+PASS  no record 'ovary-right' defined in FcpsBank-bio-9ffc14e5.js
+PASS  no record 'ovary-left' defined in FcpsBank-bio-9ffc14e5.js
+PASS  no record 'uterine-tube-right' defined in FcpsBank-bio-9ffc14e5.js
+PASS  no record 'uterine-tube-left' defined in FcpsBank-bio-9ffc14e5.js
+PASS  no record 'ovary-right' defined in reactcore-Kq3vN8dT-b71.js
+PASS  no record 'ovary-left' defined in reactcore-Kq3vN8dT-b71.js
+PASS  no record 'uterine-tube-right' defined in reactcore-Kq3vN8dT-b71.js
+PASS  no record 'uterine-tube-left' defined in reactcore-Kq3vN8dT-b71.js
+PASS  no record 'ovary-right' defined in FcpsBank-phy-d9e46e69.js
+PASS  no record 'ovary-left' defined in FcpsBank-phy-d9e46e69.js
+PASS  no record 'uterine-tube-right' defined in FcpsBank-phy-d9e46e69.js
+PASS  no record 'uterine-tube-left' defined in FcpsBank-phy-d9e46e69.js
+PASS  no record 'ovary-right' defined in FcpsBank-pha-451720bb.js
+PASS  no record 'ovary-left' defined in FcpsBank-pha-451720bb.js
+PASS  no record 'uterine-tube-right' defined in FcpsBank-pha-451720bb.js
+PASS  no record 'uterine-tube-left' defined in FcpsBank-pha-451720bb.js
+PASS  no record 'ovary-right' defined in QuizPage-Ca-aKRIy-b206.js
+PASS  no record 'ovary-left' defined in QuizPage-Ca-aKRIy-b206.js
+PASS  no record 'uterine-tube-right' defined in QuizPage-Ca-aKRIy-b206.js
+PASS  no record 'uterine-tube-left' defined in QuizPage-Ca-aKRIy-b206.js
+PASS  no record 'ovary-right' defined in FcpsBank-pat-e7ff535f.js
+PASS  no record 'ovary-left' defined in FcpsBank-pat-e7ff535f.js
+PASS  no record 'uterine-tube-right' defined in FcpsBank-pat-e7ff535f.js
+PASS  no record 'uterine-tube-left' defined in FcpsBank-pat-e7ff535f.js
+PASS  currently hm_ovary_r -> ovary
+PASS  currently hm_ovary_l -> ovary
+PASS  currently hm_tube_infundibulum_r -> uterine-tube
+PASS  currently hm_tube_ampulla_r -> uterine-tube
+PASS  currently hm_tube_isthmus_r -> uterine-tube
+PASS  currently hm_tube_infundibulum_l -> uterine-tube
+PASS  currently hm_tube_ampulla_l -> uterine-tube
+PASS  currently hm_tube_isthmus_l -> uterine-tube
+PASS  mesh node hm_ovary_r exists in hubmap-female-repro.glb (geometry untouched)
+PASS  mesh node hm_ovary_l exists in hubmap-female-repro.glb (geometry untouched)
+PASS  mesh node hm_tube_infundibulum_r exists in hubmap-female-repro.glb (geometry untouched)
+PASS  mesh node hm_tube_ampulla_r exists in hubmap-female-repro.glb (geometry untouched)
+PASS  mesh node hm_tube_isthmus_r exists in hubmap-female-repro.glb (geometry untouched)
+PASS  mesh node hm_tube_infundibulum_l exists in hubmap-female-repro.glb (geometry untouched)
+PASS  mesh node hm_tube_ampulla_l exists in hubmap-female-repro.glb (geometry untouched)
+PASS  mesh node hm_tube_isthmus_l exists in hubmap-female-repro.glb (geometry untouched)
+PASS  objectMap: exactly the 8 intended keys differ, all other entries identical
+PASS  objectMap: no key added or removed
+PASS  record ids: 1549 -> 1553, only the four new ids added, none removed
+PASS  record `ovary` byte-identical after migration
+PASS  record `uterine-tube` byte-identical after migration
+PASS  record `uterus` byte-identical after migration
+PASS  record `cervix` byte-identical after migration
+PASS  record `fimbriae-of-uterine-tube` byte-identical after migration
+PASS  new record ovary-right is mapped by at least one mesh node
+PASS  new record ovary-left is mapped by at least one mesh node
+PASS  new record uterine-tube-right is mapped by at least one mesh node
+PASS  new record uterine-tube-left is mapped by at least one mesh node
+PASS  every objectMap target of hubmap-female-repro resolves to a record
+PASS  JavaScript syntax check of the migrated chunk
+PASS  ROLLBACK SIMULATION: migrate then inverse gives a chunk byte-identical to the original
+
+--- REFERENCES TO THE OLD IDS (all stay valid: the three records are unchanged and still exist) ---
+  ovary         AnatomyViewer-C5q0xwNu-b206.js x4; LabPage-zPU8vhVB-b206.js x2; assetManifest-D3o27EUe-b203.js x6; index-DAxCahJm-b206.js x8; i18n-structures.json x1
+  uterine-tube  AnatomyViewer-C5q0xwNu-b206.js x4; LabPage-zPU8vhVB-b206.js x2; assetManifest-D3o27EUe-b203.js x12; index-DAxCahJm-b206.js x8; i18n-structures.json x1
+  uterus        AnatomyViewer-C5q0xwNu-b206.js x7; LabPage-zPU8vhVB-b206.js x4; assetManifest-D3o27EUe-b203.js x10; index-DAxCahJm-b206.js x7; i18n-structures.json x1
+
+--- NEW RECORDS (proposed) ---
+  + ovary-right          side=right parent=ovary        Right ovary
+  + ovary-left           side=left  parent=ovary        Left ovary
+  + uterine-tube-right   side=right parent=uterine-tube Right uterine tube
+  + uterine-tube-left    side=left  parent=uterine-tube Left uterine tube
+
+--- OBJECTMAP CHANGES (asset hubmap-female-repro) ---
+  hm_ovary_r                 ovary         -> ovary-right
+  hm_ovary_l                 ovary         -> ovary-left
+  hm_tube_infundibulum_r     uterine-tube  -> uterine-tube-right
+  hm_tube_ampulla_r          uterine-tube  -> uterine-tube-right
+  hm_tube_isthmus_r          uterine-tube  -> uterine-tube-right
+  hm_tube_infundibulum_l     uterine-tube  -> uterine-tube-left
+  hm_tube_ampulla_l          uterine-tube  -> uterine-tube-left
+  hm_tube_isthmus_l          uterine-tube  -> uterine-tube-left
+  unchanged: hm_tube_intramural -> uterine-tube, hm_fimbriae_{l,r} -> fimbriae-of-uterine-tube, hm_uterus_* -> uterus, hm_cervix* -> cervix
+
+dry run only (no file changed)
