@@ -121,7 +121,9 @@ for key, b in BASE.items():
             "reviewStatus": "pending-expert-review",
         }
         if b["parent"]:
-            r["parentId"] = b["parent"]
+            # Stage 5: parent is the existing side record (pelvic-floor-muscles-left/right) so that the legacy ids
+            # still expand to the new meshes after the old aggregate mesh is retired from the default scene.
+            r["parentId"] = "%s-%s" % (b["parent"], side)
         recs.append(r)
 
 out = {"_note": "DRAFT. All pending-expert-review; text written from standard anatomy; nothing is expert-verified. 3D shapes are Z-Anatomy (CC BY-SA 4.0), fitted to the app pelvis.", "records": recs}

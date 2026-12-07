@@ -43,7 +43,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-left"
   },
   {
    "id": "pubococcygeus-right",
@@ -87,7 +87,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-right"
   },
   {
    "id": "iliococcygeus-left",
@@ -129,7 +129,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-left"
   },
   {
    "id": "iliococcygeus-right",
@@ -171,7 +171,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-right"
   },
   {
    "id": "coccygeus-left",
@@ -213,7 +213,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-left"
   },
   {
    "id": "coccygeus-right",
@@ -255,7 +255,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-right"
   },
   {
    "id": "puboanalis-left",
@@ -296,7 +296,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-left"
   },
   {
    "id": "puboanalis-right",
@@ -337,7 +337,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-right"
   },
   {
    "id": "tendinous-arch-of-levator-ani-left",
@@ -377,7 +377,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-left"
   },
   {
    "id": "tendinous-arch-of-levator-ani-right",
@@ -417,7 +417,7 @@
     }
    ],
    "reviewStatus": "pending-expert-review",
-   "parentId": "pelvic-floor-muscles"
+   "parentId": "pelvic-floor-muscles-right"
   },
   {
    "id": "external-anal-sphincter-left",
