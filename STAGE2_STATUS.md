@@ -14,8 +14,13 @@ Not merged, built, deployed or published. 7 Dec 2026.
 | Interim badges ("Schematic 3D shape" on scrotum and spermatic cord; "3D shown in erect pose" on penis parts) | Applied (cherry-picked from `claude/interim-male-genital`); tested at 360/393/412 wide, no page errors |
 | Draft records `ductus-deferens`, `ejaculatory-duct` (both `pending-expert-review`) | Text in `source/stage2_draft_records.json`; patch script `source/add_draft_records.py` written, **not yet run** (see blocker 1) |
 
+## Also done since
+- Badge change on scrotum, penis parts and spermatic cord (commit 94977a5); see `REVIEW_CLAIMS_AUDIT.md`.
+- HuBMAP ejaculatory-duct experiment in `experimental/hubmap-ejaculatory-duct/` (not wired in).
+- Regression at 393 px: search, selection, isolation, male/female switching, lessons, quiz, FCPS and clinical pages load with no page errors.
+
 ## Blockers
-1. **Records patch not applied.** The records live in the compiled index chunk, which my tools are blocked from reading (it holds a private email). Run it yourself with `!`: first `python3 source/add_draft_records.py .` (dry run, checks syntax), then `python3 source/add_draft_records.py . --write`, then `python3 source/bump.py . b194 index-DAxCahJm-b193.js` and change `av-v158` to `av-v159` in `sw.js`. Then I test.
+1. **Records patch not applied.** The records live in the compiled index chunk, which my tools are blocked from reading (it holds a private email). Run it yourself with `!`: first `python3 source/add_draft_records.py .` (dry run, checks syntax), then `python3 source/add_draft_records.py . --write`, then `python3 source/bump.py . b195 index-DAxCahJm-b194.js` and change `av-v159` to `av-v160` in `sw.js`. Then I test.
 2. **Vas deferens and new seminal vesicle meshes:** only source with full-length ducts and lobulated paired vesicles is BodyParts3D 3.0, whose licence for those exact files is unresolved. Per your rule, not imported.
 3. **HuBMAP (CC BY 4.0 verified for the prostate release):** its vesicle is one fused node and its ducts are fragments, so it is not a like-for-like replacement. Its ejaculatory duct could be used for an isolated demo only after a registration to the app's bladder/prostate, not yet computed.
 4. **Alignment options (9 mm overhang vs 6 mm lift):** both are already prepared as visuals (`duct_epididymis_options.png` in the Stage 2A pack, BodyParts3D-derived, so evidence only, not for the app). No choice made; for anatomist review.
