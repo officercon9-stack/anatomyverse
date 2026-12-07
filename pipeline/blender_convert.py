@@ -18,6 +18,7 @@ Options
                      vessel, artery, vein, duct, tube, membrane, ligament,
                      fimbria, plexus, cord)
   --report PATH      where to write the JSON inspection report
+  --materials NONE   drop materials, so the app colours the meshes itself
   --no-apply-modifiers  export base meshes instead of evaluated ones
 
 What it will not do: it never writes over the source file, never decimates a
@@ -36,7 +37,7 @@ def parse(argv):
         print(__doc__)
         raise SystemExit(0)
     a = {"cmd": argv[0], "src": None, "names": None, "out": None, "filter": None,
-         "ratio": 1.0, "min_faces": 400, "report": None, "apply_modifiers": True,
+         "ratio": 1.0, "min_faces": 400, "report": None, "apply_modifiers": True, "materials": "EXPORT",
          "protect": r"nerve|vessel|artery|vein|duct|tube|membrane|ligament|fimbria|plexus|cord|capillar"}
     rest = argv[1:]
     if rest and not rest[0].startswith("--"):
@@ -217,7 +218,7 @@ def export(objs, out, apply_modifiers=True):
         c.select_set(True)
     bpy.ops.export_scene.gltf(
         filepath=out, export_format="GLB", use_selection=True,
-        export_yup=True, export_apply=False, export_materials="EXPORT",
+        export_yup=True, export_apply=False, export_materials=A.get("materials", "EXPORT"),
         export_normals=True, export_texcoords=False,
         export_extras=False, export_cameras=False, export_lights=False)
     return out

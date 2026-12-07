@@ -13,6 +13,8 @@ opening, urethra, hip bones), so the result sits where it belongs.
   python3 source/build_female_external.py out.obj
 """
 import math
+import os
+import re
 import sys
 
 import numpy as np
@@ -157,7 +159,7 @@ def clitoris():
     r = BODY_W * MM / 2
     radii = [(r * 0.86 * s, r * s) for s in taper(len(body_path), 1.0, 0.96, 1.0, close=0.10)]
     v, f = loft(body_path, radii, 30)
-    add("clitoral_body", v, f)
+    add("v2_clitoral_body", v, f)
 
     # Glans: a small dome on the free end, 6.4 x 5.1 mm.
     g = spline([GLANS_AT + np.array([0, 0.0012, -0.0016]),
@@ -166,7 +168,7 @@ def clitoris():
     g = g[0] + (g - g[0]) * (gl / np.sum(np.linalg.norm(np.diff(g, axis=0), axis=1)))
     gr = GLANS_W * MM / 2
     v, f = loft(g, taper_pairs(len(g), gr), 22)
-    add("clitoral_glans", v, f)
+    add("v2_clitoral_glans", v, f)
 
     # Crura: diverging from the knee along the ischiopubic rami, 52 mm.
     crus = spline([knee,
@@ -178,7 +180,7 @@ def clitoris():
     cr = CRUS_W * MM / 2
     radii = [(cr * s, cr * s * 0.9) for s in taper(len(crus), 1.0, 0.42, 1.4, close=0.15)]
     v, f = loft(crus, radii, 28)
-    mirrored("clitoral_crus", v, f)
+    mirrored("v2_crus", v, f)
 
 
 def taper_pairs(n, r):
@@ -204,11 +206,11 @@ def bulbs():
     w = BULB_W * MM / 2
     radii = [(w * s, w * s * 0.62) for s in taper(len(path), 0.34, 0.74, 0.8, bulge=0.55, close=0.14)]
     v, f = loft(path, radii, 30)
-    mirrored("vestibular_bulb", v, f)
+    mirrored("v2_bulb", v, f)
 
     # Greater vestibular glands: pea-sized, at the posterior end of each bulb.
     gl = sphere(np.array([0.0150, 0.8018, 0.0092]), (0.0042, 0.0036, 0.0034))
-    mirrored("greater_vestibular_gland", *gl)
+    mirrored("v2_gv_gland", *gl)
 
 
 def sphere(centre, radii, rings=14, segs=20):
@@ -245,7 +247,7 @@ def labia():
     half = MINORA_W * MM / 2
     radii = [(0.0019 * s, half * s) for s in taper(len(path), 0.52, 0.34, 1.0, bulge=0.85, close=0.16)]
     v, f = loft(path, radii, 26)
-    mirrored("labium_minus", v, f)
+    mirrored("v2_labium_minus", v, f)
 
     # Prepuce: the hood the minora form over the glans.
     hood = spline([np.array([0.0062, 0.8486, 0.0404]),
@@ -253,7 +255,7 @@ def labia():
                    np.array([-0.0062, 0.8486, 0.0404])], 20)
     hr = [(0.0032 * s, 0.0046 * s) for s in taper(len(hood), 0.50, 0.50, 1.0, bulge=0.80, close=0.20)]
     v, f = loft(hood, hr, 26)
-    add("clitoral_prepuce", v, f)
+    add("v2_clitoral_prepuce", v, f)
 
     # Labia majora: rounded folds enclosing the rest, from mons to perineum.
     path = spline([np.array([0.0150, 0.8580, 0.0430]),
@@ -265,7 +267,7 @@ def labia():
     path = path[0] + (path - path[0]) * scale
     radii = [(0.0064 * s, 0.0092 * s) for s in taper(len(path), 0.58, 0.42, 1.0, bulge=0.72, close=0.18)]
     v, f = loft(path, radii, 30)
-    mirrored("labium_majus", v, f)
+    mirrored("v2_labium_majus", v, f)
 
 
 # ------------------------------------------------------------------ vestibule
@@ -278,11 +280,43 @@ def vestibule():
                    np.array([0.0, 0.7990, 0.0168])], 22)
     radii = [(0.0066 * s, 0.0022 * s) for s in taper(len(path), 0.78, 0.96, 1.0, bulge=0.25, close=0.12)]
     v, f = loft(path, radii, 26)
-    add("vaginal_vestibule", v, f)
+    add("v2_vestibule", v, f)
 
     # Perineal body: the fibromuscular node between vestibule and anal canal.
     v, f = sphere(np.array([0.0, 0.7905, 0.0010]), (0.0105, 0.0072, 0.0098))
-    add("perineal_body", v, f)
+    add("v2_perineal_body", v, f)
+
+
+# Colours follow the palette of the asset this replaces: skin for the labia and
+# prepuce, mucosa for the vestibule, darker erectile tissue for the clitoral body,
+# crura and bulbs, glandular yellow for the vestibular glands.
+COLOURS = {
+    "v2_labium_majus": (0.80, 0.56, 0.48),
+    "v2_labium_minus": (0.74, 0.36, 0.40),
+    "v2_clitoral_glans": (0.78, 0.40, 0.46),
+    "v2_clitoral_prepuce": (0.82, 0.58, 0.50),
+    "v2_clitoral_body": (0.70, 0.33, 0.38),
+    "v2_crus": (0.68, 0.31, 0.36),
+    "v2_bulb": (0.64, 0.28, 0.34),
+    "v2_gv_gland": (0.86, 0.76, 0.56),
+    "v2_vestibule": (0.82, 0.52, 0.52),
+    "v2_perineal_body": (0.80, 0.74, 0.62),
+}
+
+
+def colour_of(name):
+    base = re.sub(r"_[LR]$", "", name) if "re" in dir() else name
+    for k, v in COLOURS.items():
+        if name.startswith(k):
+            return k, v
+    return "v2_default", (0.78, 0.52, 0.48)
+
+
+def write_mtl(path):
+    with open(path, "w") as fh:
+        for k, (r, g, b) in list(COLOURS.items()) + [("v2_default", (0.78, 0.52, 0.48))]:
+            fh.write("newmtl %s\nKd %.3f %.3f %.3f\nKs 0 0 0\nNs 12\nd 1\n\n" % (k, r, g, b))
+    return path
 
 
 def write_obj(path):
@@ -290,8 +324,10 @@ def write_obj(path):
     with open(path, "w") as fh:
         fh.write("# 3D Anatomy - female external genital structures\n")
         fh.write("# schematic, built from published measurements; see FEMALE_EXTERNAL_SOURCES.md\n")
+        fh.write("mtllib %s\n" % os.path.basename(path).replace(".obj", ".mtl"))
         for name, verts, faces in PARTS:
             fh.write("o %s\n" % name)
+            fh.write("usemtl %s\n" % colour_of(name)[0])
             for v in verts:
                 fh.write("v %.6f %.6f %.6f\n" % (v[0], v[1], v[2]))
             for f in faces:
@@ -306,6 +342,7 @@ if __name__ == "__main__":
     labia()
     vestibule()
     out = sys.argv[1] if len(sys.argv) > 1 else "female_external.obj"
+    write_mtl(out.replace(".obj", ".mtl"))
     write_obj(out)
     print("wrote %s" % out)
     print("%-28s %8s %8s %s" % ("part", "verts", "faces", "size mm (x,y,z)"))
