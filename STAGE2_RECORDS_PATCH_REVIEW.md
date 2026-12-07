@@ -7,7 +7,7 @@ Target: the structure records in `assets/assetManifest-D3o27EUe-b190.js` (not th
 The script refuses to run unless every check passes (all passed in a dry run on 7 Dec 2026):
 - both records are `pending-expert-review`;
 - the insertion point occurs exactly once;
-- neither new id appears anywhere in any chunk (ids, objectMap, overlays, text);
+- neither new id appears in the records chunk (ids, objectMap, overlays, text) and no other chunk defines a record with that id (the structure sheet chunk now mentions `ejaculatory-duct` only for the left/right chip);
 - **pure insertion**: every original byte before and after the inserted text is identical;
 - record ids go from 1,529 to 1,531 in that chunk; the only new ids are the two;
 - the number of objectMap blocks is unchanged; the patched file passes a JavaScript syntax check.
@@ -74,4 +74,4 @@ The script refuses to run unless every check passes (all passed in a dry run on 
 Text is written from standard anatomy and cited to FIPAT TA2 and OpenStax A&P 2e. Nothing in it is expert-verified.
 
 ## To apply later (after your approval)
-`python3 source/add_draft_records.py . --write`, then `python3 source/bump.py . b196 assetManifest-D3o27EUe-b190.js` and change `av-v160` to `av-v161` in `sw.js`. I can run this myself; no action needed from you.
+`python3 source/add_draft_records.py . --write`, then `python3 source/bump.py . b197 assetManifest-D3o27EUe-b190.js` and change `av-v161` to `av-v162` in `sw.js`. I can run this myself; no action needed from you.
