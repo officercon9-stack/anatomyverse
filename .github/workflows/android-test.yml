@@ -73,7 +73,9 @@ jobs:
           unzip -p "$APK" assets/public/smart-labels.js > /tmp/sl.js || { echo "::error::smart-labels.js missing from the APK"; exit 1; }
           grep -q "visiblePoint" /tmp/sl.js || { echo "::error::smart-labels.js in the APK does not carry the label anchoring fix"; exit 1; }
           unzip -p "$APK" assets/public/index.html > /tmp/idx.html
-          grep -q "smart-labels.js?v=66" /tmp/idx.html || { echo "::error::index.html does not request the fixed smart-labels.js"; exit 1; }
+          # match whatever version the repo is on rather than a pinned number, which goes stale
+          WANT=$(grep -o 'smart-labels\.js?v=[0-9]*' index.html | head -1)
+          grep -q "$WANT" /tmp/idx.html || { echo "::error::index.html in the APK does not request $WANT"; exit 1; }
           echo "label anchoring fix present in the APK"
           [ "$(unzip -l "$APK" | grep -c 'assets/public/assets/FcpsBank-')" -ge 5 ] || { echo "::error::FCPS question bank chunks missing"; exit 1; }
           AAPT=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 2>/dev/null | tail -1)
