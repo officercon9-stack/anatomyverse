@@ -81,7 +81,6 @@
       '.avx-sex{position:absolute!important;left:auto!important;right:10px!important;top:calc(4rem + 54px)!important;transform:none!important;margin:0!important;padding:3px!important;gap:2px!important;z-index:15}',
       '.avx-sex button{min-height:34px!important;padding:4px 11px!important;font-size:13px!important}',
       '.av-toolbar-dock .av-toolbar{max-width:none!important;width:100%!important;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}.av-toolbar [aria-label=Body],.av-toolbar [aria-label=Body]+.av-toolbar__sep{display:none!important}',
-      '.avx-tour{display:none!important}',
       '.avx-badge{font-size:10.5px!important;max-width:calc(100% - 150px)!important}}',
       '@media(max-height:500px){.avx-qcard{display:none!important}.av-panel.fixed.inset-x-0.bottom-0.z-30{left:auto!important;width:min(46vw,400px)!important;top:56px!important;height:auto!important;max-height:none!important;border-radius:16px 0 0 0!important;border-left:1px solid var(--av-border)}.avx-pan{transform:scale(.82);transform-origin:bottom left}#avux-sheet .tl{grid-template-columns:repeat(5,1fr)}#avux-sheet .t{min-height:70px}#avux-sheet .sh{max-height:92vh}}',
       'html.avx-sheet-open .avx-cred{display:none!important}',
@@ -289,8 +288,6 @@
     tile('reset', 'Reset view', A.reset); tile('showAll', 'Show all', A.showAll); tile('undo', 'Undo', undo);
     tile('iso', 'Isolate selected', A.isoSel, true); tile('reveal', 'Reveal selected', A.reveal, true); tile('hide', 'Hide selected', A.hideSel, true);
     tile('fade', 'Fade surroundings', A.fade, false, s.xray); tile('mgr', 'Visibility manager', mgrDlg); tile('help', 'How to use', helpDlg);
-    var tb = Array.prototype.find.call(document.querySelectorAll('button'), function (b) { return /touch and explore/i.test(b.textContent) && !b.closest('#avux-sheet'); });
-    if (tb) tile('tour', 'Quick tour', function () { tb.classList.remove('avx-tour'); tb.click(); });
     var cur = el('div', { class: 'cur' }); cur.appendChild(svgI(r ? 'iso' : 'help', 18)); cur.appendChild(document.createTextNode(r ? 'Selected: ' + r.name : 'Nothing selected yet. Tap a part of the body, or search for it.'));
     var box = el('div'); box.appendChild(cur); box.appendChild(tl);
     openSheet('tools', 'View tools', 'Choose what you see. Undo brings back your last change.', box);
@@ -307,7 +304,6 @@
   function markMobile(sec) {
     var fem = Array.prototype.find.call(sec.querySelectorAll('button'), function (b) { return /^\s*♀\s*Female\s*$/.test(b.textContent); });
     if (fem && fem.parentElement && !fem.parentElement.classList.contains('avx-sex') && !fem.closest('.av-toolbar-dock')) fem.parentElement.classList.add('avx-sex');
-    Array.prototype.forEach.call(sec.querySelectorAll('button'), function (b) { if (/^\s*touch and explore\s*$/i.test(b.textContent) && !b.closest('[role=dialog]')) b.classList.add('avx-tour'); });
     var bd = sec.querySelector('.absolute.bottom-3.left-14'); if (bd) bd.classList.add('avx-badge');
     var up = sec.querySelector('button[aria-label="Move the view up"]'); if (up && up.parentElement) up.parentElement.classList.add('avx-pan');
     Array.prototype.forEach.call(document.querySelectorAll('a'), function (a) { if (/^3D models:/.test(a.textContent || '')) a.classList.add('avx-cred'); });
