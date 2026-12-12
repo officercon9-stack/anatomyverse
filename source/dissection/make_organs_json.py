@@ -4,14 +4,19 @@ import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content_kidney_heart import KIDNEY, HEART
 from content_brain_eye import BRAIN, EYE
+from content_lungs import LUNGS
+from content_micro_lung import ALVEOLI, BARRIER
 REVIEW = 'Descriptions and supply notes were written from standard anatomy texts and are pending expert review. Use them for study alongside your textbook.'
-organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE}
+organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER}
 for o in organs.values():
     o['review'] = REVIEW
     o['reviewStatus'] = 'pending-expert-review'
     for g in o['groups']:
         for pid in g['parts']:
             assert pid in o['parts'], (o['name'], pid)
+    for st in o.get('steps', []):
+        for pid in st.get('hide', []) + st.get('ghost', []):
+            assert pid in o['parts'], (o['name'], 'step', pid)
 data = {'version': 1, 'intro': 'Cut organs open in 3D, as in an atlas. Every part is named, with its blood, nerve and lymph supply.', 'organs': organs}
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'dissection', 'organs.json')
 json.dump(data, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))

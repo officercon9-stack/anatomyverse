@@ -1,0 +1,94 @@
+{
+ "sides": {
+  "R": {
+   "affine_singular_values": [
+    1.016,
+    0.995,
+    0.845
+   ],
+   "lung_surface_median_mm": 4.6,
+   "bronchus_closest_quarter_mm": {
+    "Right main bronchus": 2.2,
+    "Right superior lobar bronchus": 3.6,
+    "Intermediate bronchus.r": 1.7,
+    "Middle lobar bronchus.r": 1.3,
+    "Right inferior lobar bronchus": 1.7,
+    "Apical segmental bronchus of right lung (BI)": 1.2,
+    "Posterior segmental bronchus of right lung (BII)": 1.5,
+    "Anterior segmental bronchus of right lung (BIII)": 1.1,
+    "Lateral segmental bronchus of right lung (BIV)": 1.4,
+    "Medial segmental bronchus of right lung (BV)": 2.0,
+    "Superior segmental bronchus of right lung (BVI)": 1.6,
+    "Medial basal segmental bronchus of right lung (BVII)": 1.0,
+    "Anterior basal segmental bronchus of right lung (BVIII)": 0.7,
+    "Lateral basal segmental bronchus of right lung (BIX)": 1.2,
+    "Posterior basal segmental bronchus of right lung (BX)": 1.5
+   },
+   "tps_max_shift_mm": 20.3
+  },
+  "L": {
+   "affine_singular_values": [
+    1.139,
+    1.04,
+    0.826
+   ],
+   "lung_surface_median_mm": 5.3,
+   "bronchus_closest_quarter_mm": {
+    "Left main bronchus": 0.9,
+    "Left superior lobar bronchus": 1.6,
+    "Left inferior lobar bronchus": 2.6,
+    "Apicoposterior segmental bronchus of left lung (BI+BII)": 0.8,
+    "Anterior segmental bronchus of left lung (BIII)": 1.6,
+    "Superior lingular segmental bronchus of left lung (BIV)": 3.0,
+    "Inferior lingular segmental bronchus of left lung (BV)": 3.8,
+    "Superior segmental bronchus of left lung (BVI)": 2.2,
+    "Medial basal segmental bronchus of left lung (BVII)": 3.1,
+    "Anterior basal segmental bronchus of left lung (BVIII)": 6.8,
+    "Lateral basal segmental bronchus of left lung (BIX)": 1.6,
+    "Posterior basal segmental bronchus of left lung (BX)": 4.7
+   },
+   "tps_max_shift_mm": 46.5
+  }
+ },
+ "vessel_median_mm_to_nearest_bronchus_surface": {
+  "Anterior basal segmental artery of left lung": 6.1,
+  "Anterior basal segmental artery of right lung": 6.1,
+  "Anterior segmental artery of left lung": 7.2,
+  "Anterior segmental artery of right lung": 7.0,
+  "Anterior vein of left lung": 4.3,
+  "Anterior vein of right lung": 4.6,
+  "Apical segmental artery of left lung": 8.8,
+  "Apical segmental artery of right lung": 6.6,
+  "Apical vein of right lung": 8.5,
+  "Apicoposterior vein of left lung": 10.2,
+  "Inferior basal vein of left lung": 7.4,
+  "Inferior basal vein of right lung": 7.8,
+  "Inferior lingular artery of left lung": 10.9,
+  "Inferior lingular vein of left lung": 3.2,
+  "Inferior lobar artery of right lung": 7.1,
+  "Lateral basal segmental artery of left lung": 10.7,
+  "Lateral basal segmental artery of right lung": 8.5,
+  "Lateral segmental artery of right lung": 7.7,
+  "Lateral vein of right lung": 5.7,
+  "Lingular vein of left lung": 3.2,
+  "Medial basal segmental artery of left lung": 2.8,
+  "Medial basal segmental artery of right lung": 5.3,
+  "Medial segmental artery of right lung": 11.4,
+  "Medial vein of right lung": 4.8,
+  "Middle lobar artery of right lung": 10.0,
+  "Posterior basal segmental artery of left lung": 5.8,
+  "Posterior basal segmental artery of right lung": 9.4,
+  "Posterior segmental artery of left lung": 11.9,
+  "Posterior segmental artery of right lung": 8.7,
+  "Posterior vein of right lung": 5.4,
+  "Superior basal vein of left lung": 5.5,
+  "Superior basal vein of right lung": 6.6,
+  "Superior lingular artery of left lung": 9.1,
+  "Superior lingular vein of left lung": 4.6,
+  "Superior lobar artery of right lung": 6.4,
+  "Superior segmental artery of left lung": 5.8,
+  "Superior segmental artery of right lung": 5.0,
+  "Superior vein of left lung": 7.5,
+  "Superior vein of right lung": 7.3
+ }
+}

@@ -54,6 +54,12 @@ const CSS = `
 .dx-sup dd{margin:0}
 .dx-card{border:1px solid var(--av-border,#2a4785);background:var(--av-surface,#183166);border-radius:12px;padding:10px 12px;margin:8px 0}
 .dx-card h2{font-size:15px;margin:0 0 4px}
+.dx-step{display:flex;align-items:center;gap:8px;padding:8px 10px 0}
+.dx-step b{font-size:13px;flex:1;min-width:0}
+.dx-step small{color:var(--av-text-faint,#8fa1c9);font-size:11.5px;white-space:nowrap}
+.dx-steptext{padding:4px 12px 0;font-size:12.5px;color:var(--av-text-muted,#bccaeb)}
+.dx-mag{background:var(--av-grad-violet,#9b4dff)!important;border-color:transparent!important;color:#fff!important}
+.dx-scale{position:absolute;right:8px;top:8px;background:rgba(255,255,255,.85);color:#333;font-size:11px;padding:3px 7px;border-radius:6px;pointer-events:none}
 .dx-note{font-size:11.5px;color:var(--av-text-faint,#8fa1c9);margin-top:10px}
 .dx-pick{flex:1;overflow-y:auto;padding:14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;align-content:start}
 .dx-tile{appearance:none;text-align:left;border:1px solid var(--av-border,#2a4785);background:var(--av-glass,#183166);color:inherit;border-radius:16px;padding:14px;font:inherit;cursor:pointer;min-height:120px;display:flex;flex-direction:column;gap:6px}
@@ -93,6 +99,7 @@ export function mountDissection(host, opts) {
     root.appendChild(intro);
     const grid = el('div', 'dx-pick');
     for (const [id, o] of Object.entries(data.organs)) {
+      if (o.parent) continue;
       const t = el('button', 'dx-tile'); t.innerHTML = `<i aria-hidden="true">${o.icon || ''}</i><b>${esc(o.name)}</b><span>${esc(o.tagline)}</span>`;
       t.onclick = () => go(id); grid.appendChild(t);
     }
@@ -101,10 +108,11 @@ export function mountDissection(host, opts) {
   }
 
   const organ = data.organs[organId];
-  header(organ.name + ' dissection', true);
+  header(organ.parent ? organ.name : organ.name + ' dissection', true);
   const chips = el('div', 'dx-organs');
   for (const [id, o] of Object.entries(data.organs)) {
-    const c = el('button', 'dx-btn', o.short || o.name); c.setAttribute('aria-pressed', String(id === organId));
+    if (o.parent) continue;
+    const c = el('button', 'dx-btn', o.short || o.name); c.setAttribute('aria-pressed', String(id === organId || id === organ.parent));
     c.onclick = () => { if (id !== organId) go(id); }; chips.appendChild(c);
   }
   root.appendChild(chips);
@@ -113,15 +121,16 @@ export function mountDissection(host, opts) {
   const msg = el('div', 'dx-msg', 'Loading the ' + organ.name.toLowerCase() + '…'); stage.appendChild(msg);
   const panel = el('div', 'dx-panel'); main.appendChild(panel);
 
-  view = new OrganView(stage, panel, organ, base, msg);
+  view = new OrganView(stage, panel, organ, base, msg, go);
   return { destroy() { disposed = true; view && view.dispose(); root.remove(); } };
 }
 
 class OrganView {
-  constructor(stage, panel, organ, base, msg) {
-    this.stage = stage; this.panel = panel; this.organ = organ; this.msg = msg;
+  constructor(stage, panel, organ, base, msg, go) {
+    this.stage = stage; this.panel = panel; this.organ = organ; this.msg = msg; this.go = go;
+    this.ghost = new Set(); this.explode = 0; this.stepIdx = -1;
     this.parts = new Map();           // id -> {id, info, mesh, stencilB, stencilF, cap, color, visible, centroid, points}
-    this.sel = null; this.labelsOn = true; this.cutOn = true; this.planeIdx = 0; this.depth = 0; this.tab = 'parts';
+    this.sel = null; this.labelsOn = true; this.cutOn = organ.cut !== false; this.planeIdx = 0; this.depth = 0; this.tab = 'parts';
     const r = this.renderer = new THREE.WebGLRenderer({ antialias: true, stencil: true, preserveDrawingBuffer: false });
     r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     r.localClippingEnabled = true;
@@ -131,6 +140,7 @@ class OrganView {
     this.svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); this.svg.setAttribute('class', 'dx-svg'); stage.appendChild(this.svg);
     this.labLayer = el('div'); stage.appendChild(this.labLayer);
     const tip = el('div', 'dx-tip', 'Drag to turn · pinch to zoom · tap a part'); stage.appendChild(tip);
+    if (organ.scaleNote) stage.appendChild(el('div', 'dx-scale', organ.scaleNote));
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(30, 1, 0.001, 10);
     this.scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8078, 1.6));
@@ -158,13 +168,15 @@ class OrganView {
     gltf.scene.traverse(o => {
       if (!o.isMesh) return;
       const id = (o.userData && o.userData.part) || o.name.split('#')[0];
-      const g = o.geometry.clone(); g.applyMatrix4(o.matrixWorld);
+      const g = o.geometry.clone();
       for (const k of Object.keys(g.attributes)) if (k !== 'position') g.deleteAttribute(k);
+      // quantized (integer) positions: expand to float BEFORE applying the node matrix, or the result is rounded
       if (g.attributes.position.normalized || !(g.attributes.position.array instanceof Float32Array)) {
         const a = g.attributes.position, f = new Float32Array(a.count * 3);
         for (let i = 0; i < a.count; i++) { f[3 * i] = a.getX(i); f[3 * i + 1] = a.getY(i); f[3 * i + 2] = a.getZ(i); }
         g.setAttribute('position', new THREE.BufferAttribute(f, 3));
       }
+      g.applyMatrix4(o.matrixWorld);
       const e = byPart.get(id) || { geos: [], mat: o.material, closed: true };
       e.geos.push(g); if (o.userData && o.userData.closed === false) e.closed = false; byPart.set(id, e);
     });
@@ -185,9 +197,10 @@ class OrganView {
       const mat = new THREE.MeshStandardMaterial({ color, roughness: src.roughness ?? 0.6, metalness: 0, side: THREE.DoubleSide, clippingPlanes: [this.clip], transparent, opacity, depthWrite: !transparent });
       const mesh = new THREE.Mesh(geo, mat); mesh.renderOrder = transparent ? 900 : 0; mesh.userData.part = id;
       this.scene.add(mesh);
-      const p = { id, k: ++k, info: info[id] || { name: id }, mesh, color, transparent, closed: e.closed, visible: true, vol: 0 };
+      const p = { id, k: ++k, info: info[id] || { name: id }, mesh, color, transparent, _op: opacity, closed: e.closed, visible: true, vol: 0 };
       const s = geo.boundingBox.getSize(new THREE.Vector3()); p.vol = s.x * s.y * s.z;
       p.centroid = geo.boundingSphere.center.clone();
+      p.dir = p.centroid.clone(); if (p.dir.lengthSq() > 1e-12) p.dir.normalize();
       this.parts.set(id, p);
     }
     this.buildCaps();
@@ -196,26 +209,27 @@ class OrganView {
     this.msg.remove();
     this.buildPanel();
     this.setPlane(0, true);
+    if (this.organ.steps && this.organ.steps.length) this.setStep(0);
     this.resize();
   }
 
-  /* solid cut faces: for every closed part, count front/back faces behind the plane in the stencil buffer and
+  /* solid cut faces: for every closed part, count the surfaces behind the plane in the stencil buffer (parity) and
      fill the plane where the count is odd. Larger parts are capped first so inner parts paint over them. */
   buildCaps() {
     const capGeo = new THREE.PlaneGeometry(this.radius * 8, this.radius * 8);
     const list = [...this.parts.values()].filter(p => p.closed).sort((a, b) => b.vol - a.vol);
     list.forEach((p, i) => {
       const order = ORDER_BASE + i * 3;
-      const base = { depthWrite: false, depthTest: false, colorWrite: false, stencilWrite: true, stencilFunc: THREE.AlwaysStencilFunc, clippingPlanes: [this.clip] };
-      const mb = new THREE.MeshBasicMaterial({ ...base, side: THREE.BackSide, stencilFail: THREE.IncrementWrapStencilOp, stencilZFail: THREE.IncrementWrapStencilOp, stencilZPass: THREE.IncrementWrapStencilOp });
-      const mf = new THREE.MeshBasicMaterial({ ...base, side: THREE.FrontSide, stencilFail: THREE.DecrementWrapStencilOp, stencilZFail: THREE.DecrementWrapStencilOp, stencilZPass: THREE.DecrementWrapStencilOp });
-      const sb = new THREE.Mesh(p.mesh.geometry, mb); sb.renderOrder = order;
-      const sf = new THREE.Mesh(p.mesh.geometry, mf); sf.renderOrder = order;
+      // parity of surfaces behind each pixel (invert per surface), so the winding of the triangles does not matter
+      const ms = new THREE.MeshBasicMaterial({ depthWrite: false, depthTest: false, colorWrite: false, stencilWrite: true, stencilFunc: THREE.AlwaysStencilFunc, clippingPlanes: [this.clip],
+        side: THREE.DoubleSide, stencilFail: THREE.InvertStencilOp, stencilZFail: THREE.InvertStencilOp, stencilZPass: THREE.InvertStencilOp });
+      const sb = new THREE.Mesh(p.mesh.geometry, ms); sb.renderOrder = order;
+      const sf = { visible: false, position: new THREE.Vector3() };
       const capColor = p.color.clone(); if (p.transparent) capColor.lerp(new THREE.Color(1, 1, 1), 0.35); else capColor.multiplyScalar(0.92);
       const mc = new THREE.MeshLambertMaterial({ color: capColor, stencilWrite: true, stencilRef: 0, stencilFunc: THREE.NotEqualStencilFunc, stencilFail: THREE.ReplaceStencilOp, stencilZFail: THREE.ReplaceStencilOp, stencilZPass: THREE.ReplaceStencilOp, depthFunc: THREE.LessEqualDepth, side: THREE.DoubleSide });
       const cap = new THREE.Mesh(capGeo, mc); cap.renderOrder = order + 1; cap.userData.part = p.id;
       cap.onAfterRender = r => r.clearStencil();
-      this.scene.add(sb, sf, cap);
+      this.scene.add(sb, cap);
       p.stencilB = sb; p.stencilF = sf; p.cap = cap;
     });
   }
@@ -279,7 +293,7 @@ class OrganView {
     return { n, p, up, lo, hi };
   }
   setPlane(i, reframe) {
-    this.planeIdx = i; const spec = this.organ.planes[i]; this.plane = this.resolvePlane(spec);
+    this.planeIdx = i; const spec = (this.organ.planes && this.organ.planes[i]) || { type: 'axis', normal: [0, 0, 1], toward: [0, 0, 1] }; this.plane = this.resolvePlane(spec);
     this.depth = 0; if (this.depthInput) { this.depthInput.value = '0'; }
     this.updateClip();
     if (reframe) this.frameView(); else this.frameView();
@@ -313,7 +327,7 @@ class OrganView {
     const needH = this.radius / Math.tan(vfov / 2) / 0.9;
     const hfov = 2 * Math.atan(Math.tan(vfov / 2) * (w / h));
     const needW = this.radius / Math.tan(hfov / 2) / frac;
-    return Math.max(needH, needW);
+    return Math.max(needH, needW) * (this.organ.zoom || 1);
   }
 
   /* ---------- rendering ---------- */
@@ -331,8 +345,17 @@ class OrganView {
     for (const p of this.parts.values()) {
       const dim = this.sel && this.isolate && this.sel !== p.id;
       p.mesh.visible = p.visible && !dim;
-      if (p.stencilB) { p.stencilB.visible = p.stencilF.visible = p.mesh.visible; p.cap.visible = this.cutOn && p.mesh.visible; }
+      const gh = this.ghost.has(p.id) && this.sel !== p.id;
       const m = p.mesh.material;
+      if (gh !== !!p._gh) {
+        p._gh = gh;
+        if (gh) { m.transparent = true; m.opacity = 0.16; m.depthWrite = false; p.mesh.renderOrder = 950; }
+        else { m.transparent = p.transparent; m.opacity = p.transparent ? p._op : 1; m.depthWrite = !p.transparent; p.mesh.renderOrder = p.transparent ? 900 : 0; }
+        m.needsUpdate = true;
+      }
+      if (p.stencilB) { p.stencilB.visible = p.stencilF.visible = p.mesh.visible && !gh; p.cap.visible = this.cutOn && p.mesh.visible && !gh; }
+      const off = p.dir.clone().multiplyScalar(this.explode * this.radius * 0.9);
+      p.mesh.position.copy(off); if (p.stencilB) { p.stencilB.position.copy(off); p.stencilF.position.copy(off); }
       m.emissive && m.emissive.setHex(this.sel === p.id ? 0x5a3a00 : 0x000000);
       if (p.cap) p.cap.material.emissive && p.cap.material.emissive.setHex(this.sel === p.id ? 0x5a3a00 : 0x000000);
     }
@@ -345,7 +368,7 @@ class OrganView {
     const swapped = [];
     for (const p of this.parts.values()) {
       const c = new THREE.Color((p.k & 255) / 255, ((p.k >> 8) & 255) / 255, 0);
-      if (p.mesh.visible) { swapped.push([p.mesh, p.mesh.material, p.mesh.visible]); p.mesh.material = p._idm ||= new THREE.MeshBasicMaterial({ color: c, side: THREE.DoubleSide, clippingPlanes: [this.clip] }); if (p.transparent) p.mesh.visible = false; }
+      if (p.mesh.visible) { swapped.push([p.mesh, p.mesh.material, p.mesh.visible]); p.mesh.material = p._idm ||= new THREE.MeshBasicMaterial({ color: c, side: THREE.DoubleSide, clippingPlanes: [this.clip] }); if (p.transparent || p._gh) p.mesh.visible = false; }
       if (p.cap) { swapped.push([p.cap, p.cap.material, p.cap.visible]); const m = p.cap.material; p.cap.material = p._idc ||= new THREE.MeshBasicMaterial({ color: c, stencilWrite: true, stencilRef: 0, stencilFunc: THREE.NotEqualStencilFunc, stencilFail: THREE.ReplaceStencilOp, stencilZFail: THREE.ReplaceStencilOp, stencilZPass: THREE.ReplaceStencilOp, depthFunc: THREE.LessEqualDepth, side: THREE.DoubleSide }); }
     }
     const r = this.renderer, oldClear = r.getClearColor(new THREE.Color()), oldA = r.getClearAlpha(), oldPR = r.getPixelRatio();
@@ -391,8 +414,8 @@ class OrganView {
       const b = best.get(k) || { k, area: 0, d: 0, i: 0 }; b.area++; if (d[i] > b.d) { b.d = d[i]; b.i = i; } best.set(k, b);
     }
     // see-through parts that only show through others
-    for (const p of this.parts.values()) if (p.transparent && p.mesh.visible && !best.has(p.k)) {
-      const c = p.centroid.clone().project(this.camera); if (Math.abs(c.x) < 1 && Math.abs(c.y) < 1) best.set(p.k, { k: p.k, area: 40, d: 3, i: Math.round((c.y + 1) / 2 * (h - 1)) * w + Math.round((c.x + 1) / 2 * (w - 1)), see: true });
+    for (const p of this.parts.values()) if ((p.transparent || p._gh) && p.mesh.visible && !best.has(p.k) && !p._gh) {
+      const c = p.centroid.clone().add(p.mesh.position).project(this.camera); if (Math.abs(c.x) < 1 && Math.abs(c.y) < 1) best.set(p.k, { k: p.k, area: 40, d: 3, i: Math.round((c.y + 1) / 2 * (h - 1)) * w + Math.round((c.x + 1) / 2 * (w - 1)), see: true });
     }
     const minArea = Math.max(6, N * 0.0004);
     let cands = [...best.values()].filter(b => (b.area >= minArea && b.d >= 1.5) || b.see).map(b => {
@@ -471,6 +494,16 @@ class OrganView {
   /* ---------- panel ---------- */
   buildPanel() {
     const P = this.panel; P.innerHTML = '';
+    const steps = this.organ.steps || [];
+    if (steps.length) {
+      const st = el('div', 'dx-step');
+      const prev = el('button', 'dx-btn dx-icon', '‹'); prev.setAttribute('aria-label', 'Previous step');
+      const next = el('button', 'dx-btn dx-icon', '›'); next.setAttribute('aria-label', 'Next step');
+      this.stepTitle = el('b'); this.stepCount = el('small');
+      prev.onclick = () => this.setStep(Math.max(0, this.stepIdx - 1)); next.onclick = () => this.setStep(Math.min(steps.length - 1, this.stepIdx + 1));
+      st.append(prev, this.stepTitle, this.stepCount, next); P.appendChild(st);
+      this.stepText = el('div', 'dx-steptext'); P.appendChild(this.stepText);
+    }
     const row = el('div', 'dx-row');
     const cut = this.cutBtn = el('button', 'dx-btn', 'Cut'); cut.onclick = () => { this.cutOn = !this.cutOn; this.updateClip(); this.applyVisibility(); this.paintControls(); };
     row.appendChild(cut);
@@ -478,8 +511,18 @@ class OrganView {
     const lab = this.labBtn = el('button', 'dx-btn', 'Labels'); lab.onclick = () => { this.labelsOn = !this.labelsOn; this.paintControls(); this.layoutLabels(); };
     row.appendChild(lab);
     const flip = el('button', 'dx-btn', 'Turn over'); flip.title = 'View the other face'; flip.onclick = () => this.turnOver(); row.appendChild(flip);
-    const reset = el('button', 'dx-btn', 'Reset view'); reset.onclick = () => this.frameView(); row.appendChild(reset);
+    const reset = el('button', 'dx-btn', 'Reset'); reset.title = 'Restore the whole organ';
+    reset.onclick = () => this.resetAll(); row.appendChild(reset);
+    for (const m of this.organ.magnify || []) { const b = el('button', 'dx-btn dx-mag', m.label); b.onclick = () => this.go(m.organ); row.appendChild(b); }
+    if (this.organ.parent) { const b = el('button', 'dx-btn', 'Back to whole organ'); b.onclick = () => this.go(this.organ.parent); row.appendChild(b); }
+    if (!(this.organ.planes && this.organ.planes.length)) { cut.style.display = 'none'; }
     P.appendChild(row);
+    if (this.organ.explode) {
+      const ex = el('div', 'dx-slider'); ex.innerHTML = '<span>Pull apart</span>';
+      const ei = this.explodeInput = el('input'); ei.type = 'range'; ei.min = '0'; ei.max = '1'; ei.step = '0.01'; ei.value = '0'; ei.setAttribute('aria-label', 'Pull the parts apart');
+      ei.oninput = () => { this.explode = +ei.value; this.applyVisibility(); };
+      ex.appendChild(ei); P.appendChild(ex);
+    }
     const sl = this.sliderRow = el('div', 'dx-slider');
     sl.innerHTML = '<span>Cut depth</span>';
     const inp = this.depthInput = el('input'); inp.type = 'range'; inp.min = '-1'; inp.max = '1'; inp.step = '0.01'; inp.value = '0'; inp.setAttribute('aria-label', 'Move the cut through the organ');
@@ -493,6 +536,28 @@ class OrganView {
     P.appendChild(tabs);
     this.body = el('div', 'dx-body'); P.appendChild(this.body);
     this.setTab('parts');
+  }
+  setStep(i) {
+    const st = this.organ.steps[i]; if (!st) return; this.stepIdx = i;
+    const hide = new Set(st.hide || []);
+    for (const p of this.parts.values()) p.visible = !hide.has(p.id) && !(this.organ.hidden || []).includes(p.id);
+    this.ghost = new Set(st.ghost || []); this.sel = null; this.isolate = false;
+    this.explode = st.explode || 0; if (this.explodeInput) this.explodeInput.value = String(this.explode);
+    this.cutOn = !!st.cut;
+    if (st.cut) this.setPlane(st.plane || 0, true); else { this.updateClip(); }
+    if (st.view) {
+      const d = new THREE.Vector3(...st.view.dir).normalize(); this.camera.up.set(...(st.view.up || [0, 1, 0]));
+      this.controls.target.set(0, 0, 0); this.camera.position.copy(d.multiplyScalar(this.fitDistance())); this.camera.lookAt(0, 0, 0); this.controls.update();
+    } else if (!st.cut) this.frameView();
+    this.applyVisibility(); this.paintControls(); this.renderPanelBody();
+    if (this.stepTitle) { this.stepTitle.textContent = st.name; this.stepCount.textContent = `Step ${i + 1} of ${this.organ.steps.length}`; this.stepText.textContent = st.text || ''; }
+  }
+  resetAll() {
+    if (this.organ.steps && this.organ.steps.length) { this.setStep(0); return; }
+    for (const p of this.parts.values()) p.visible = !(this.organ.hidden || []).includes(p.id);
+    this.ghost = new Set(); this.sel = null; this.isolate = false; this.explode = 0; if (this.explodeInput) this.explodeInput.value = '0';
+    this.cutOn = this.organ.cut !== false && !!(this.organ.planes && this.organ.planes.length);
+    this.setPlane(0, true); this.applyVisibility(); this.renderPanelBody();
   }
   turnOver() {
     const off = this.camera.position.clone().sub(this.controls.target); off.applyAxisAngle(this.camera.up, Math.PI);

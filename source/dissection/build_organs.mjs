@@ -42,6 +42,15 @@ async function buildOrgan(key, spec) {
   const report = [];
   const pending = [];
   for (const src of spec.sources) {
+    if (src.json) {   // world-space meshes prepared by a script in this folder (e.g. fitted vessels): {name: {v, t}}
+      const J = JSON.parse(fs.readFileSync(path.join(HERE, src.json), 'utf8'));
+      for (const [name, m] of Object.entries(J)) {
+        const rule = spec.parts.find(p => new RegExp(p.match).test(name) && p.file === src.json);
+        if (!rule) continue;
+        pending.push({ rule, name, src: { file: src.json }, P: Float32Array.from(m.v), I: Uint32Array.from(m.t) });
+      }
+      continue;
+    }
     const doc = await io.read(path.join(libRoot, src.file));
     await doc.transform(dequantize());
     for (const node of doc.getRoot().listNodes()) {
@@ -105,7 +114,7 @@ async function buildOrgan(key, spec) {
     report.push([rule.id, name, I.length / 3]);
   }
   const tris0 = report.reduce((a, r) => a + r[2], 0);
-  await out.transform(weld(), simplify({ simplifier: MeshoptSimplifier, ratio: spec.simplify.ratio, error: spec.simplify.error, lockBorder: false }), dedup(), prune());
+  await out.transform(weld(), ...(spec.simplify.ratio < 1 ? [simplify({ simplifier: MeshoptSimplifier, ratio: spec.simplify.ratio, error: spec.simplify.error, lockBorder: false })] : []), dedup(), prune());
   for (const node of out.getRoot().listNodes()) {   // closed (watertight) meshes get a solid cut face
     const prim = node.getMesh()?.listPrimitives()[0]; if (!prim) continue;
     const pa = prim.getAttribute('POSITION').getArray(), ia = prim.getIndices().getArray();

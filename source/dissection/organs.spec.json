@@ -739,5 +739,489 @@
    }
   ],
   "exclude": "posteroventral_putamen"
+ },
+ "lungs": {
+  "sources": [
+   {
+    "file": "VH_Male/v1.4/3d-vh-m-lung.glb"
+   },
+   {
+    "file": "VH_Male/v1.4/3d-vh-m-main-bronchus.glb"
+   },
+   {
+    "file": "VH_Male/v1.4/3d-vh-m-trachea.glb"
+   },
+   {
+    "file": "VH_Male/v1.4/3d-vh-m-blood-vasculature.glb",
+    "only": "pulmonary_(trunk|artery_[LR]|vein_[LR]_(sup|inf))$"
+   },
+   {
+    "json": "data/lung_vessels.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.3,
+   "error": 0.0008
+  },
+  "parts": [
+   {
+    "id": "right-apical-segment",
+    "match": "VH_M_right_apical_bronchopulmonary_segment$",
+    "color": "#f2a0a0",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "right-posterior-segment",
+    "match": "VH_M_right_posterior_bronchopulmonary_segment$",
+    "color": "#e57f7f",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "right-anterior-segment",
+    "match": "VH_M_right_anterior_bronchopulmonary_segment$",
+    "color": "#f7c1b5",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "right-lateral-segment",
+    "match": "VH_M_right_lateral_bronchopulmonary_segment$",
+    "color": "#b99be0",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "right-medial-segment",
+    "match": "VH_M_right_medial_bronchopulmonary_segment$",
+    "color": "#d6c2f2",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "right-superior-segment",
+    "match": "VH_M_right_superior_bronchopulmonary_segment$",
+    "color": "#f0c27a",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "right-medial-basal-segment",
+    "match": "VH_M_right_medial_basal_bronchopulmonary_segment$",
+    "color": "#c7e3a1",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "right-anterior-basal-segment",
+    "match": "VH_M_right_anterior_basal_bronchopulmonary_segment$",
+    "color": "#9fd39b",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "right-lateral-basal-segment",
+    "match": "VH_M_right_lateral_basal_bronchopulmonary_segment$",
+    "color": "#7dbf9a",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "right-posterior-basal-segment",
+    "match": "VH_M_right_posterior_basal_bronchopulmonary_segment$",
+    "color": "#a8d8c8",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-apical-segment",
+    "match": "VH_M_left_apical_bronchopulmonary_segment$",
+    "color": "#f2a0a0",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-posterior-segment",
+    "match": "VH_M_left_posterior_bronchopulmonary_segment$",
+    "color": "#e57f7f",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-anterior-segment",
+    "match": "VH_M_left_anterior_bronchopulmonary_segment$",
+    "color": "#f7c1b5",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-superior-lingular-segment",
+    "match": "VH_M_left_lingula_superior_bronchopulmonary_segment$",
+    "color": "#b99be0",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-inferior-lingular-segment",
+    "match": "VH_M_left_lingula_inferior_bronchopulmonary_segment$",
+    "color": "#d6c2f2",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-superior-segment",
+    "match": "VH_M_left_superior_bronchopulmonary_segment$",
+    "color": "#f0c27a",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-medial-basal-segment",
+    "match": "VH_M_left_medial_basal_bronchopulmonary_segment$",
+    "color": "#c7e3a1",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-anterior-basal-segment",
+    "match": "VH_M_left_anterior_basal_bronchopulmonary_segment$",
+    "color": "#9fd39b",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-lateral-basal-segment",
+    "match": "VH_M_left_lateral_basal_bronchopulmonary_segment$",
+    "color": "#7dbf9a",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "left-posterior-basal-segment",
+    "match": "VH_M_left_posetrior_basal_bronchopulmonary_segment$",
+    "color": "#a8d8c8",
+    "rough": 0.75,
+    "cap": true
+   },
+   {
+    "id": "trachea",
+    "match": "VH_M_trachea$",
+    "color": "#e9dccb",
+    "rough": 0.55
+   },
+   {
+    "id": "tracheal-cartilage",
+    "match": "VH_M_tracheal_cartilage$",
+    "color": "#cfe0e8",
+    "rough": 0.4
+   },
+   {
+    "id": "carina",
+    "match": "VH_M_carina$",
+    "color": "#e2cdb8"
+   },
+   {
+    "id": "right-main-bronchus",
+    "match": "VH_M_right_main_bronchus$",
+    "color": "#e9dccb"
+   },
+   {
+    "id": "left-main-bronchus",
+    "match": "VH_M_left_main_bronchus$",
+    "color": "#e9dccb"
+   },
+   {
+    "id": "main-bronchus-cartilage",
+    "match": "VH_M_cartilage_of_the_main_bronchus_[LR]$",
+    "color": "#cfe0e8",
+    "rough": 0.4
+   },
+   {
+    "id": "right-upper-lobar-bronchus",
+    "match": "VH_M_right_superior_lobar_bronchus$",
+    "color": "#efe4d4"
+   },
+   {
+    "id": "intermediate-bronchus",
+    "match": "VH_M_right_intermediate_bronchus$",
+    "color": "#efe4d4"
+   },
+   {
+    "id": "right-middle-lobar-bronchus",
+    "match": "VH_M_right_middle_lobar_bronchus$",
+    "color": "#efe4d4"
+   },
+   {
+    "id": "right-lower-lobar-bronchus",
+    "match": "VH_M_right_lower_lobar_bronchus$",
+    "color": "#efe4d4"
+   },
+   {
+    "id": "left-upper-lobar-bronchus",
+    "match": "VH_M_left_superior_lobar_bronchus$",
+    "color": "#efe4d4"
+   },
+   {
+    "id": "left-lower-lobar-bronchus",
+    "match": "VH_M_left_inferior_lobar_bronchus$",
+    "color": "#efe4d4"
+   },
+   {
+    "id": "lingular-bronchus",
+    "match": "VH_M_left_lingular_bronchus$",
+    "color": "#efe4d4"
+   },
+   {
+    "id": "right-segmental-bronchi",
+    "match": "VH_M_right_(apical|posterior|anterior|lateral|medial|superior|medial_basal|anterior_basal|lateral_basal)_bronchus$|VH_M_right_posterior_basal$",
+    "color": "#f5ecdf"
+   },
+   {
+    "id": "left-segmental-bronchi",
+    "match": "VH_M_left_(apical|anterior|superior|lingula_superior|lingula_inferior|medial_basal|anterior_basal|lateral_basal|posterior_basal)_bronchus$",
+    "color": "#f5ecdf"
+   },
+   {
+    "id": "bronchial-cartilage",
+    "match": "VH_M_cartilage_of_the_(lobar|tertiary)_bronchus_[LR]$",
+    "color": "#cfe0e8",
+    "rough": 0.4
+   },
+   {
+    "id": "right-hilum",
+    "match": "VH_M_hilum(_upper|_middle|_lower)?_R$",
+    "color": "#d9b9a6",
+    "optional": true
+   },
+   {
+    "id": "left-hilum",
+    "match": "VH_M_hilum(_upper|_lower)?_L$",
+    "color": "#d9b9a6",
+    "optional": true
+   },
+   {
+    "id": "pulmonary-trunk",
+    "match": "VH_M_pulmonary_trunk$",
+    "color": "#4767c9",
+    "rough": 0.45
+   },
+   {
+    "id": "right-pulmonary-artery",
+    "match": "VH_M_pulmonary_artery_R$",
+    "color": "#4767c9",
+    "rough": 0.45
+   },
+   {
+    "id": "left-pulmonary-artery",
+    "match": "VH_M_pulmonary_artery_L$",
+    "color": "#4767c9",
+    "rough": 0.45
+   },
+   {
+    "id": "right-pulmonary-veins",
+    "match": "VH_M_pulmonary_vein_R_(sup|inf)$",
+    "color": "#c8363e",
+    "rough": 0.45
+   },
+   {
+    "id": "left-pulmonary-veins",
+    "match": "VH_M_pulmonary_vein_L_(sup|inf)$",
+    "color": "#c8363e",
+    "rough": 0.45
+   },
+   {
+    "id": "right-segmental-arteries",
+    "match": "(artery) of right lung$",
+    "color": "#5a7ad6",
+    "rough": 0.45,
+    "file": "data/lung_vessels.json"
+   },
+   {
+    "id": "left-segmental-arteries",
+    "match": "(artery) of left lung$",
+    "color": "#5a7ad6",
+    "rough": 0.45,
+    "file": "data/lung_vessels.json"
+   },
+   {
+    "id": "right-segmental-veins",
+    "match": "vein of right lung$",
+    "color": "#d24b52",
+    "rough": 0.45,
+    "file": "data/lung_vessels.json"
+   },
+   {
+    "id": "left-segmental-veins",
+    "match": "vein of left lung$",
+    "color": "#d24b52",
+    "rough": 0.45,
+    "file": "data/lung_vessels.json"
+   }
+  ]
+ },
+ "alveoli": {
+  "sources": [
+   {
+    "json": "data/alveoli.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0.0
+  },
+  "parts": [
+   {
+    "id": "terminal-bronchiole",
+    "match": "^terminal-bronchiole$",
+    "color": "#e7d6c2",
+    "file": "data/alveoli.json",
+    "cap": true
+   },
+   {
+    "id": "smooth-muscle",
+    "match": "^smooth-muscle$",
+    "color": "#c46f6a",
+    "file": "data/alveoli.json",
+    "cap": true
+   },
+   {
+    "id": "respiratory-bronchiole",
+    "match": "^respiratory-bronchiole$",
+    "color": "#efdcc8",
+    "file": "data/alveoli.json",
+    "cap": true
+   },
+   {
+    "id": "alveolar-duct",
+    "match": "^alveolar-duct$",
+    "color": "#f2e1cf",
+    "file": "data/alveoli.json",
+    "cap": true
+   },
+   {
+    "id": "alveolar-sac",
+    "match": "^alveolar-sac$",
+    "color": "#f5e4d2",
+    "file": "data/alveoli.json",
+    "cap": true
+   },
+   {
+    "id": "alveoli",
+    "match": "^alveoli$",
+    "color": "#f3c9bd",
+    "file": "data/alveoli.json",
+    "cap": true
+   },
+   {
+    "id": "pulmonary-arteriole",
+    "match": "^pulmonary-arteriole$",
+    "color": "#4a6bd0",
+    "file": "data/alveoli.json",
+    "cap": true,
+    "rough": 0.45
+   },
+   {
+    "id": "capillaries",
+    "match": "^capillaries$",
+    "color": "#b8434c",
+    "file": "data/alveoli.json",
+    "cap": true,
+    "rough": 0.45
+   },
+   {
+    "id": "pulmonary-venule",
+    "match": "^pulmonary-venule$",
+    "color": "#c8363e",
+    "file": "data/alveoli.json",
+    "cap": true,
+    "rough": 0.45
+   }
+  ]
+ },
+ "blood-air-barrier": {
+  "sources": [
+   {
+    "json": "data/barrier.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0.0
+  },
+  "parts": [
+   {
+    "id": "surfactant",
+    "match": "^surfactant$",
+    "color": "#e9f2c4",
+    "file": "data/barrier.json",
+    "cap": true,
+    "opacity": 0.75
+   },
+   {
+    "id": "type-1-pneumocyte",
+    "match": "^type-1-pneumocyte$",
+    "color": "#f0b9b0",
+    "file": "data/barrier.json",
+    "cap": true
+   },
+   {
+    "id": "basement-membrane",
+    "match": "^basement-membrane$",
+    "color": "#d9cfa3",
+    "file": "data/barrier.json",
+    "cap": true
+   },
+   {
+    "id": "endothelium",
+    "match": "^endothelium$",
+    "color": "#e79a8d",
+    "file": "data/barrier.json",
+    "cap": true
+   },
+   {
+    "id": "capillary-lumen",
+    "match": "^capillary-lumen$",
+    "color": "#f6d4cf",
+    "file": "data/barrier.json",
+    "cap": true,
+    "opacity": 0.35
+   },
+   {
+    "id": "red-blood-cell",
+    "match": "^red-blood-cell$",
+    "color": "#c3262f",
+    "file": "data/barrier.json",
+    "cap": true
+   },
+   {
+    "id": "type-2-pneumocyte",
+    "match": "^type-2-pneumocyte$",
+    "color": "#d98fb0",
+    "file": "data/barrier.json",
+    "cap": true
+   },
+   {
+    "id": "lamellar-bodies",
+    "match": "^lamellar-bodies$",
+    "color": "#f6f0c8",
+    "file": "data/barrier.json",
+    "cap": true
+   },
+   {
+    "id": "alveolar-macrophage",
+    "match": "^alveolar-macrophage$",
+    "color": "#a98bc9",
+    "file": "data/barrier.json",
+    "cap": true
+   },
+   {
+    "id": "interstitium",
+    "match": "^interstitium$",
+    "color": "#efe2c2",
+    "file": "data/barrier.json",
+    "cap": true
+   }
+  ]
  }
 }
