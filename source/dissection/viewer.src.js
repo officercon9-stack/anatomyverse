@@ -327,13 +327,27 @@ class OrganView {
     for (const pt of this.parts.values()) if (pt.cap) { pt.cap.position.copy(q); pt.cap.quaternion.copy(quat); pt.cap.visible = this.cutOn && pt.visible; }
     this.requestRender(); this.labelsSoon(60);
   }
+  // centre and distance factor that frame the given parts; size = how far their box reaches across the view
+  // direction, so an end-on view of a long part frames its cross-section
+  focusFrame(ids, d) {
+    const b = new THREE.Box3(); for (const id of ids) { const q = this.parts.get(id); if (q) { q.mesh.geometry.computeBoundingBox(); b.union(q.mesh.geometry.boundingBox); } }
+    if (b.isEmpty()) return null;
+    const tgt = b.getCenter(new THREE.Vector3()), dn = d.clone().normalize(); let r = 0;
+    for (let k = 0; k < 8; k++) { const c = new THREE.Vector3(k & 1 ? b.max.x : b.min.x, k & 2 ? b.max.y : b.min.y, k & 4 ? b.max.z : b.min.z).sub(tgt); r = Math.max(r, c.sub(dn.clone().multiplyScalar(c.dot(dn))).length()); }
+    return { tgt, scale: Math.max(0.12, 1.35 * r / this.radius) };
+  }
   frameView() {
     const { n, up } = this.plane;
-    const dist = this.fitDistance();
-    this.controls.target.set(0, 0, 0);
+    let dist = this.fitDistance(); const tgt = new THREE.Vector3();
+    const spec = this.organ.planes && this.organ.planes[this.planeIdx];
+    if (this.cutOn && spec && spec.focus) {   // a plane may frame its own cut (e.g. across a long limb, seen end-on)
+      const f = this.focusFrame(spec.focus, n); if (f) { tgt.copy(f.tgt); dist *= f.scale; }
+      if (spec.zoom) dist /= spec.zoom;
+    }
+    this.controls.target.copy(tgt);
     this.camera.up.copy(up);
-    this.camera.position.copy(n).multiplyScalar(dist);
-    this.camera.lookAt(0, 0, 0); this.controls.update();
+    this.camera.position.copy(tgt).addScaledVector(n, dist);
+    this.camera.lookAt(tgt); this.controls.update();
     this.requestRender(); this.labelsSoon(80);
   }
   fitDistance() {
@@ -557,7 +571,15 @@ class OrganView {
     const row = el('div', 'dx-row');
     const cut = this.cutBtn = el('button', 'dx-btn', 'Cut'); cut.onclick = () => { this.cutOn = !this.cutOn; this.updateClip(); this.applyVisibility(); this.paintControls(); };
     row.appendChild(cut);
-    this.planeBtns = this.organ.planes.map((pl, i) => { const b = el('button', 'dx-btn', pl.name); b.onclick = () => { this.cutOn = true; this.setPlane(i); this.applyVisibility(); }; row.appendChild(b); return b; });
+    this.planeBtns = this.organ.planes.map((pl, i) => { const b = el('button', 'dx-btn', pl.name); b.onclick = () => {
+        this.cutOn = true;
+        if (pl.hide) {   // a plane with its own scene: start from the default parts, then clear what hides the cut
+          const hidden = new Set([...(this.organ.hidden || []), ...pl.hide]);
+          for (const q of this.parts.values()) q.visible = !hidden.has(q.id);
+          this.ghost = new Set();
+        }
+        this.setPlane(i); this.applyVisibility(); this.renderPanelBody();
+      }; row.appendChild(b); return b; });
     const lab = this.labBtn = el('button', 'dx-btn', 'Labels'); lab.onclick = () => { this.labelsOn = !this.labelsOn; this.paintControls(); this.layoutLabels(); };
     row.appendChild(lab);
     const flip = el('button', 'dx-btn', 'Turn over'); flip.title = 'View the other face'; flip.onclick = () => this.turnOver(); row.appendChild(flip);
@@ -600,10 +622,8 @@ class OrganView {
       const d = st.view ? new THREE.Vector3(...st.view.dir).normalize() : this.camera.position.clone().sub(this.controls.target).normalize();
       if (st.view) this.camera.up.set(...(st.view.up || [0, 1, 0]));
       let tgt = new THREE.Vector3(), dist = this.fitDistance();
-      if (st.focus) {   // frame a group of parts instead of the whole organ
-        const b = new THREE.Box3(); for (const id of st.focus) { const q = this.parts.get(id); if (q) { q.mesh.geometry.computeBoundingBox(); b.union(q.mesh.geometry.boundingBox); } }
-        if (!b.isEmpty()) { tgt = b.getCenter(new THREE.Vector3()); dist *= Math.max(0.25, 1.35 * b.getSize(new THREE.Vector3()).length() / 2 / this.radius); }
-      }
+      if (st.focus) { const f = this.focusFrame(st.focus, d); if (f) { tgt = f.tgt; dist *= f.scale; } }   // frame a group of parts instead of the whole organ
+      if (st.zoom) dist /= st.zoom;
       this.controls.target.copy(tgt); this.camera.position.copy(tgt).add(d.multiplyScalar(dist)); this.camera.lookAt(tgt); this.controls.update();
     } else if (!st.cut) this.frameView();
     this.applyVisibility(); this.paintControls(); this.renderPanelBody();

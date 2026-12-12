@@ -3530,5 +3530,2050 @@
     "cap": true
    }
   ]
+ },
+ "upper-limb": {
+  "sources": [
+   {
+    "json": "data/upper_limb.json"
+   },
+   {
+    "file": "@repo/models/anatomyverse-limbs.glb",
+    "only": "_R$|_R__"
+   },
+   {
+    "file": "@repo/models/zanatomy-joints-upper.glb",
+    "only": "_r_1$"
+   },
+   {
+    "file": "@repo/models/zanatomy-bursae.glb",
+    "only": "_r_1$"
+   },
+   {
+    "file": "@repo/models/zanatomy-nerves-r2.glb",
+    "only": "^zn_(musculocutaneous|axillary|radial|median|ulnar)_r$"
+   },
+   {
+    "file": "@repo/models/anatomyverse-limbsupply-r2.glb",
+    "only": "^(axillary|brachial|radial|ulnar)_artery_R$|^(axillary|cephalic|basilic)_vein_R$"
+   },
+   {
+    "file": "@repo/models/anatomyverse-organs.glb",
+    "only": "^subclavian_(artery|vein)_R$"
+   },
+   {
+    "file": "@repo/models/zanatomy-lymph-upper.glb",
+    "only": "_r_1$"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.7,
+   "error": 0.0008
+  },
+  "parts": [
+   {
+    "id": "skin",
+    "match": "^ul_skin_R$",
+    "file": "data/upper_limb.json",
+    "color": "#e2b79c",
+    "cap": false
+   },
+   {
+    "id": "trapezius",
+    "match": "^m_trapezius_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "latissimus-dorsi",
+    "match": "^m_latissimus-dorsi_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "pectoralis-major",
+    "match": "^m_pectoralis-major_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "serratus-anterior",
+    "match": "^m_serratus-anterior_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "pectoralis-minor",
+    "match": "^m_pectoralis-minor_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "subclavius",
+    "match": "^m_subclavius_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "rhomboid-major",
+    "match": "^m_rhomboid-major_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "rhomboid-minor",
+    "match": "^m_rhomboid-minor_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "levator-scapulae",
+    "match": "^m_levator-scapulae_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "deltoid",
+    "match": "^m_deltoid_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "supraspinatus",
+    "match": "^m_supraspinatus_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "infraspinatus",
+    "match": "^m_infraspinatus_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "teres-minor",
+    "match": "^m_teres-minor_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "subscapularis",
+    "match": "^m_subscapularis_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "teres-major",
+    "match": "^m_teres-major_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "biceps-brachii",
+    "match": "^m_biceps-brachii_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "coracobrachialis",
+    "match": "^m_coracobrachialis_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "brachialis",
+    "match": "^m_brachialis_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "triceps-brachii",
+    "match": "^m_triceps-brachii_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "anconeus",
+    "match": "^m_anconeus_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "pronator-teres",
+    "match": "^m_pronator-teres_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-carpi-radialis",
+    "match": "^m_flexor-carpi-radialis_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "palmaris-longus",
+    "match": "^m_palmaris-longus_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-carpi-ulnaris",
+    "match": "^m_flexor-carpi-ulnaris_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-digitorum-superficialis",
+    "match": "^m_flexor-digitorum-superficialis_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-digitorum-profundus",
+    "match": "^m_flexor-digitorum-profundus_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-pollicis-longus",
+    "match": "^m_flexor-pollicis-longus_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "pronator-quadratus",
+    "match": "^m_pronator-quadratus_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "brachioradialis",
+    "match": "^m_brachioradialis_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-carpi-radialis-longus",
+    "match": "^m_extensor-carpi-radialis-longus_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-carpi-radialis-brevis",
+    "match": "^m_extensor-carpi-radialis-brevis_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-digitorum",
+    "match": "^m_extensor-digitorum_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-digiti-minimi",
+    "match": "^m_extensor-digiti-minimi_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "supinator",
+    "match": "^m_supinator_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "abductor-pollicis-longus",
+    "match": "^m_abductor-pollicis-longus_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-pollicis-brevis",
+    "match": "^m_extensor-pollicis-brevis_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-pollicis-longus",
+    "match": "^m_extensor-pollicis-longus_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-indicis",
+    "match": "^m_extensor-indicis_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "abductor-pollicis-brevis",
+    "match": "^m_abductor-pollicis-brevis_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-pollicis-brevis",
+    "match": "^m_flexor-pollicis-brevis_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "opponens-pollicis",
+    "match": "^m_opponens-pollicis_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "adductor-pollicis",
+    "match": "^m_adductor-pollicis_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "abductor-digiti-minimi-hand",
+    "match": "^m_abductor-digiti-minimi-hand_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-digiti-minimi-brevis-hand",
+    "match": "^m_flexor-digiti-minimi-brevis-hand_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "opponens-digiti-minimi-hand",
+    "match": "^m_opponens-digiti-minimi-hand_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "lumbricals-hand",
+    "match": "^m_lumbricals-hand_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "dorsal-interossei-hand",
+    "match": "^m_dorsal-interossei-hand_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "palmar-interossei-hand",
+    "match": "^m_palmar-interossei-hand_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "t-trapezius",
+    "match": "^t_trapezius_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-latissimus-dorsi",
+    "match": "^t_latissimus-dorsi_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-pectoralis-major",
+    "match": "^t_pectoralis-major_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-pectoralis-minor",
+    "match": "^t_pectoralis-minor_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-subclavius",
+    "match": "^t_subclavius_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-rhomboid-major",
+    "match": "^t_rhomboid-major_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-deltoid",
+    "match": "^t_deltoid_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-supraspinatus",
+    "match": "^t_supraspinatus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-teres-minor",
+    "match": "^t_teres-minor_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-subscapularis",
+    "match": "^t_subscapularis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-biceps-brachii",
+    "match": "^t_biceps-brachii_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-coracobrachialis",
+    "match": "^t_coracobrachialis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-brachialis",
+    "match": "^t_brachialis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-anconeus",
+    "match": "^t_anconeus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-pronator-teres",
+    "match": "^t_pronator-teres_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-palmaris-longus",
+    "match": "^t_palmaris-longus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-flexor-carpi-ulnaris",
+    "match": "^t_flexor-carpi-ulnaris_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-flexor-digitorum-superficialis",
+    "match": "^t_flexor-digitorum-superficialis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-flexor-digitorum-profundus",
+    "match": "^t_flexor-digitorum-profundus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-pronator-quadratus",
+    "match": "^t_pronator-quadratus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-supinator",
+    "match": "^t_supinator_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-extensor-indicis",
+    "match": "^t_extensor-indicis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-abductor-pollicis-brevis",
+    "match": "^t_abductor-pollicis-brevis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-flexor-pollicis-brevis",
+    "match": "^t_flexor-pollicis-brevis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-opponens-pollicis",
+    "match": "^t_opponens-pollicis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-adductor-pollicis",
+    "match": "^t_adductor-pollicis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-flexor-digiti-minimi-brevis-hand",
+    "match": "^t_flexor-digiti-minimi-brevis-hand_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-opponens-digiti-minimi-hand",
+    "match": "^t_opponens-digiti-minimi-hand_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-lumbricals-hand",
+    "match": "^t_lumbricals-hand_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-dorsal-interossei-hand",
+    "match": "^t_dorsal-interossei-hand_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "clavicle",
+    "match": "^b_clavicle_R$",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "scapula",
+    "match": "^b_scapula_R$",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "humerus",
+    "match": "^b_humerus_R$",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "radius",
+    "match": "^b_radius_R$",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "ulna",
+    "match": "^b_ulna_R$",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "scaphoid",
+    "match": "^b_hand-bones_R__scaphoid$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "lunate",
+    "match": "^b_hand-bones_R__lunate$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "triquetrum",
+    "match": "^b_hand-bones_R__triquetrum$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "pisiform",
+    "match": "^b_hand-bones_R__pisiform$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "trapezium",
+    "match": "^b_hand-bones_R__trapezium$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "trapezoid",
+    "match": "^b_hand-bones_R__trapezoid$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "capitate",
+    "match": "^b_hand-bones_R__capitate$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "hamate",
+    "match": "^b_hand-bones_R__hamate$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "metacarpals",
+    "match": "^b_hand-bones_R__metacarpal-",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "phalanges",
+    "match": "^b_hand-bones_R__.*phalanx",
+    "color": "#e9dfc8",
+    "cap": true
+   },
+   {
+    "id": "sc-joint",
+    "match": "^zj_(sternoclavicular_joint_capsule)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "ac-joint",
+    "match": "^zj_(acromioclavicular_joint_capsule)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "shoulder-capsule",
+    "match": "^zj_(glenohumeral_joint_capsule)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7,
+    "opacity": 0.75
+   },
+   {
+    "id": "glenoid-labrum",
+    "match": "^zj_(glenoid_labrum)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "gh-ligaments",
+    "match": "^zj_((middle|inferior)_glenohumeral_ligament)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "elbow-capsule",
+    "match": "^zj_(elbow_joint_capsule)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7,
+    "opacity": 0.75
+   },
+   {
+    "id": "ucl-elbow",
+    "match": "^zj_(ulnar_collateral_ligament_of_elbow)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "rcl-elbow",
+    "match": "^zj_(radial_collateral_ligament_of_elbow)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "annular-ligament",
+    "match": "^zj_(annular_ligament_of_radius)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "wrist-capsule",
+    "match": "^zj_(radiocarpal_joint_capsule)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7,
+    "opacity": 0.75
+   },
+   {
+    "id": "palmar-wrist-ligaments",
+    "match": "^zj_((radiate_carpal|radioscaphocapitate|ulnolunate|ulnotriquetral|pisotriquetral|palmar_carpometacarpal)_ligaments?)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "dorsal-wrist-ligaments",
+    "match": "^zj_((dorsal_radiocarpal|dorsal_intercarpal|dorsal_carpometacarpal)_ligaments?)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "collateral-wrist-ligaments",
+    "match": "^zj_((radial|ulnar)_collateral_ligament_of_wrist|scaphotrapeziotrapezoidal_ligament)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "finger-joints",
+    "match": "^zj_((metacarpophalangeal_joint_capsules|collateral_metacarpophalangeal_ligaments|proximal_interphalangeal_joint_capsules_hand|distal_interphalangeal_joint_capsules_hand|collateral_interphalangeal_ligaments_hand|palmar_interphalangeal_ligaments|deep_transverse_metacarpal_ligament))_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "flexor-retinaculum",
+    "match": "^f_flexor-retinaculum_R$",
+    "color": "#cfd6cf",
+    "cap": true
+   },
+   {
+    "id": "interosseous-membrane",
+    "match": "^f_interosseous-membrane-forearm_R$",
+    "color": "#cfd6cf",
+    "cap": false
+   },
+   {
+    "id": "subacromial-bursa",
+    "match": "^zj_subacromial_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "subdeltoid-bursa",
+    "match": "^zj_subdeltoid_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "subcutaneous-acromial-bursa",
+    "match": "^zj_subcutaneous_acromial_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "coracobrachial-bursa",
+    "match": "^zj_coracobrachial_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "infraspinatus-bursa",
+    "match": "^zj_subtendinous_bursa_of_infraspinatus_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "teres-major-bursa",
+    "match": "^zj_subtendinous_bursa_of_teres_major_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "triceps-bursa",
+    "match": "^zj_subtendinous_bursa_of_triceps_brachii_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "bicipitoradial-bursa",
+    "match": "^zj_bicipitoradial_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "brachial-plexus",
+    "match": "^ul_brachial_plexus_R$",
+    "file": "data/upper_limb.json",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "musculocutaneous-nerve",
+    "match": "^zn_musculocutaneous_r$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "axillary-nerve",
+    "match": "^zn_axillary_r$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "radial-nerve",
+    "match": "^zn_radial_r$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "median-nerve",
+    "match": "^zn_median_r$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "ulnar-nerve",
+    "match": "^zn_ulnar_r$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "subclavian-artery",
+    "match": "^subclavian_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "axillary-artery",
+    "match": "^axillary_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "brachial-artery",
+    "match": "^brachial_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "radial-artery",
+    "match": "^radial_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "ulnar-artery",
+    "match": "^ulnar_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "subclavian-vein",
+    "match": "^subclavian_vein_R$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "axillary-vein",
+    "match": "^axillary_vein_R$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "cephalic-vein",
+    "match": "^cephalic_vein_R$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "basilic-vein",
+    "match": "^basilic_vein_R$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "apical-nodes",
+    "match": "^zj_apical_axillary_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "central-nodes",
+    "match": "^zj_central_axillary_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "lateral-nodes",
+    "match": "^zj_lateral_axillary_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "anterior-nodes",
+    "match": "^zj_anterior_axillary_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "posterior-nodes",
+    "match": "^zj_posterior_axillary_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "infraclavicular-nodes",
+    "match": "^zj_infraclavicular_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "brachial-nodes",
+    "match": "^zj_brachial_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "cubital-nodes",
+    "match": "^zj_(cubital|supratrochlear)_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   }
+  ]
+ },
+ "lower-limb": {
+  "sources": [
+   {
+    "json": "data/lower_limb.json"
+   },
+   {
+    "file": "@repo/models/anatomyverse-limbs.glb",
+    "only": "_R$|_R__"
+   },
+   {
+    "file": "@repo/models/zanatomy-limbbones.glb",
+    "only": "^za_femur_2__"
+   },
+   {
+    "file": "@repo/models/zanatomy-joints-lower.glb",
+    "only": "_r_1$"
+   },
+   {
+    "file": "@repo/models/zanatomy-bursae.glb",
+    "only": "_r_1$"
+   },
+   {
+    "file": "@repo/models/zanatomy-nerves-r2.glb",
+    "only": "^zn_(femoral|sciatic|tibial|common_fibular)_r$"
+   },
+   {
+    "file": "@repo/models/anatomyverse-limbsupply-r2.glb",
+    "only": "^(femoral|popliteal|anterior_tibial|posterior_tibial)_artery_R$|^(femoral|great_saphenous)_vein_R$|^saphenous_nerve_R$"
+   },
+   {
+    "file": "@repo/models/anatomyverse-organs.glb",
+    "only": "^(common_iliac_R|external_iliac_artery_R|iliac_veins_R)$"
+   },
+   {
+    "file": "@repo/models/zanatomy-lymph-lower.glb",
+    "only": "_r_1$"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.7,
+   "error": 0.0008
+  },
+  "parts": [
+   {
+    "id": "skin",
+    "match": "^ll_skin_R$",
+    "file": "data/lower_limb.json",
+    "color": "#e2b79c",
+    "cap": false
+   },
+   {
+    "id": "gluteus-maximus",
+    "match": "^m_gluteus-maximus_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "gluteus-medius",
+    "match": "^m_gluteus-medius_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "gluteus-minimus",
+    "match": "^m_gluteus-minimus_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "tensor-fasciae-latae",
+    "match": "^m_tensor-fasciae-latae_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "piriformis",
+    "match": "^m_piriformis_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "gemellus-superior",
+    "match": "^m_gemellus-superior_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "obturator-internus",
+    "match": "^m_obturator-internus_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "gemellus-inferior",
+    "match": "^m_gemellus-inferior_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "quadratus-femoris",
+    "match": "^m_quadratus-femoris_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "obturator-externus",
+    "match": "^m_obturator-externus_R$",
+    "color": "#b8574e",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "psoas-major",
+    "match": "^m_psoas-major_R$",
+    "color": "#b0524a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "iliacus",
+    "match": "^m_iliacus_R$",
+    "color": "#b0524a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "sartorius",
+    "match": "^m_sartorius_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "rectus-femoris",
+    "match": "^m_rectus-femoris_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "vastus-lateralis",
+    "match": "^m_vastus-lateralis_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "vastus-medialis",
+    "match": "^m_vastus-medialis_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "vastus-intermedius",
+    "match": "^m_vastus-intermedius_R$",
+    "color": "#c4655a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "pectineus",
+    "match": "^m_pectineus_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "adductor-longus",
+    "match": "^m_adductor-longus_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "adductor-brevis",
+    "match": "^m_adductor-brevis_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "adductor-magnus",
+    "match": "^m_adductor-magnus_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "gracilis",
+    "match": "^m_gracilis_R$",
+    "color": "#c25b52",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "biceps-femoris",
+    "match": "^m_biceps-femoris_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "semitendinosus",
+    "match": "^m_semitendinosus_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "semimembranosus",
+    "match": "^m_semimembranosus_R$",
+    "color": "#b4544c",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "tibialis-anterior",
+    "match": "^m_tibialis-anterior_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-digitorum-longus",
+    "match": "^m_extensor-digitorum-longus_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-hallucis-longus",
+    "match": "^m_extensor-hallucis-longus_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "fibularis-tertius",
+    "match": "^m_fibularis-tertius_R$",
+    "color": "#c9705f",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "fibularis-longus",
+    "match": "^m_fibularis-longus_R$",
+    "color": "#bf6457",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "fibularis-brevis",
+    "match": "^m_fibularis-brevis_R$",
+    "color": "#bf6457",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "gastrocnemius",
+    "match": "^m_gastrocnemius_R$",
+    "color": "#b85a50",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "soleus",
+    "match": "^m_soleus_R$",
+    "color": "#b85a50",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "plantaris",
+    "match": "^m_plantaris_R$",
+    "color": "#b85a50",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "popliteus",
+    "match": "^m_popliteus_R$",
+    "color": "#b85a50",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "tibialis-posterior",
+    "match": "^m_tibialis-posterior_R$",
+    "color": "#b85a50",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-digitorum-longus",
+    "match": "^m_flexor-digitorum-longus_R$",
+    "color": "#b85a50",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-hallucis-longus",
+    "match": "^m_flexor-hallucis-longus_R$",
+    "color": "#b85a50",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "extensor-digitorum-brevis",
+    "match": "^m_extensor-digitorum-brevis_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "abductor-hallucis",
+    "match": "^m_abductor-hallucis_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-digitorum-brevis",
+    "match": "^m_flexor-digitorum-brevis_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "abductor-digiti-minimi-foot",
+    "match": "^m_abductor-digiti-minimi-foot_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-accessorius",
+    "match": "^m_flexor-accessorius_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "lumbricals-foot",
+    "match": "^m_lumbricals-foot_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-hallucis-brevis",
+    "match": "^m_flexor-hallucis-brevis_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "adductor-hallucis",
+    "match": "^m_adductor-hallucis_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "flexor-digiti-minimi-brevis-foot",
+    "match": "^m_flexor-digiti-minimi-brevis-foot_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "dorsal-interossei-foot",
+    "match": "^m_dorsal-interossei-foot_R$",
+    "color": "#cf7d6a",
+    "cap": true,
+    "rough": 0.75
+   },
+   {
+    "id": "calcaneal-tendon",
+    "match": "^m_calcaneal-tendon_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-gluteus-maximus",
+    "match": "^t_gluteus-maximus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-gluteus-medius",
+    "match": "^t_gluteus-medius_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-gluteus-minimus",
+    "match": "^t_gluteus-minimus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-tensor-fasciae-latae",
+    "match": "^t_tensor-fasciae-latae_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-piriformis",
+    "match": "^t_piriformis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-obturator-internus",
+    "match": "^t_obturator-internus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-gemellus-inferior",
+    "match": "^t_gemellus-inferior_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-psoas-major",
+    "match": "^t_psoas-major_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-sartorius",
+    "match": "^t_sartorius_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-vastus-lateralis",
+    "match": "^t_vastus-lateralis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-vastus-intermedius",
+    "match": "^t_vastus-intermedius_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-adductor-longus",
+    "match": "^t_adductor-longus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-adductor-brevis",
+    "match": "^t_adductor-brevis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-adductor-magnus",
+    "match": "^t_adductor-magnus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-gracilis",
+    "match": "^t_gracilis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-biceps-femoris",
+    "match": "^t_biceps-femoris_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-semitendinosus",
+    "match": "^t_semitendinosus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-semimembranosus",
+    "match": "^t_semimembranosus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-fibularis-longus",
+    "match": "^t_fibularis-longus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-soleus",
+    "match": "^t_soleus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-plantaris",
+    "match": "^t_plantaris_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-popliteus",
+    "match": "^t_popliteus_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-tibialis-posterior",
+    "match": "^t_tibialis-posterior_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-extensor-digitorum-brevis",
+    "match": "^t_extensor-digitorum-brevis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-flexor-digitorum-brevis",
+    "match": "^t_flexor-digitorum-brevis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-lumbricals-foot",
+    "match": "^t_lumbricals-foot_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-flexor-hallucis-brevis",
+    "match": "^t_flexor-hallucis-brevis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-adductor-hallucis",
+    "match": "^t_adductor-hallucis_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-flexor-digiti-minimi-brevis-foot",
+    "match": "^t_flexor-digiti-minimi-brevis-foot_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "t-dorsal-interossei-foot",
+    "match": "^t_dorsal-interossei-foot_R$",
+    "color": "#eee3cb",
+    "cap": true,
+    "rough": 0.6
+   },
+   {
+    "id": "femur",
+    "match": "^za_femur_2__",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "hip-bone",
+    "match": "^b_hip-bone_R$",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "patella",
+    "match": "^b_patella_R$",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "tibia",
+    "match": "^b_tibia_R$",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "fibula",
+    "match": "^b_fibula_R$",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "calcaneus",
+    "match": "^b_foot-bones_R__calcaneus$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "talus",
+    "match": "^b_foot-bones_R__talus$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "navicular",
+    "match": "^b_foot-bones_R__navicular$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "cuboid",
+    "match": "^b_foot-bones_R__cuboid$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "medial-cuneiform",
+    "match": "^b_foot-bones_R__medial-cuneiform$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "intermediate-cuneiform",
+    "match": "^b_foot-bones_R__intermediate-cuneiform$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "lateral-cuneiform",
+    "match": "^b_foot-bones_R__lateral-cuneiform$",
+    "color": "#e6dcc4",
+    "cap": true
+   },
+   {
+    "id": "metatarsals",
+    "match": "^b_foot-bones_R__metatarsal-",
+    "color": "#ece2cc",
+    "cap": true
+   },
+   {
+    "id": "toe-phalanges",
+    "match": "^b_foot-bones_R__.*phalanx",
+    "color": "#e9dfc8",
+    "cap": true
+   },
+   {
+    "id": "sesamoids",
+    "match": "^b_foot-bones_R__.*sesamoid",
+    "color": "#e9dfc8",
+    "cap": true
+   },
+   {
+    "id": "acetabular-labrum",
+    "match": "^zj_(acetabular_labrum)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "transverse-acetabular-ligament",
+    "match": "^zj_(transverse_acetabular_ligament)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "obturator-membrane",
+    "match": "^zj_(obturator_membrane)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "pelvic-ligaments",
+    "match": "^zj_((anterior_sacro_iliac|posterior_sacro_iliac|sacrotuberous)_ligament)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "knee-capsule",
+    "match": "^zj_(knee_joint_capsule)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7,
+    "opacity": 0.7
+   },
+   {
+    "id": "medial-meniscus",
+    "match": "^zj_(medial_meniscus)_r_1$",
+    "color": "#d9d3b8",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "lateral-meniscus",
+    "match": "^zj_(lateral_meniscus)_r_1$",
+    "color": "#d9d3b8",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "meniscal-ligaments",
+    "match": "^zj_((transverse_ligament_of_knee|meniscotibial_ligaments))_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "posterior-knee-ligaments",
+    "match": "^zj_((arcuate_popliteal|oblique_popliteal|popliteofibular)_ligament)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "infrapatellar-fat-pad",
+    "match": "^zj_(infrapatellar_fat_pad)_r_1$",
+    "color": "#e8d38a",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "tibiofibular-joints",
+    "match": "^zj_((anterior_tibiofibular_ligament|posterior_tibiofibular_ligament|superior_tibiofibular_joint_capsule))_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "deltoid-ligament",
+    "match": "^zj_(tibionavicular_ligament)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "talocalcaneal-ligament",
+    "match": "^zj_(talocalcaneal_interosseous_ligament)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "tmt-ligaments",
+    "match": "^zj_((dorsal|plantar)_tarsometatarsal_ligaments)_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "toe-joints",
+    "match": "^zj_((metatarsophalangeal_joint_capsules|collateral_metatarsophalangeal_ligaments|plantar_metatarsophalangeal_ligaments|proximal_interphalangeal_joint_capsules_foot|distal_interphalangeal_joint_capsules_foot|great_toe_interphalangeal_joint_capsule|collateral_interphalangeal_ligaments_foot|plantar_interphalangeal_ligaments))_r_1$",
+    "color": "#cfd6cf",
+    "cap": true,
+    "rough": 0.7
+   },
+   {
+    "id": "mcl",
+    "match": "^f_medial-collateral-ligament_R$|^zj_deep_medial_collateral_ligament_r_1$",
+    "color": "#cfd6cf",
+    "cap": true
+   },
+   {
+    "id": "acl",
+    "match": "^f_anterior-cruciate-ligament_R$",
+    "color": "#cfd6cf",
+    "cap": true
+   },
+   {
+    "id": "pcl",
+    "match": "^f_posterior-cruciate-ligament_R$",
+    "color": "#cfd6cf",
+    "cap": true
+   },
+   {
+    "id": "lcl",
+    "match": "^f_lateral-collateral-ligament_R$",
+    "color": "#cfd6cf",
+    "cap": true
+   },
+   {
+    "id": "patellar-ligament",
+    "match": "^f_patellar-ligament_R$",
+    "color": "#cfd6cf",
+    "cap": true
+   },
+   {
+    "id": "long-plantar-ligament",
+    "match": "^f_long-plantar-ligament_R$",
+    "color": "#cfd6cf",
+    "cap": true
+   },
+   {
+    "id": "inguinal-ligament",
+    "match": "^f_inguinal-ligament_R$",
+    "color": "#cfd6cf",
+    "cap": true
+   },
+   {
+    "id": "iliotibial-tract",
+    "match": "^f_iliotibial-tract_R$",
+    "color": "#cfd6cf",
+    "cap": true
+   },
+   {
+    "id": "interosseous-membrane-leg",
+    "match": "^f_interosseous-membrane-leg_R$",
+    "color": "#cfd6cf",
+    "cap": false
+   },
+   {
+    "id": "prepatellar-bursae",
+    "match": "^zj_(subcutaneous|subfascial|subtendinous)_prepatellar_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "infrapatellar-bursae",
+    "match": "^zj_(subcutaneous_infrapatellar|deep_infrapatellar|subcutaneous)_bursa(_of_tibial_tuberosity)?_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "suprapatellar-bursa",
+    "match": "^zj_suprapatellar_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "anserine-bursa",
+    "match": "^zj_anserine_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "semimembranosus-bursa",
+    "match": "^zj_semimembranosus_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "gastrocnemius-bursae",
+    "match": "^zj_(lateral|medial)_subtendinous_bursa_of_gastrocnemius_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "biceps-femoris-bursae",
+    "match": "^zj_(inferior_subtendinous|superior)_bursa_of_biceps_femoris_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "trochanteric-bursae",
+    "match": "^zj_(subcutaneous_trochanteric_bursa|trochanteric_bursa_of_gluteus_(maximus|medius|minimus))_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "gluteal-bursae",
+    "match": "^zj_(intermuscular_gluteal_bursae|sciatic_bursa_of_(gluteus_maximus|obturator_internus))_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "iliopectineal-bursa",
+    "match": "^zj_iliopectineal_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "calcaneal-bursae",
+    "match": "^zj_(subcutaneous|subtendinous)_calcaneal_bursa_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "malleolar-bursae",
+    "match": "^zj_subcutaneous_bursa_of_(lateral|medial)_malleolus_r_1$",
+    "color": "#9cc3e4",
+    "opacity": 0.8,
+    "cap": true
+   },
+   {
+    "id": "femoral-nerve",
+    "match": "^zn_femoral_r$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "sciatic-nerve",
+    "match": "^zn_sciatic_r$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "tibial-nerve",
+    "match": "^zn_tibial_r$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "common-fibular-nerve",
+    "match": "^zn_common_fibular_r$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "saphenous-nerve",
+    "match": "^saphenous_nerve_R$",
+    "color": "#f1c94a",
+    "rough": 0.5
+   },
+   {
+    "id": "common-iliac-artery",
+    "match": "^common_iliac_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "external-iliac-artery",
+    "match": "^external_iliac_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "femoral-artery",
+    "match": "^femoral_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "popliteal-artery",
+    "match": "^popliteal_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "anterior-tibial-artery",
+    "match": "^anterior_tibial_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "posterior-tibial-artery",
+    "match": "^posterior_tibial_artery_R$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "iliac-veins",
+    "match": "^iliac_veins_R$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "femoral-vein",
+    "match": "^femoral_vein_R$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "great-saphenous-vein",
+    "match": "^great_saphenous_vein_R$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "superficial-inguinal-nodes",
+    "match": "^zj_(superolateral|superomedial|inferior)_superficial_inguinal_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "deep-inguinal-nodes",
+    "match": "^zj_((proximal|intermediate)_deep_inguinal_node|(medial|intermediate|lateral)_lacunar_node)_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "external-iliac-nodes",
+    "match": "^zj_(medial|intermediate)_external_iliac_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "popliteal-nodes",
+    "match": "^zj_(superficial|deep)_popliteal_nodes_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   },
+   {
+    "id": "leg-nodes",
+    "match": "^zj_(anterior_tibial|posterior_tibial|fibular)_node_r_1$",
+    "color": "#8fbf6a",
+    "cap": true
+   }
+  ]
  }
 }

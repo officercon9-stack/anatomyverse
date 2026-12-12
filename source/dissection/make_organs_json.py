@@ -13,9 +13,11 @@ from content_intestines import INTESTINES, INTESTINAL_WALL, VILLUS, COLON_SEG
 from content_bladder import BLADDER
 from content_male import MALE
 from content_female import FEMALE
+from content_upper_limb import UPPER_LIMB
+from content_lower_limb import LOWER_LIMB
 from content_repro_micro import TESTIS_SECTION, SEMINIFEROUS, OVARY_SECTION, URINARY_WALL
 REVIEW = 'Descriptions and supply notes were written from standard anatomy texts and are pending expert review. Use them for study alongside your textbook.'
-organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD, 'stomach': STOMACH, 'stomach-wall': STOMACH_WALL, 'gastric-gland': GASTRIC_GLAND, 'liver': LIVER, 'hepatic-lobule': LOBULE, 'pancreas-histology': PANCREAS_HIST, 'intestines': INTESTINES, 'intestinal-wall': INTESTINAL_WALL, 'villus': VILLUS, 'colon-segment': COLON_SEG, 'bladder': BLADDER, 'male-reproductive': MALE, 'female-reproductive': FEMALE, 'testis-section': TESTIS_SECTION, 'seminiferous-tubule': SEMINIFEROUS, 'ovary-section': OVARY_SECTION, 'urinary-wall': URINARY_WALL}
+organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD, 'stomach': STOMACH, 'stomach-wall': STOMACH_WALL, 'gastric-gland': GASTRIC_GLAND, 'liver': LIVER, 'hepatic-lobule': LOBULE, 'pancreas-histology': PANCREAS_HIST, 'intestines': INTESTINES, 'intestinal-wall': INTESTINAL_WALL, 'villus': VILLUS, 'colon-segment': COLON_SEG, 'bladder': BLADDER, 'male-reproductive': MALE, 'female-reproductive': FEMALE, 'testis-section': TESTIS_SECTION, 'seminiferous-tubule': SEMINIFEROUS, 'ovary-section': OVARY_SECTION, 'urinary-wall': URINARY_WALL, 'upper-limb': UPPER_LIMB, 'lower-limb': LOWER_LIMB}
 for o in organs.values():
     o['review'] = REVIEW
     o['reviewStatus'] = 'pending-expert-review'
@@ -33,7 +35,7 @@ SECTIONS = [
 ]
 SYSTEM = {'kidney': 'urogenital', 'heart': 'cardiorespiratory', 'brain': 'nervous', 'eye': 'nervous', 'lungs': 'cardiorespiratory',
           'larynx': 'cardiorespiratory', 'stomach': 'digestive', 'liver': 'digestive', 'intestines': 'digestive', 'bladder': 'urogenital',
-          'male-reproductive': 'urogenital', 'female-reproductive': 'urogenital'}
+          'male-reproductive': 'urogenital', 'female-reproductive': 'urogenital', 'upper-limb': 'regions', 'lower-limb': 'regions'}
 for k, o in organs.items():
     if not o.get('parent'):
         assert k in SYSTEM, ('no catalogue section', k)
