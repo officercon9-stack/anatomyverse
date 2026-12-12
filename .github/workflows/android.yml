@@ -17,8 +17,8 @@ jobs:
       - name: Assemble web content
         run: |
           mkdir -p android-app/www
-          cp index.html manifest.webmanifest first-run.js ux.js smart-labels.js paywall.js lesson-ui.js theme.css android-app/www/
-          cp -r assets models data fonts icons android-app/www/
+          cp index.html manifest.webmanifest first-run.js ux.js smart-labels.js paywall.js lesson-ui.js dissection.js theme.css android-app/www/
+          cp -r assets models data fonts icons dissection android-app/www/
           # the app uses the phone-optimised (lite) models, except the full-detail skull (jaw/teeth), so other full desktop copies are left out
           find android-app/www/models -maxdepth 1 -name '*.glb' ! -name 'zanatomy-skull.glb' -delete
           # ship only the models the app references (older versions stay in the repo, not in the app)

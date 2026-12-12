@@ -339,3 +339,19 @@ Script: `source/fix_nerve_vessel_gaps.py` (same files, `-r2.glb`, full and lite)
 - Cephalic vein, terminal segment to the axillary vein: Z-Anatomy course (CC BY-SA 4.0), placed by rotation, uniform scale (0.78-0.81) and shift between the existing cephalic and axillary veins.
 - Saphenous nerve: Z-Anatomy course (CC BY-SA 4.0) from the femoral nerve to y 0.62 m, the existing schematic course below y 0.50 m, smooth join between.
 - Brachial plexus: was also in Z-Anatomy's raw frame (clavicle and scapula follow the fit to 0.3 / 0.15 cm; the plexus was ~1.7 cm off). Fit applied (`source/align_brachial_plexus.py`); the drawn lateral cords rebuilt from the fitted divisions and kept clear of the axillary artery; the median, ulnar, radial and axillary nerves follow the plexus where they join it (full shift within 1 cm of it, fading to none at 6 cm), so they stay attached and their course in the arm is unchanged. Plexus inside the ribs/vertebrae 24 -> 2 samples.
+
+## Dissection menu: kidney, heart, brain and eye (2026-12-12), pending approval to merge
+New files, used only by the Dissection screens (`#/dissection`): `dissection/organs/kidney.glb`, `heart.glb`, `brain.glb`, `eye.glb`, `dissection/organs.json` (text), `dissection/viewer.js` (bundled viewer code). No existing model, record or file was changed or removed.
+
+| Organ file | Source (HuBMAP CCF 3D Reference Object Library, https://github.com/hubmapconsortium/ccf-3d-reference-object-library, CC BY 4.0) |
+|---|---|
+| `kidney.glb` | `VH_Male/v1.1/VH_M_Kidney_L.glb` (capsule, cortex, renal columns, 9 pyramids, 9 papillae, minor and major calyces, pelvis, hilum); ureter from `v1.0/VH_M_Kidney_Left_v1.0.glb`; left renal artery and vein from `v1.2/VH_M_Blood_Vasculature_Kidney.glb` |
+| `heart.glb` | `VH_Male/v1.1/VH_M_Heart.glb` (chambers, septum, valves, papillary muscles, coronary arteries, cardiac veins, great vessels) |
+| `brain.glb` | `VH_Male/v1.2/Allen_M_Brain.glb`: Allen Human Reference Atlas 3D (2020), Allen Institute for Brain Science, CC BY 4.0 (Ding et al. 2016, J Comp Neurol 524:3127; RRID:SCR_017764); optic chiasm from the same file (Visible Human Male) |
+| `eye.glb` | `VH_Male/v1.2/VH_M_Eye_L.glb`, `VH_M_Nerves_Eye_L.glb` (optic nerve, dural sheath) and the left-side vessels of `VH_M_Blood_Vasculature_Eye.glb` |
+
+Processing (`source/dissection/build_organs.mjs`, `organs.spec.json`): source meshes renamed to part ids and coloured; the 142 brain structures grouped into 45 teaching parts (for example the frontal gyri into "Frontal lobe"); long vessels, the ureter and the orbital vessels trimmed 2.5-3.5 cm beyond the organ; welded and simplified with meshoptimizer (kidney 35%, heart 30%, eye 18%, brain 22% of triangles, error bounded); meshopt compressed. Geometry is not moved or reshaped: every part keeps its published position.
+Left out: `Allen_posteroventral_putamen_L/R`. In this file it lies above the caudate nucleus near the midline, 5 cm tall, which does not match a posteroventral putamen; it would have mislabelled the medial frontal region. The putamen part uses `Allen_putamen_L/R` only.
+Text: descriptions and blood, nerve and lymph supply in `dissection/organs.json` are original text written from standard anatomy knowledge, marked `pending-expert-review` and shown to users as pending expert review.
+Viewer code: three.js r170 (MIT), bundled into `dissection/viewer.js` with its licence comments.
+Obligations: attribution (shown on each organ's About tab and here). Licence: CC BY 4.0, compatible with commercial distribution.

@@ -3,7 +3,7 @@
    - Unversioned /models and /data files: served from cache at once and refreshed in the background.
    - Pages: always fetched fresh so design updates show; cached copy used offline.
    - Other files (ux.js, theme.css, first-run.js, manifest): revalidated with the server, cached copy used offline. */
-const V = 'av-v193';
+const V = 'av-v194';
 // Models are cached under a URL that carries this token. Bump it in BOTH this
 // file and the viewer whenever a .glb changes, or returning users keep the old
 // file for ever: the rule below is cache-first and never revalidates.
@@ -12,6 +12,7 @@ self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.o
 self.addEventListener('activate', e => {
   // keep downloaded models across app updates: copy them from older caches before deleting those caches
   e.waitUntil(caches.keys().then(ks => caches.open(V).then(cur => Promise.all(ks.filter(k => k !== V).map(k => caches.open(k).then(old => old.keys().then(reqs => Promise.all(reqs.filter(q => { const u = new URL(q.url);
+        if (/\/dissection\//.test(u.pathname)) return /[?&]v=/.test(u.search);   // versioned dissection files: keep
         if (!/\/(models|data)\//.test(u.pathname)) return false;
         const m = /[?&]v=([^&]*)/.exec(u.search);
         return !m || m[1] === MODEL_TOKEN;   // drop models cached under an older token
@@ -27,7 +28,7 @@ self.addEventListener('fetch', e => {
   const u = new URL(r.url); if (u.origin !== location.origin) return;
   if (/\.mp4$/.test(u.pathname)) return; // let the browser stream video (range requests) itself
   const p = u.pathname;
-  if (/\/(assets|fonts|icons)\//.test(p) || (/\/models\//.test(p) && /[?&]v=/.test(u.search))) {
+  if (/\/(assets|fonts|icons)\//.test(p) || (/\/(models|dissection)\//.test(p) && /[?&]v=/.test(u.search))) {
     e.respondWith(caches.match(r).then(m => m || fetch(r).then(res => put(r, res))));
     return;
   }

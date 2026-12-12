@@ -1,0 +1,3 @@
+import {NodeIO} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-transform/extensions';import {MeshoptDecoder} from 'meshoptimizer';await MeshoptDecoder.ready;
+for (const o of process.argv.slice(2)) { const d=await new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'meshopt.decoder':MeshoptDecoder}).read(`../../dissection/organs/${o}.glb`);
+const ns=d.getRoot().listNodes().filter(n=>n.getMesh()); console.log(o, 'closed', ns.filter(n=>n.getExtras().closed).length,'/',ns.length,' open:', ns.filter(n=>!n.getExtras().closed).map(n=>n.getName()+':'+n.getExtras().openEdges).join(' ')); }

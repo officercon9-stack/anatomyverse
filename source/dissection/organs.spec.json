@@ -1,0 +1,743 @@
+{
+ "kidney": {
+  "sources": [
+   {
+    "file": "VH_Male/v1.1/VH_M_Kidney_L.glb"
+   },
+   {
+    "file": "VH_Male/v1.0/VH_M_Kidney_Left_v1.0.glb",
+    "only": "ureter"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Blood_Vasculature_Kidney.glb",
+    "only": "left_renal_artery|renal_vein_L"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.35,
+   "error": 0.0006
+  },
+  "parts": [
+   {
+    "id": "fibrous-capsule",
+    "match": "kidney_capsule_L$",
+    "color": "#ead7c8",
+    "rough": 0.7
+   },
+   {
+    "id": "renal-cortex",
+    "match": "outer_cortex_of_kidney_L$",
+    "color": "#c8664f"
+   },
+   {
+    "id": "renal-column",
+    "match": "renal_column_L$",
+    "color": "#cf7560"
+   },
+   {
+    "id": "renal-pyramid",
+    "match": "renal_pyramid_L_[a-z]$",
+    "color": "#7c2622",
+    "cap": true
+   },
+   {
+    "id": "renal-papilla",
+    "match": "renal_papilla_L_[a-z]$",
+    "color": "#b45a4c",
+    "cap": true
+   },
+   {
+    "id": "minor-calyx",
+    "match": "minor_calyx_L",
+    "color": "#ecd391",
+    "cap": true
+   },
+   {
+    "id": "major-calyx",
+    "match": "major_calyx_L",
+    "color": "#e6c36a",
+    "cap": true
+   },
+   {
+    "id": "renal-pelvis",
+    "match": "renal_pelvis_L$",
+    "color": "#e0b55a",
+    "cap": true
+   },
+   {
+    "id": "ureter",
+    "match": "ureter_L$",
+    "color": "#d9aa4e",
+    "file": "VH_Male/v1.0/VH_M_Kidney_Left_v1.0.glb"
+   },
+   {
+    "id": "hilum",
+    "match": "hilum_of_kidney_L$",
+    "color": "#d8c2b0",
+    "optional": true
+   },
+   {
+    "id": "renal-artery",
+    "match": "left_renal_artery$",
+    "color": "#c62a2f",
+    "rough": 0.45
+   },
+   {
+    "id": "renal-vein",
+    "match": "renal_vein_L$",
+    "color": "#3a5fc4",
+    "rough": 0.45
+   }
+  ],
+  "crop": {
+   "parts": [
+    "fibrous-capsule"
+   ],
+   "margin": 0.035
+  }
+ },
+ "heart": {
+  "sources": [
+   {
+    "file": "VH_Male/v1.1/VH_M_Heart.glb"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.3,
+   "error": 0.0005
+  },
+  "parts": [
+   {
+    "id": "right-atrium",
+    "match": "right_cardiac_atrium$",
+    "color": "#c9675a"
+   },
+   {
+    "id": "left-atrium",
+    "match": "left_cardiac_atrium$",
+    "color": "#b85a4e"
+   },
+   {
+    "id": "right-ventricle",
+    "match": "heart_right_ventricle$",
+    "color": "#b5453c"
+   },
+   {
+    "id": "left-ventricle",
+    "match": "heart_left_ventricle$",
+    "color": "#9e3530"
+   },
+   {
+    "id": "interventricular-septum",
+    "match": "interventricular_septum$",
+    "color": "#8c2f2b"
+   },
+   {
+    "id": "tricuspid-valve",
+    "match": "tricuspid_valve$",
+    "color": "#f0e3c8"
+   },
+   {
+    "id": "mitral-valve",
+    "match": "mitral_valve$",
+    "color": "#f0e3c8"
+   },
+   {
+    "id": "pulmonary-valve",
+    "match": "pulmonary_valve$",
+    "color": "#f3e9d2"
+   },
+   {
+    "id": "aortic-valve",
+    "match": "aortic_valve$",
+    "color": "#f3e9d2"
+   },
+   {
+    "id": "papillary-muscles",
+    "match": "papillary_muscle_of_heart",
+    "color": "#c0574a"
+   },
+   {
+    "id": "ascending-aorta",
+    "match": "ascending_aorta$",
+    "color": "#d0323a",
+    "rough": 0.45
+   },
+   {
+    "id": "aortic-arch",
+    "match": "aortic_arch$",
+    "color": "#d0323a",
+    "rough": 0.45
+   },
+   {
+    "id": "descending-aorta",
+    "match": "descending_aorta_[ab]$",
+    "color": "#d0323a",
+    "rough": 0.45
+   },
+   {
+    "id": "brachiocephalic-trunk",
+    "match": "brachiocephalic_artery_[ab]$",
+    "color": "#d8434a",
+    "rough": 0.45
+   },
+   {
+    "id": "left-common-carotid",
+    "match": "left_common_carotid_artery_[ab]$",
+    "color": "#d8434a",
+    "rough": 0.45
+   },
+   {
+    "id": "left-subclavian",
+    "match": "left_subclavian_artery_[ab]$",
+    "color": "#d8434a",
+    "rough": 0.45
+   },
+   {
+    "id": "pulmonary-trunk",
+    "match": "pulmonary_trunk$",
+    "color": "#4f6fd0",
+    "rough": 0.45
+   },
+   {
+    "id": "pulmonary-arteries",
+    "match": "pulmonary_artery_[LR]$",
+    "color": "#5b7ad6",
+    "rough": 0.45
+   },
+   {
+    "id": "pulmonary-veins",
+    "match": "pulmonary_vein_[LR]_(sup|inf)$",
+    "color": "#c4474f",
+    "rough": 0.45
+   },
+   {
+    "id": "superior-vena-cava",
+    "match": "superior_vena_cava$",
+    "color": "#3b5bbf",
+    "rough": 0.45
+   },
+   {
+    "id": "inferior-vena-cava",
+    "match": "inferior_vena_cava_[ab]$",
+    "color": "#3b5bbf",
+    "rough": 0.45
+   },
+   {
+    "id": "brachiocephalic-veins",
+    "match": "brachiocephalic_vein_[LR]$",
+    "color": "#4766c7",
+    "rough": 0.45
+   },
+   {
+    "id": "left-coronary-artery",
+    "match": "left_coronary_artery$",
+    "color": "#e4363c",
+    "rough": 0.4
+   },
+   {
+    "id": "anterior-interventricular-artery",
+    "match": "left_anterior_descending_artery$|diagonal_branch",
+    "color": "#e4363c",
+    "rough": 0.4
+   },
+   {
+    "id": "left-marginal-artery",
+    "match": "left_marginal_branch$",
+    "color": "#e4363c",
+    "rough": 0.4
+   },
+   {
+    "id": "right-coronary-artery",
+    "match": "right_coronary_artery$",
+    "color": "#e4363c",
+    "rough": 0.4
+   },
+   {
+    "id": "right-marginal-artery",
+    "match": "right_marginal_artery$",
+    "color": "#e4363c",
+    "rough": 0.4
+   },
+   {
+    "id": "posterior-interventricular-artery",
+    "match": "right_posterior_descending_artery$",
+    "color": "#e4363c",
+    "rough": 0.4
+   },
+   {
+    "id": "great-cardiac-vein",
+    "match": "great_cardiac_vein$",
+    "color": "#3f63d4",
+    "rough": 0.4
+   },
+   {
+    "id": "middle-cardiac-vein",
+    "match": "middle_cardiac_vein$",
+    "color": "#3f63d4",
+    "rough": 0.4
+   },
+   {
+    "id": "small-cardiac-vein",
+    "match": "small_cardiac_vein$",
+    "color": "#3f63d4",
+    "rough": 0.4
+   },
+   {
+    "id": "anterior-cardiac-veins",
+    "match": "anterior_cardiac_vein$",
+    "color": "#3f63d4",
+    "rough": 0.4
+   },
+   {
+    "id": "posterior-vein-lv",
+    "match": "posterior_vein_of_left_ventricle$",
+    "color": "#3f63d4",
+    "rough": 0.4
+   },
+   {
+    "id": "oblique-vein",
+    "match": "oblique_vein_of_left_atrium$",
+    "color": "#3f63d4",
+    "rough": 0.4
+   },
+   {
+    "id": "coronary-sinus",
+    "match": "coronary_sinus$",
+    "color": "#3354c4",
+    "rough": 0.4
+   }
+  ],
+  "crop": {
+   "parts": [
+    "left-ventricle",
+    "right-ventricle",
+    "left-atrium",
+    "right-atrium",
+    "aortic-arch"
+   ],
+   "margin": 0.03
+  }
+ },
+ "eye": {
+  "sources": [
+   {
+    "file": "VH_Male/v1.2/VH_M_Eye_L.glb"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Blood_Vasculature_Eye.glb",
+    "only": "_L$"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Nerves_Eye_L.glb"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.18,
+   "error": 0.0004
+  },
+  "parts": [
+   {
+    "id": "ora-serrata",
+    "match": "ora_serrata_of_retina_L$",
+    "color": "#c77b5e"
+   },
+   {
+    "id": "sclera",
+    "match": "sclera_L$",
+    "color": "#f4efe6",
+    "rough": 0.7
+   },
+   {
+    "id": "cornea",
+    "match": "cornea_L$",
+    "color": "#cfe6f2",
+    "opacity": 0.55,
+    "rough": 0.15
+   },
+   {
+    "id": "limbus",
+    "match": "corneo_scleral_junction_L$",
+    "color": "#e9dfcf"
+   },
+   {
+    "id": "conjunctiva",
+    "match": "bulbar_conjunctiva_L$",
+    "color": "#f6d9d4",
+    "opacity": 0.5
+   },
+   {
+    "id": "palpebral-conjunctiva",
+    "match": "palpebral_conjunctiva_of_(upper|lower)_eyelid_L$",
+    "color": "#f1b8b0",
+    "optional": true
+   },
+   {
+    "id": "iris",
+    "match": "iris_L$",
+    "color": "#6b8fb0"
+   },
+   {
+    "id": "pupil",
+    "match": "pupil_L$",
+    "color": "#151515"
+   },
+   {
+    "id": "ciliary-body",
+    "match": "ciliary_body_L$",
+    "color": "#7a4a3a"
+   },
+   {
+    "id": "ciliary-muscle",
+    "match": "ciliary_muscle_L$",
+    "color": "#9b5446"
+   },
+   {
+    "id": "ciliary-processes",
+    "match": "ciliary_processes_L$",
+    "color": "#5e3a30"
+   },
+   {
+    "id": "zonular-fibres",
+    "match": "suspensory_ligament_of_lens_L$",
+    "color": "#efe5c7"
+   },
+   {
+    "id": "lens",
+    "match": "lens_L$",
+    "color": "#f2e7b8",
+    "opacity": 0.8,
+    "rough": 0.2
+   },
+   {
+    "id": "aqueous-humour",
+    "match": "aqueous_humor_L$",
+    "color": "#bfe0ef",
+    "opacity": 0.25,
+    "rough": 0.1
+   },
+   {
+    "id": "vitreous-humour",
+    "match": "vitreous_humor_L$",
+    "color": "#dbeef5",
+    "opacity": 0.18,
+    "rough": 0.1
+   },
+   {
+    "id": "trabecular-meshwork",
+    "match": "trabecular_meshwork_L$",
+    "color": "#d7c08a"
+   },
+   {
+    "id": "canal-of-schlemm",
+    "match": "schlemms_canal_L$",
+    "color": "#5b78c8"
+   },
+   {
+    "id": "choroid",
+    "match": "optic_choroid_L$",
+    "color": "#5a2a26"
+   },
+   {
+    "id": "retina",
+    "match": "retina_L$",
+    "color": "#e29a7a"
+   },
+   {
+    "id": "macula",
+    "match": "macula_lutea_L$",
+    "color": "#e8c25a"
+   },
+   {
+    "id": "fovea",
+    "match": "fovea_L$",
+    "color": "#b8862c"
+   },
+   {
+    "id": "optic-disc",
+    "match": "optic_disc_L$",
+    "color": "#f6e3b0"
+   },
+   {
+    "id": "optic-nerve",
+    "match": "left_optic_nerve$",
+    "color": "#f1d98a"
+   },
+   {
+    "id": "optic-nerve-sheath",
+    "match": "dura_mater_left$",
+    "color": "#e3d6c4",
+    "opacity": 0.6
+   },
+   {
+    "id": "ophthalmic-artery",
+    "match": "opthalmic_artery_L$",
+    "color": "#d0323a",
+    "rough": 0.45
+   },
+   {
+    "id": "central-retinal-artery",
+    "match": "central_retinal_artery_L$",
+    "color": "#e4363c",
+    "rough": 0.45
+   },
+   {
+    "id": "central-retinal-vein",
+    "match": "central_retinal_vein_L$",
+    "color": "#3f63d4",
+    "rough": 0.45
+   },
+   {
+    "id": "ophthalmic-veins",
+    "match": "(superior|inferior)_ophthalmic_vein_L$|_ophthalmic_vein_L$",
+    "color": "#3b5bbf",
+    "rough": 0.45
+   }
+  ],
+  "crop": {
+   "parts": [
+    "sclera"
+   ],
+   "margin": 0.025
+  }
+ },
+ "brain": {
+  "sources": [
+   {
+    "file": "VH_Male/v1.2/Allen_M_Brain.glb"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.22,
+   "error": 0.004
+  },
+  "parts": [
+   {
+    "id": "hypothalamus",
+    "match": "hypothalamus|preoptic_region|supraoptic_region|tuberal_region",
+    "color": "#d97f73"
+   },
+   {
+    "id": "mammillary-body",
+    "match": "mammillary_region|mammillothalamic",
+    "color": "#d46f66"
+   },
+   {
+    "id": "subthalamus",
+    "match": "subthalamic|zona_incerta",
+    "color": "#b47a6a"
+   },
+   {
+    "id": "frontal-lobe",
+    "match": "superior_frontal|middle_frontal|inferior_frontal|precentral|frontal_pole|frontomarginal|orbital_gyrus|gyrus_rectus|frontal_operculum|paracentral_lobule_rostral|paracingulate|rostral_gyrus|subcallosal|lateral_olfactory_gyrus",
+    "color": "#e7b9a0"
+   },
+   {
+    "id": "parietal-lobe",
+    "match": "postcentral|supramarginal|angular_gyrus|supraparietal|precuneus|parietal_operculum|paracentral_lobule_caudal",
+    "color": "#d9c48f"
+   },
+   {
+    "id": "temporal-lobe",
+    "match": "(superior|middle|inferior)_temporal_gyrus|temporal_pole|planum_|transverse_temporal|fusiform_gyrus_temporal|perirhinal",
+    "color": "#a9c99a"
+   },
+   {
+    "id": "occipital-lobe",
+    "match": "cuneus|lingual_gyrus|(superior|inferior)_occipital|occipital_pole|fusiform_gyrus_occipital",
+    "color": "#9fb8d8"
+   },
+   {
+    "id": "insula",
+    "match": "insular_gyri|limen_insula|agranular_insular",
+    "color": "#c9a3c9"
+   },
+   {
+    "id": "cingulate-gyrus",
+    "match": "cingulate_gyrus|ingulo_parahippocampal",
+    "color": "#e3a3a8"
+   },
+   {
+    "id": "parahippocampal-gyrus",
+    "match": "parahippocampal_gyrus|gyrus_ambiens|piriform",
+    "color": "#b7a6d6"
+   },
+   {
+    "id": "cerebral-white-matter",
+    "match": "white_matter_of_forebrain|optic_radiation",
+    "color": "#f3efe4"
+   },
+   {
+    "id": "corpus-callosum",
+    "match": "corpus_callosum",
+    "color": "#fbf8ef"
+   },
+   {
+    "id": "fornix",
+    "match": "_fornix_",
+    "color": "#f0e9d6"
+   },
+   {
+    "id": "anterior-commissure",
+    "match": "anterior_commissure",
+    "color": "#f0e9d6"
+   },
+   {
+    "id": "septal-nuclei",
+    "match": "septal_nuclei",
+    "color": "#d8b98f"
+   },
+   {
+    "id": "lateral-ventricle",
+    "match": "horn_of_lateral_ventricle|body_of_lateral_ventricle|atrium_of_lateral_ventricle",
+    "color": "#6fb3e0"
+   },
+   {
+    "id": "third-ventricle",
+    "match": "third_ventricle",
+    "color": "#5aa4d6"
+   },
+   {
+    "id": "cerebral-aqueduct",
+    "match": "cerebral_aqueduct",
+    "color": "#5aa4d6"
+   },
+   {
+    "id": "fourth-ventricle",
+    "match": "fourth_ventricle",
+    "color": "#5aa4d6"
+   },
+   {
+    "id": "central-canal",
+    "match": "central_canal",
+    "color": "#5aa4d6"
+   },
+   {
+    "id": "caudate-nucleus",
+    "match": "_of_caudate_",
+    "color": "#a9876b"
+   },
+   {
+    "id": "putamen",
+    "match": "^Allen_putamen_[LR]",
+    "color": "#b38f6f"
+   },
+   {
+    "id": "globus-pallidus",
+    "match": "globus_pallidus",
+    "color": "#c7ab86"
+   },
+   {
+    "id": "nucleus-accumbens",
+    "match": "nucleus_accumbens",
+    "color": "#a07c63"
+   },
+   {
+    "id": "claustrum",
+    "match": "claustrum",
+    "color": "#9c7b62"
+   },
+   {
+    "id": "basal-forebrain",
+    "match": "basal_forebrain|bed_nucleus_of_stria",
+    "color": "#b99c80"
+   },
+   {
+    "id": "thalamus",
+    "match": "thalamus|thalamic|pulvinar|geniculate|habenular|midline_nuclear|ventral_posterior_|reuniens",
+    "color": "#c98e7a"
+   },
+   {
+    "id": "hippocampus",
+    "match": "_of_hippocampus_",
+    "color": "#e0a35c"
+   },
+   {
+    "id": "amygdala",
+    "match": "amygdal|basolateral_nucleus|basomedial_nucleus|^Allen_lateral_nucleus_|^Allen_medial_nucleus_|central_nuclear_group|cortical_nucleus",
+    "color": "#d88a4c"
+   },
+   {
+    "id": "pineal-gland",
+    "match": "pineal",
+    "color": "#b98ec0"
+   },
+   {
+    "id": "tectum",
+    "match": "colliculus|pretectal",
+    "color": "#c7a7a0"
+   },
+   {
+    "id": "midbrain",
+    "match": "midbrain_tegmentum|cerebral_peduncle",
+    "color": "#bd9a90"
+   },
+   {
+    "id": "substantia-nigra",
+    "match": "substantia_nigra",
+    "color": "#4a3a36"
+   },
+   {
+    "id": "red-nucleus",
+    "match": "red_nucleus",
+    "color": "#c0504d"
+   },
+   {
+    "id": "pons",
+    "match": "basilar_part_of_pons|pontine_tegmentum",
+    "color": "#c9a99d"
+   },
+   {
+    "id": "medulla-oblongata",
+    "match": "pyramidal_part_of_medulla|tegmentum_of_medulla",
+    "color": "#bfa093"
+   },
+   {
+    "id": "olive",
+    "match": "inferior_olive",
+    "color": "#a98a7d"
+   },
+   {
+    "id": "brainstem-white-matter",
+    "match": "white_matter_of_hindbrain",
+    "color": "#ece4d8"
+   },
+   {
+    "id": "cerebellar-hemisphere",
+    "match": "lateral_hemisphere_of_cerebellum|paravermis",
+    "color": "#d7b48a"
+   },
+   {
+    "id": "vermis",
+    "match": "cerebellar_vermis",
+    "color": "#c9a273"
+   },
+   {
+    "id": "cerebellar-nuclei",
+    "match": "cerebellar_deep_nuclei",
+    "color": "#9e7650"
+   },
+   {
+    "id": "cerebellar-peduncles",
+    "match": "cerebellar_peduncle",
+    "color": "#e8dcc8"
+   },
+   {
+    "id": "olfactory-bulb-tract",
+    "match": "olfactory_bulb|olfactory_tract|anterior_olfactory_nucleus",
+    "color": "#e6cf7a"
+   },
+   {
+    "id": "optic-tract",
+    "match": "optic_tract",
+    "color": "#f1d98a"
+   },
+   {
+    "id": "optic-chiasm",
+    "match": "optic_chiasm",
+    "color": "#f1d98a"
+   }
+  ],
+  "exclude": "posteroventral_putamen"
+ }
+}
