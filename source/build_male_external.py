@@ -64,6 +64,14 @@ ROOT_L = np.array([0.0255, 0.7350 + _DY, 0.0565])   # left crus attachment, isch
 ROOT_R = np.array([-0.0255, 0.7350 + _DY, 0.0565])  # right crus attachment
 BULB_ROOT = np.array([0.0, 0.7230 + _DY, 0.0620])   # posterior end of the bulb, perineal membrane
 
+# The default view now draws the scan-derived Z-Anatomy penis (corpora, spongiosum, glans,
+# crura and bulb, refitted by source/refit_male_pelvis.mjs); the schematic shaft, glans, crura
+# and bulb above are kept only for the legacy switch. The bulbourethral glands have no
+# scan-derived source, so they stay schematic, but are seated on the measured posterior end
+# of the scan-derived bulb (source/zp_landmarks.json), where they belong anatomically.
+_ZP = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "zp_landmarks.json")))
+GLAND_ROOT = np.array(_ZP["bulb_root"], dtype=float)
+
 
 def loft(path, radii, segments=28, cap=True, twist=None, rounded=True):
     """Sweep an ellipse of changing size along a path. radii is a list of
@@ -264,7 +272,7 @@ def bulb():
     # Bulbourethral (Cowper's) glands: pea-sized, flanking the membranous
     # urethra just proximal to the bulb - the male homologue of the greater
     # vestibular glands.
-    gl = sphere(BULB_ROOT + np.array([0.0, 0.006, -0.002]), (0.0040, 0.0034, 0.0032))
+    gl = sphere(GLAND_ROOT + np.array([0.0, 0.006, -0.002]), (0.0040, 0.0034, 0.0032))
     mirrored("m2_bulbourethral_gland", *gl)
     # shift the mirrored pair apart in x so they flank rather than overlap
     for i, (name, v, f) in enumerate(PARTS):

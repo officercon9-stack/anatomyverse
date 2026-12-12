@@ -1,0 +1,10 @@
+{
+  "frame": "metres, +Y up, +Z anterior, +X patient left, app world space (after the pelvis fit)",
+  "source": "za2_bulb, the posterior part of the Z-Anatomy corpus spongiosum (z < +5 mm), zanatomy-organs2-pf.glb",
+  "bulb_root": [
+    0,
+    0.8364,
+    -0.0111
+  ],
+  "note": "posterior-superior end of the bulb, on the perineal membrane"
+}
