@@ -6,8 +6,9 @@ from content_kidney_heart import KIDNEY, HEART
 from content_brain_eye import BRAIN, EYE
 from content_lungs import LUNGS
 from content_micro_lung import ALVEOLI, BARRIER
+from content_larynx import LARYNX, VOCAL_FOLD
 REVIEW = 'Descriptions and supply notes were written from standard anatomy texts and are pending expert review. Use them for study alongside your textbook.'
-organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER}
+organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD}
 for o in organs.values():
     o['review'] = REVIEW
     o['reviewStatus'] = 'pending-expert-review'

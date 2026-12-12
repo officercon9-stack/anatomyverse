@@ -33,7 +33,7 @@ document.addEventListener('webglcontextlost',function(){show('The graphics memor
       <script src="./first-run.js?v=2"></script><script>
 /* Secondary scripts and fonts load only after the app has drawn, so the first visit on a slow connection downloads the app first. */
 (function(){var done=0;function go(){if(done)return;done=1;try{var l=document.createElement('link');l.rel='stylesheet';l.href='./fonts/fonts.css';document.head.appendChild(l)}catch(e){}
-['./ux.js?v=67','./smart-labels.js?v=68','./paywall.js?v=4','./lesson-ui.js?v=2','./dissection.js?v=2'].forEach(function(s){var e=document.createElement('script');e.src=s;e.async=false;document.body.appendChild(e)})}
+['./ux.js?v=67','./smart-labels.js?v=68','./paywall.js?v=4','./lesson-ui.js?v=2','./dissection.js?v=3'].forEach(function(s){var e=document.createElement('script');e.src=s;e.async=false;document.body.appendChild(e)})}
 var r=document.getElementById('root');if(!r)return go();
 if(!document.getElementById('av-boot'))return go();
 new MutationObserver(function(m,o){if(!document.getElementById('av-boot')){o.disconnect();go()}}).observe(r,{childList:true});

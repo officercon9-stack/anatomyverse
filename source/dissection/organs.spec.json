@@ -1223,5 +1223,240 @@
     "cap": true
    }
   ]
+ },
+ "larynx": {
+  "sources": [
+   {
+    "json": "data/larynx.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.6,
+   "error": 0.0003
+  },
+  "parts": [
+   {
+    "id": "thyroid-cartilage",
+    "match": "^Thyroid cartilage$",
+    "color": "#cfe2e8",
+    "file": "data/larynx.json",
+    "rough": 0.4
+   },
+   {
+    "id": "cricoid-cartilage",
+    "match": "^Cricoid cartilage$",
+    "color": "#cfe2e8",
+    "file": "data/larynx.json",
+    "rough": 0.4
+   },
+   {
+    "id": "arytenoid-cartilages",
+    "match": "^Arytenoid cartilage",
+    "color": "#c4dbe3",
+    "file": "data/larynx.json",
+    "rough": 0.4
+   },
+   {
+    "id": "corniculate-cartilages",
+    "match": "^Corniculate cartilage",
+    "color": "#b9d4dd",
+    "file": "data/larynx.json",
+    "rough": 0.4
+   },
+   {
+    "id": "epiglottis",
+    "match": "^Epiglottis$",
+    "color": "#e8dca0",
+    "file": "data/larynx.json",
+    "rough": 0.45
+   },
+   {
+    "id": "hyoid-bone",
+    "match": "^Hyoid bone$",
+    "color": "#efe6d2",
+    "file": "data/larynx.json",
+    "rough": 0.6
+   },
+   {
+    "id": "thyrohyoid-membrane",
+    "match": "^(Median|Lateral) thyrohyoid ligament",
+    "color": "#e6d3a8",
+    "file": "data/larynx.json",
+    "cap": true
+   },
+   {
+    "id": "cricothyroid-ligament",
+    "match": "^Median cricothyroid ligament$",
+    "color": "#e6d3a8",
+    "file": "data/larynx.json"
+   },
+   {
+    "id": "quadrangular-membrane",
+    "match": "^Quadrangular membrane",
+    "color": "#e9cfb0",
+    "file": "data/larynx.json",
+    "cap": true
+   },
+   {
+    "id": "conus-elasticus",
+    "match": "^Conus elasticus",
+    "color": "#e6d3a8",
+    "file": "data/larynx.json",
+    "cap": true
+   },
+   {
+    "id": "vocal-folds",
+    "match": "^Vocal fold\\.",
+    "color": "#f3ece4",
+    "file": "data/larynx.json",
+    "rough": 0.3,
+    "cap": true
+   },
+   {
+    "id": "vocal-ligaments",
+    "match": "^Vocal ligament",
+    "color": "#fff6dd",
+    "file": "data/larynx.json",
+    "cap": true
+   },
+   {
+    "id": "vestibular-folds",
+    "match": "^Vestibular fold",
+    "color": "#e8a6a0",
+    "file": "data/larynx.json",
+    "cap": true
+   },
+   {
+    "id": "cricothyroid-muscle",
+    "match": "^(Straight|Oblique) part of cricothyroid muscle",
+    "color": "#c0504a",
+    "file": "data/larynx.json"
+   },
+   {
+    "id": "posterior-cricoarytenoid",
+    "match": "^Posterior crico-arytenoid muscle",
+    "color": "#b8463f",
+    "file": "data/larynx.json"
+   },
+   {
+    "id": "lateral-cricoarytenoid",
+    "match": "^Lateral crico-arytenoid muscle",
+    "color": "#c65a50",
+    "file": "data/larynx.json"
+   },
+   {
+    "id": "transverse-arytenoid",
+    "match": "^Transverse arytenoid muscle$",
+    "color": "#b04a44",
+    "file": "data/larynx.json"
+   },
+   {
+    "id": "oblique-arytenoid",
+    "match": "^Ary-epiglottic part of oblique arytenoid",
+    "color": "#bc5249",
+    "file": "data/larynx.json"
+   },
+   {
+    "id": "thyroarytenoid",
+    "match": "^External part of thyro-arytenoid muscle",
+    "color": "#c9614f",
+    "file": "data/larynx.json"
+   },
+   {
+    "id": "thyroepiglottic",
+    "match": "^Thyro-epiglottic part of thyro-arytenoid",
+    "color": "#d06e5a",
+    "file": "data/larynx.json"
+   },
+   {
+    "id": "trachea",
+    "match": "^Trachea$",
+    "color": "#e9dccb",
+    "file": "data/larynx.json"
+   },
+   {
+    "id": "thyroid-gland",
+    "match": "^Thyroid gland$",
+    "color": "#b45a5a",
+    "file": "data/larynx.json",
+    "rough": 0.7
+   },
+   {
+    "id": "laryngopharynx",
+    "match": "^Laryngopharynx$",
+    "color": "#e9b4a8",
+    "file": "data/larynx.json",
+    "opacity": 0.55
+   }
+  ]
+ },
+ "vocal-fold-layers": {
+  "sources": [
+   {
+    "json": "data/vocalfold.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "epithelium",
+    "match": "^epithelium$",
+    "color": "#f2b8b4",
+    "file": "data/vocalfold.json",
+    "cap": true
+   },
+   {
+    "id": "superficial-lamina-propria",
+    "match": "^superficial-lamina-propria$",
+    "color": "#f6e6d6",
+    "file": "data/vocalfold.json",
+    "cap": true
+   },
+   {
+    "id": "intermediate-lamina-propria",
+    "match": "^intermediate-lamina-propria$",
+    "color": "#f0d78a",
+    "file": "data/vocalfold.json",
+    "cap": true
+   },
+   {
+    "id": "deep-lamina-propria",
+    "match": "^deep-lamina-propria$",
+    "color": "#f7f3ea",
+    "file": "data/vocalfold.json",
+    "cap": true
+   },
+   {
+    "id": "vocalis-muscle",
+    "match": "^vocalis-muscle$",
+    "color": "#c45a4e",
+    "file": "data/vocalfold.json",
+    "cap": true
+   },
+   {
+    "id": "elastic-fibres",
+    "match": "^elastic-fibres$",
+    "color": "#d9a520",
+    "file": "data/vocalfold.json",
+    "cap": true
+   },
+   {
+    "id": "collagen-fibres",
+    "match": "^collagen-fibres$",
+    "color": "#e9dcc4",
+    "file": "data/vocalfold.json",
+    "cap": true
+   },
+   {
+    "id": "muscle-fibres",
+    "match": "^muscle-fibres$",
+    "color": "#a83a33",
+    "file": "data/vocalfold.json",
+    "cap": true
+   }
+  ]
  }
 }
