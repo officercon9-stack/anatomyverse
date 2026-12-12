@@ -2218,5 +2218,431 @@
     "cap": true
    }
   ]
+ },
+ "intestines": {
+  "sources": [
+   {
+    "json": "data/intestines.json"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Blood_Vasculature_Large_Intestine.glb",
+    "only": "mesenteric|colic|sigmoid_artery|marginal|sigmoid_vein|rectal_vein"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.3,
+   "error": 0.004
+  },
+  "parts": [
+   {
+    "id": "duodenum",
+    "match": "^wall:VH_M_(duodenum_(superior|descending|horizonal|ascending)|duodenal_ampulla)$",
+    "color": "#e3a58e",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "jejunum",
+    "match": "^wall:VH_M_(jejunum)$",
+    "color": "#ec9f8c",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "ileum",
+    "match": "^wall:VH_M_(ileum)$",
+    "color": "#e6a38f",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "terminal-ileum",
+    "match": "^wall:VH_M_(ileum_terminal)$",
+    "color": "#e0998a",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "ileocaecal-valve",
+    "match": "^valve:VH_M_ileocecal_valve$",
+    "color": "#c9705f",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "caecum",
+    "match": "^wall:VH_M_(caecum)$",
+    "color": "#d7a37f",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "appendix",
+    "match": "^wall:VH_M_(vermiform_appendix)$",
+    "color": "#cf9677",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "ascending-colon",
+    "match": "^wall:VH_M_(ascending_colon)$",
+    "color": "#d9aa86",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "hepatic-flexure",
+    "match": "^wall:VH_M_(hepatic_flexure_of_colon)$",
+    "color": "#d4a27c",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "transverse-colon",
+    "match": "^wall:VH_M_(transverse_colon)$",
+    "color": "#dcae8a",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "splenic-flexure",
+    "match": "^wall:VH_M_(splenic_flexure_of_colon)$",
+    "color": "#d4a27c",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "descending-colon",
+    "match": "^wall:VH_M_(descending_colon)$",
+    "color": "#d9aa86",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "sigmoid-colon",
+    "match": "^wall:VH_M_(sigmoid_colon)$",
+    "color": "#d4a27c",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "rectum",
+    "match": "^wall:VH_M_(rectum)$",
+    "color": "#c98f73",
+    "cap": true,
+    "file": "data/intestines.json"
+   },
+   {
+    "id": "superior-mesenteric-artery",
+    "match": "VH_M_superior_mesenteric_artery$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "inferior-mesenteric-artery",
+    "match": "VH_M_inferior_mesenteric_artery$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "ileocolic-artery",
+    "match": "VH_M_ileocolic_artery$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "right-colic-artery",
+    "match": "VH_M_right_colic_artery$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "middle-colic-artery",
+    "match": "VH_M_middle_colic_artery$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "left-colic-artery",
+    "match": "VH_M_left_colic_artery$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "sigmoid-arteries",
+    "match": "VH_M_sigmoid_artery_[abc]$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "marginal-artery",
+    "match": "VH_M_marginal_artery_of_Drummond$",
+    "color": "#e05058",
+    "rough": 0.45
+   },
+   {
+    "id": "superior-mesenteric-vein",
+    "match": "VH_M_superior_mesenteric_vein$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "inferior-mesenteric-vein",
+    "match": "VH_M_inferior_mesenteric_vein$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "colic-veins",
+    "match": "VH_M_(ileocolic|right_colic|middle_colic|left_colic|sigmoid)_vein$",
+    "color": "#4a6dd0",
+    "rough": 0.45
+   },
+   {
+    "id": "rectal-veins",
+    "match": "VH_M_(superior_rectal_vein|middle_rectal_vein_[LR]|inferior_rectal_vein_[LR])$",
+    "color": "#4a6dd0",
+    "rough": 0.45
+   },
+   {
+    "id": "small-intestine-mucosa",
+    "match": "^mucosa:VH_M_(duoden|jejun|ileum)",
+    "color": "#e4807a",
+    "file": "data/intestines.json",
+    "cap": true,
+    "rough": 0.45
+   },
+   {
+    "id": "large-intestine-mucosa",
+    "match": "^mucosa:VH_M_(caecum|vermiform|ascending|hepatic|transverse|splenic|descending|sigmoid|rectum)",
+    "color": "#d98a78",
+    "file": "data/intestines.json",
+    "cap": true,
+    "rough": 0.45
+   }
+  ]
+ },
+ "intestinal-wall": {
+  "sources": [
+   {
+    "json": "data/intestinal_wall.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "villi",
+    "match": "^villi$",
+    "color": "#e98a80",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   },
+   {
+    "id": "crypts",
+    "match": "^crypts$",
+    "color": "#b85060",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   },
+   {
+    "id": "lamina-propria",
+    "match": "^lamina-propria$",
+    "color": "#f0b8a8",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   },
+   {
+    "id": "plica-core",
+    "match": "^plica-core$",
+    "color": "#f2dfc4",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   },
+   {
+    "id": "muscularis-mucosae",
+    "match": "^muscularis-mucosae$",
+    "color": "#a8463f",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   },
+   {
+    "id": "submucosa",
+    "match": "^submucosa$",
+    "color": "#f2dfc4",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   },
+   {
+    "id": "submucosal-vessels",
+    "match": "^submucosal-vessels$",
+    "color": "#d0353c",
+    "file": "data/intestinal_wall.json",
+    "cap": true,
+    "rough": 0.45
+   },
+   {
+    "id": "circular-muscle",
+    "match": "^circular-muscle$",
+    "color": "#b9503f",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   },
+   {
+    "id": "myenteric-plexus",
+    "match": "^myenteric-plexus$",
+    "color": "#f1c94a",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   },
+   {
+    "id": "longitudinal-muscle",
+    "match": "^longitudinal-muscle$",
+    "color": "#c96553",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   },
+   {
+    "id": "serosa",
+    "match": "^serosa$",
+    "color": "#efd2a8",
+    "file": "data/intestinal_wall.json",
+    "cap": true
+   }
+  ]
+ },
+ "villus": {
+  "sources": [
+   {
+    "json": "data/villus.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "enterocytes",
+    "match": "^enterocytes$",
+    "color": "#f2b0a6",
+    "file": "data/villus.json",
+    "cap": true
+   },
+   {
+    "id": "goblet-cells",
+    "match": "^goblet-cells$",
+    "color": "#c9d8f2",
+    "file": "data/villus.json",
+    "cap": true
+   },
+   {
+    "id": "brush-border",
+    "match": "^brush-border$",
+    "color": "#f6e2a8",
+    "file": "data/villus.json",
+    "cap": true
+   },
+   {
+    "id": "villus-core",
+    "match": "^villus-core$",
+    "color": "#f4d6cc",
+    "file": "data/villus.json",
+    "cap": true,
+    "opacity": 0.45
+   },
+   {
+    "id": "lacteal",
+    "match": "^lacteal$",
+    "color": "#f7f1d0",
+    "file": "data/villus.json",
+    "cap": true
+   },
+   {
+    "id": "villus-capillaries",
+    "match": "^villus-capillaries$",
+    "color": "#c3373e",
+    "file": "data/villus.json",
+    "cap": true
+   },
+   {
+    "id": "arteriole",
+    "match": "^arteriole$",
+    "color": "#d0353c",
+    "file": "data/villus.json",
+    "cap": true
+   },
+   {
+    "id": "venule",
+    "match": "^venule$",
+    "color": "#3f63c8",
+    "file": "data/villus.json",
+    "cap": true
+   },
+   {
+    "id": "crypt-cells",
+    "match": "^crypt-cells$",
+    "color": "#e7a39a",
+    "file": "data/villus.json",
+    "cap": true
+   },
+   {
+    "id": "paneth-cells",
+    "match": "^paneth-cells$",
+    "color": "#d1495b",
+    "file": "data/villus.json",
+    "cap": true
+   }
+  ]
+ },
+ "colon-segment": {
+  "sources": [
+   {
+    "json": "data/colon_segment.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "colon-wall",
+    "match": "^colon-wall$",
+    "color": "#dcae8a",
+    "file": "data/colon_segment.json",
+    "cap": true
+   },
+   {
+    "id": "colon-mucosa",
+    "match": "^colon-mucosa$",
+    "color": "#d98a78",
+    "file": "data/colon_segment.json",
+    "cap": true
+   },
+   {
+    "id": "taeniae-coli",
+    "match": "^taeniae-coli$",
+    "color": "#c98b62",
+    "file": "data/colon_segment.json",
+    "cap": true
+   },
+   {
+    "id": "semilunar-folds",
+    "match": "^semilunar-folds$",
+    "color": "#d07a6a",
+    "file": "data/colon_segment.json",
+    "cap": true
+   },
+   {
+    "id": "epiploic-appendages",
+    "match": "^epiploic-appendages$",
+    "color": "#f1d27a",
+    "file": "data/colon_segment.json",
+    "cap": true
+   }
+  ]
  }
 }

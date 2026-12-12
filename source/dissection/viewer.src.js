@@ -553,7 +553,7 @@ class OrganView {
       let tgt = new THREE.Vector3(), dist = this.fitDistance();
       if (st.focus) {   // frame a group of parts instead of the whole organ
         const b = new THREE.Box3(); for (const id of st.focus) { const q = this.parts.get(id); if (q) { q.mesh.geometry.computeBoundingBox(); b.union(q.mesh.geometry.boundingBox); } }
-        if (!b.isEmpty()) { tgt = b.getCenter(new THREE.Vector3()); dist *= Math.max(0.2, b.getSize(new THREE.Vector3()).length() / 2 / this.radius); }
+        if (!b.isEmpty()) { tgt = b.getCenter(new THREE.Vector3()); dist *= Math.max(0.25, 1.35 * b.getSize(new THREE.Vector3()).length() / 2 / this.radius); }
       }
       this.controls.target.copy(tgt); this.camera.position.copy(tgt).add(d.multiplyScalar(dist)); this.camera.lookAt(tgt); this.controls.update();
     } else if (!st.cut) this.frameView();

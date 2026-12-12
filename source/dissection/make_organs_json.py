@@ -9,8 +9,9 @@ from content_micro_lung import ALVEOLI, BARRIER
 from content_larynx import LARYNX, VOCAL_FOLD
 from content_stomach import STOMACH, STOMACH_WALL, GASTRIC_GLAND
 from content_liver import LIVER, LOBULE, PANCREAS_HIST
+from content_intestines import INTESTINES, INTESTINAL_WALL, VILLUS, COLON_SEG
 REVIEW = 'Descriptions and supply notes were written from standard anatomy texts and are pending expert review. Use them for study alongside your textbook.'
-organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD, 'stomach': STOMACH, 'stomach-wall': STOMACH_WALL, 'gastric-gland': GASTRIC_GLAND, 'liver': LIVER, 'hepatic-lobule': LOBULE, 'pancreas-histology': PANCREAS_HIST}
+organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD, 'stomach': STOMACH, 'stomach-wall': STOMACH_WALL, 'gastric-gland': GASTRIC_GLAND, 'liver': LIVER, 'hepatic-lobule': LOBULE, 'pancreas-histology': PANCREAS_HIST, 'intestines': INTESTINES, 'intestinal-wall': INTESTINAL_WALL, 'villus': VILLUS, 'colon-segment': COLON_SEG}
 for o in organs.values():
     o['review'] = REVIEW
     o['reviewStatus'] = 'pending-expert-review'
