@@ -7,8 +7,9 @@ from content_brain_eye import BRAIN, EYE
 from content_lungs import LUNGS
 from content_micro_lung import ALVEOLI, BARRIER
 from content_larynx import LARYNX, VOCAL_FOLD
+from content_stomach import STOMACH, STOMACH_WALL, GASTRIC_GLAND
 REVIEW = 'Descriptions and supply notes were written from standard anatomy texts and are pending expert review. Use them for study alongside your textbook.'
-organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD}
+organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD, 'stomach': STOMACH, 'stomach-wall': STOMACH_WALL, 'gastric-gland': GASTRIC_GLAND}
 for o in organs.values():
     o['review'] = REVIEW
     o['reviewStatus'] = 'pending-expert-review'
@@ -16,7 +17,7 @@ for o in organs.values():
         for pid in g['parts']:
             assert pid in o['parts'], (o['name'], pid)
     for st in o.get('steps', []):
-        for pid in st.get('hide', []) + st.get('ghost', []):
+        for pid in st.get('hide', []) + st.get('ghost', []) + st.get('show', []):
             assert pid in o['parts'], (o['name'], 'step', pid)
 data = {'version': 1, 'intro': 'Cut organs open in 3D, as in an atlas. Every part is named, with its blood, nerve and lymph supply.', 'organs': organs}
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'dissection', 'organs.json')

@@ -540,7 +540,8 @@ class OrganView {
   setStep(i) {
     const st = this.organ.steps[i]; if (!st) return; this.stepIdx = i;
     const hide = new Set(st.hide || []);
-    for (const p of this.parts.values()) p.visible = !hide.has(p.id) && !(this.organ.hidden || []).includes(p.id);
+    const show = new Set(st.show || []);
+    for (const p of this.parts.values()) p.visible = !hide.has(p.id) && (show.has(p.id) || !(this.organ.hidden || []).includes(p.id));
     this.ghost = new Set(st.ghost || []); this.sel = null; this.isolate = false;
     this.explode = st.explode || 0; if (this.explodeInput) this.explodeInput.value = String(this.explode);
     this.cutOn = !!st.cut;

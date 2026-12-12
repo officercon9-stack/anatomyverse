@@ -1458,5 +1458,333 @@
     "cap": true
    }
   ]
+ },
+ "stomach": {
+  "sources": [
+   {
+    "json": "data/stomach.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.7,
+   "error": 0.0003
+  },
+  "parts": [
+   {
+    "id": "cardia",
+    "match": "^wall:cardia$",
+    "color": "#e8a493",
+    "file": "data/stomach.json",
+    "cap": true
+   },
+   {
+    "id": "fundus",
+    "match": "^wall:fundus$",
+    "color": "#e59886",
+    "file": "data/stomach.json",
+    "cap": true
+   },
+   {
+    "id": "body-of-stomach",
+    "match": "^wall:body$",
+    "color": "#e2917f",
+    "file": "data/stomach.json",
+    "cap": true
+   },
+   {
+    "id": "pyloric-antrum",
+    "match": "^wall:pyloric-antrum$",
+    "color": "#dd8a78",
+    "file": "data/stomach.json",
+    "cap": true
+   },
+   {
+    "id": "pylorus",
+    "match": "^wall:pylorus$",
+    "color": "#c9705f",
+    "file": "data/stomach.json",
+    "cap": true
+   },
+   {
+    "id": "submucosa",
+    "match": "^submucosa$",
+    "color": "#f3e1c8",
+    "file": "data/stomach.json",
+    "cap": true
+   },
+   {
+    "id": "mucosa",
+    "match": "^mucosa$",
+    "color": "#d4625c",
+    "file": "data/stomach.json",
+    "cap": true,
+    "rough": 0.45
+   },
+   {
+    "id": "oesophagus",
+    "match": "^Oesophagus$",
+    "color": "#d99a86",
+    "file": "data/stomach.json"
+   },
+   {
+    "id": "duodenum",
+    "match": "^Duodenum$",
+    "color": "#e3a58e",
+    "file": "data/stomach.json"
+   },
+   {
+    "id": "lesser-omentum",
+    "match": "^Lesser omentum$",
+    "color": "#f1d891",
+    "file": "data/stomach.json",
+    "opacity": 0.55
+   },
+   {
+    "id": "greater-omentum",
+    "match": "^Greater omentum$",
+    "color": "#f1d891",
+    "file": "data/stomach.json",
+    "opacity": 0.5
+   },
+   {
+    "id": "abdominal-aorta",
+    "match": "^Abdominal aorta$",
+    "color": "#c8343b",
+    "file": "data/stomach.json",
+    "rough": 0.45
+   },
+   {
+    "id": "coeliac-trunk",
+    "match": "^Coeliac trunk$",
+    "color": "#d43a40",
+    "file": "data/stomach.json",
+    "rough": 0.45
+   },
+   {
+    "id": "left-gastric-artery",
+    "match": "^Left gastric artery$",
+    "color": "#d9434a",
+    "file": "data/stomach.json",
+    "rough": 0.45
+   },
+   {
+    "id": "splenic-artery",
+    "match": "^Splenic artery$",
+    "color": "#d9434a",
+    "file": "data/stomach.json",
+    "rough": 0.45
+   },
+   {
+    "id": "common-hepatic-artery",
+    "match": "^Common hepatic artery$",
+    "color": "#d9434a",
+    "file": "data/stomach.json",
+    "rough": 0.45
+   },
+   {
+    "id": "gastroduodenal-artery",
+    "match": "^Gastroduodenal artery$",
+    "color": "#d9434a",
+    "file": "data/stomach.json",
+    "rough": 0.45
+   },
+   {
+    "id": "gastro-omental-veins",
+    "match": "^(Right|Left) gastro-omental vein$",
+    "color": "#3f63c8",
+    "file": "data/stomach.json",
+    "rough": 0.45
+   }
+  ]
+ },
+ "stomach-wall": {
+  "sources": [
+   {
+    "json": "data/stomach_wall.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "mucosa-block",
+    "match": "^mucosa-block$",
+    "color": "#d8746c",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "gastric-pits",
+    "match": "^gastric-pits$",
+    "color": "#8e2f30",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "gastric-glands",
+    "match": "^gastric-glands$",
+    "color": "#b84f6a",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "muscularis-mucosae",
+    "match": "^muscularis-mucosae$",
+    "color": "#a8463f",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "submucosa-block",
+    "match": "^submucosa-block$",
+    "color": "#f2dfc4",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "submucosal-artery",
+    "match": "^submucosal-artery$",
+    "color": "#d0353c",
+    "file": "data/stomach_wall.json",
+    "cap": true,
+    "rough": 0.45
+   },
+   {
+    "id": "submucosal-vein",
+    "match": "^submucosal-vein$",
+    "color": "#3f63c8",
+    "file": "data/stomach_wall.json",
+    "cap": true,
+    "rough": 0.45
+   },
+   {
+    "id": "submucosal-plexus",
+    "match": "^submucosal-plexus$",
+    "color": "#f1c94a",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "oblique-muscle",
+    "match": "^oblique-muscle$",
+    "color": "#c25a4c",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "oblique-fibres",
+    "match": "^oblique-fibres$",
+    "color": "#a8463d",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "circular-muscle",
+    "match": "^circular-muscle$",
+    "color": "#b9503f",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "circular-fibres",
+    "match": "^circular-fibres$",
+    "color": "#9e4034",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "myenteric-plexus",
+    "match": "^myenteric-plexus$",
+    "color": "#f1c94a",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "longitudinal-muscle",
+    "match": "^longitudinal-muscle$",
+    "color": "#c96553",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "longitudinal-fibres",
+    "match": "^longitudinal-fibres$",
+    "color": "#ab4b3e",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   },
+   {
+    "id": "serosa",
+    "match": "^serosa$",
+    "color": "#efd2a8",
+    "file": "data/stomach_wall.json",
+    "cap": true
+   }
+  ]
+ },
+ "gastric-gland": {
+  "sources": [
+   {
+    "json": "data/gastric_gland.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "surface-mucous-cells",
+    "match": "^surface-mucous-cells$",
+    "color": "#ece1f2",
+    "file": "data/gastric_gland.json",
+    "cap": true
+   },
+   {
+    "id": "mucous-neck-cells",
+    "match": "^mucous-neck-cells$",
+    "color": "#d9c7ea",
+    "file": "data/gastric_gland.json",
+    "cap": true
+   },
+   {
+    "id": "parietal-cells",
+    "match": "^parietal-cells$",
+    "color": "#f08aa8",
+    "file": "data/gastric_gland.json",
+    "cap": true
+   },
+   {
+    "id": "chief-cells",
+    "match": "^chief-cells$",
+    "color": "#7a5bc4",
+    "file": "data/gastric_gland.json",
+    "cap": true
+   },
+   {
+    "id": "enteroendocrine-cells",
+    "match": "^enteroendocrine-cells$",
+    "color": "#e8c35a",
+    "file": "data/gastric_gland.json",
+    "cap": true
+   },
+   {
+    "id": "gland-lumen",
+    "match": "^gland-lumen$",
+    "color": "#fbf3e6",
+    "file": "data/gastric_gland.json",
+    "cap": true
+   },
+   {
+    "id": "lamina-propria",
+    "match": "^lamina-propria$",
+    "color": "#f3d6df",
+    "file": "data/gastric_gland.json",
+    "cap": true,
+    "opacity": 0.25
+   }
+  ]
  }
 }
