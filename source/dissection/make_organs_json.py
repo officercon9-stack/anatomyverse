@@ -25,7 +25,20 @@ for o in organs.values():
     for st in o.get('steps', []):
         for pid in st.get('hide', []) + st.get('ghost', []) + st.get('show', []):
             assert pid in o['parts'], (o['name'], 'step', pid)
-data = {'version': 1, 'intro': 'Cut organs open in 3D, as in an atlas. Every part is named, with its blood, nerve and lymph supply.', 'organs': organs}
+# Catalogue sections, in curriculum order. Each top-level entry names its section in SYSTEM.
+SECTIONS = [
+    ('regions', 'Regions'), ('musculoskeletal', 'Bones, joints and muscles'), ('nervous', 'Nervous system and senses'),
+    ('cardiorespiratory', 'Heart, lungs and airway'), ('digestive', 'Digestive system'), ('urogenital', 'Urinary and reproductive'),
+    ('integumentary', 'Skin'), ('endocrine', 'Endocrine glands'), ('lymphatic', 'Lymphatic and immune system'),
+]
+SYSTEM = {'kidney': 'urogenital', 'heart': 'cardiorespiratory', 'brain': 'nervous', 'eye': 'nervous', 'lungs': 'cardiorespiratory',
+          'larynx': 'cardiorespiratory', 'stomach': 'digestive', 'liver': 'digestive', 'intestines': 'digestive', 'bladder': 'urogenital',
+          'male-reproductive': 'urogenital', 'female-reproductive': 'urogenital'}
+for k, o in organs.items():
+    if not o.get('parent'):
+        assert k in SYSTEM, ('no catalogue section', k)
+        o['system'] = SYSTEM[k]
+data = {'version': 1, 'sections': [{'id': a, 'name': b} for a, b in SECTIONS if any(SYSTEM.get(k) == a for k in organs)], 'intro': 'Organs and body regions opened in 3D, as in an atlas. Every part is named, with its blood, nerve and lymph supply.', 'organs': organs}
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'dissection', 'organs.json')
 json.dump(data, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
 print('wrote', os.path.relpath(out), os.path.getsize(out), 'bytes')

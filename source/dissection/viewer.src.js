@@ -12,7 +12,7 @@ import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js
 const CSS = `
 .dx-root{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;background:var(--av-bg,#0f2149);color:var(--av-text,#f3f7ff);font:14px/1.35 Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans',Arial,sans-serif;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
 .dx-top{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--av-border,#2a4785);min-height:48px}
-.dx-top h1{font-size:16px;font-weight:650;margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dx-top h1{font-size:16px;line-height:1.25;font-weight:650;margin:0;flex:1;min-width:0;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .dx-root button,.dx-root input{font-family:inherit}
 .dx-btn{appearance:none;border:1px solid var(--av-border,#2a4785);background:var(--av-surface,#183166);color:inherit;border-radius:10px;padding:7px 11px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
 .dx-btn[aria-pressed=true]{background:var(--av-accent,#176bff);border-color:var(--av-accent,#176bff);color:#fff}
@@ -30,9 +30,11 @@ const CSS = `
 .dx-msg{position:absolute;inset:0;display:grid;place-items:center;color:#444;font-size:14px;text-align:center;padding:20px}
 .dx-tip{position:absolute;left:8px;bottom:6px;color:#6b6457;font-size:11px;pointer-events:none}
 .dx-main{flex:1;min-height:0;display:flex;flex-direction:column}
-.dx-panel{border-top:1px solid var(--av-border,#2a4785);background:var(--av-bg-elevated,#142a5a);max-height:36vh;display:flex;flex-direction:column}
+.dx-panel{border-top:1px solid var(--av-border,#2a4785);background:var(--av-bg-elevated,#142a5a);max-height:42vh;display:flex;flex-direction:column}
 @media (min-width:900px){.dx-main{flex-direction:row}.dx-panel{max-height:none;width:380px;flex:none;border-top:0;border-left:1px solid var(--av-border,#2a4785)}.dx-row{flex-wrap:wrap}}
-.dx-row{display:flex;gap:6px;align-items:center;padding:8px 10px;overflow-x:auto;scrollbar-width:none}
+.dx-row{display:flex;flex-wrap:wrap;gap:5px;align-items:center;padding:6px 10px}
+.dx-row .dx-btn{padding:5px 9px;font-size:12.5px;border-radius:9px}
+@media (max-width:899px){.dx-panel{overflow-y:auto;overscroll-behavior:contain}.dx-panel>.dx-body{flex-shrink:0;overflow:visible}.dx-tabs{position:sticky;top:0;z-index:1;background:var(--av-bg-elevated,#142a5a)}}
 .dx-row::-webkit-scrollbar{display:none}
 .dx-slider{display:flex;align-items:center;gap:8px;padding:0 12px 6px;font-size:12px;color:var(--av-text-muted,#bccaeb)}
 .dx-slider input{flex:1;accent-color:var(--av-cyan,#00e5ff)}
@@ -58,15 +60,21 @@ const CSS = `
 .dx-step{display:flex;align-items:center;gap:8px;padding:8px 10px 0}
 .dx-step b{font-size:13px;flex:1;min-width:0}
 .dx-step small{color:var(--av-text-faint,#8fa1c9);font-size:11.5px;white-space:nowrap}
-.dx-steptext{padding:4px 12px 0;font-size:12.5px;color:var(--av-text-muted,#bccaeb)}
+.dx-steptext{padding:4px 12px 0;font-size:12.5px;color:var(--av-text-muted,#bccaeb);max-height:6.9em;overflow-y:auto;overflow-wrap:anywhere;flex:none}
+.dx-panel>*{flex-shrink:0}.dx-panel>.dx-body{flex-shrink:1}
 .dx-mag{background:var(--av-grad-violet,#9b4dff)!important;border-color:transparent!important;color:#fff!important}
 .dx-scale{position:absolute;right:8px;top:8px;background:rgba(255,255,255,.85);color:#333;font-size:11px;padding:3px 7px;border-radius:6px;pointer-events:none}
 .dx-note{font-size:11.5px;color:var(--av-text-faint,#8fa1c9);margin-top:10px}
-.dx-pick{flex:1;overflow-y:auto;padding:14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;align-content:start}
-.dx-tile{appearance:none;text-align:left;border:1px solid var(--av-border,#2a4785);background:var(--av-glass,#183166);color:inherit;border-radius:16px;padding:14px;font:inherit;cursor:pointer;min-height:120px;display:flex;flex-direction:column;gap:6px}
-.dx-tile b{font-size:16px}
-.dx-tile span{font-size:12.5px;color:var(--av-text-muted,#bccaeb)}
-.dx-tile i{font-style:normal;font-size:28px}
+.dx-pick{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:4px 14px 24px}
+.dx-intro{margin:0 0 4px;color:var(--av-text-muted,#bccaeb);font-size:13px}
+.dx-sec{margin:18px 2px 8px;font-size:12px;font-weight:650;letter-spacing:.05em;text-transform:uppercase;color:var(--av-text-faint,#8fa1c9)}
+.dx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));grid-auto-rows:auto;gap:10px;align-items:stretch}
+.dx-tile{appearance:none;box-sizing:border-box;text-align:left;border:1px solid var(--av-border,#2a4785);background:var(--av-glass,#183166);color:inherit;border-radius:14px;padding:12px;font:inherit;cursor:pointer;height:auto;min-height:0;max-height:none;overflow:visible;white-space:normal;display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+.dx-tile:focus-visible{outline:2px solid var(--av-focus,#00e5ff);outline-offset:2px}
+.dx-tile b{display:block;font-size:15px;line-height:1.25;overflow-wrap:anywhere;hyphens:auto}
+.dx-tile span{display:block;font-size:12.5px;line-height:1.35;color:var(--av-text-muted,#bccaeb);overflow-wrap:anywhere}
+.dx-tile i{font-style:normal;font-size:26px;line-height:1}
+.dx-tile em{font-style:normal;font-size:11px;color:var(--av-text-faint,#8fa1c9);margin-top:2px}
 `;
 
 const PAPER = 0xf5f1e8;
@@ -96,15 +104,23 @@ export function mountDissection(host, opts) {
 
   if (!organId || !data.organs[organId]) {
     header('Dissection', false);
-    const intro = el('p', null, data.intro); intro.style.cssText = 'margin:12px 14px 0;color:var(--av-text-muted,#bccaeb);font-size:13px';
-    root.appendChild(intro);
-    const grid = el('div', 'dx-pick');
-    for (const [id, o] of Object.entries(data.organs)) {
-      if (o.parent) continue;
-      const t = el('button', 'dx-tile'); t.innerHTML = `<i aria-hidden="true">${o.icon || ''}</i><b>${esc(o.name)}</b><span>${esc(o.tagline)}</span>`;
-      t.onclick = () => go(id); grid.appendChild(t);
+    const pick = el('div', 'dx-pick');
+    pick.appendChild(el('p', 'dx-intro', data.intro));
+    const subs = {}; for (const o of Object.values(data.organs)) if (o.parent) subs[o.parent] = (subs[o.parent] || 0) + 1;
+    const sections = data.sections || [{ id: undefined, name: '' }];
+    for (const sec of sections) {
+      const items = Object.entries(data.organs).filter(([, o]) => !o.parent && (sec.id === undefined || o.system === sec.id));
+      if (!items.length) continue;
+      if (sec.name) pick.appendChild(el('h2', 'dx-sec', sec.name));
+      const grid = el('div', 'dx-grid');
+      for (const [id, o] of items) {
+        const t = el('button', 'dx-tile');
+        t.innerHTML = `<i aria-hidden="true">${o.icon || ''}</i><b>${esc(o.name)}</b><span>${esc(o.tagline)}</span>` + (subs[id] ? `<em>+ ${subs[id]} magnified view${subs[id] > 1 ? 's' : ''}</em>` : '');
+        t.onclick = () => go(id); grid.appendChild(t);
+      }
+      pick.appendChild(grid);
     }
-    root.appendChild(grid);
+    root.appendChild(pick);
     return { destroy() { disposed = true; root.remove(); } };
   }
 
