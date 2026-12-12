@@ -10,9 +10,10 @@ import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.j
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const CSS = `
-.dx-root{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;background:var(--av-bg,#0f2149);color:var(--av-text,#f3f7ff);font:14px/1.35 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+.dx-root{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;background:var(--av-bg,#0f2149);color:var(--av-text,#f3f7ff);font:14px/1.35 Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans',Arial,sans-serif;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
 .dx-top{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--av-border,#2a4785);min-height:48px}
 .dx-top h1{font-size:16px;font-weight:650;margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dx-root button,.dx-root input{font-family:inherit}
 .dx-btn{appearance:none;border:1px solid var(--av-border,#2a4785);background:var(--av-surface,#183166);color:inherit;border-radius:10px;padding:7px 11px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
 .dx-btn[aria-pressed=true]{background:var(--av-accent,#176bff);border-color:var(--av-accent,#176bff);color:#fff}
 .dx-btn:focus-visible{outline:2px solid var(--av-focus,#00e5ff);outline-offset:1px}
@@ -121,7 +122,7 @@ export function mountDissection(host, opts) {
   const msg = el('div', 'dx-msg', 'Loading the ' + organ.name.toLowerCase() + '…'); stage.appendChild(msg);
   const panel = el('div', 'dx-panel'); main.appendChild(panel);
 
-  view = new OrganView(stage, panel, organ, base, msg, go);
+  view = new OrganView(stage, panel, organ, base, msg, go); window.__dxView = view;
   return { destroy() { disposed = true; view && view.dispose(); root.remove(); } };
 }
 
@@ -363,13 +364,26 @@ class OrganView {
   }
 
   /* ID pass: every visible part drawn in a flat colour that encodes its number (caps too). */
-  renderIds(w, h, viewOffset) {
+  renderIds(w, h, viewOffset, mode = 'opaque') {
     const t = this.idTarget; if (t.width !== w || t.height !== h) t.setSize(w, h);
-    const swapped = [];
+    const swapped = [], front = mode === 'front';
+    const depthOnly = this._depthOnly ||= new THREE.MeshBasicMaterial({ colorWrite: false, side: THREE.DoubleSide, clippingPlanes: [this.clip] });
     for (const p of this.parts.values()) {
       const c = new THREE.Color((p.k & 255) / 255, ((p.k >> 8) & 255) / 255, 0);
-      if (p.mesh.visible) { swapped.push([p.mesh, p.mesh.material, p.mesh.visible]); p.mesh.material = p._idm ||= new THREE.MeshBasicMaterial({ color: c, side: THREE.DoubleSide, clippingPlanes: [this.clip] }); if (p.transparent || p._gh) p.mesh.visible = false; }
-      if (p.cap) { swapped.push([p.cap, p.cap.material, p.cap.visible]); const m = p.cap.material; p.cap.material = p._idc ||= new THREE.MeshBasicMaterial({ color: c, stencilWrite: true, stencilRef: 0, stencilFunc: THREE.NotEqualStencilFunc, stencilFail: THREE.ReplaceStencilOp, stencilZFail: THREE.ReplaceStencilOp, stencilZPass: THREE.ReplaceStencilOp, depthFunc: THREE.LessEqualDepth, side: THREE.DoubleSide }); }
+      const see = p.transparent && !p._gh;
+      if (p.mesh.visible) {
+        swapped.push([p.mesh, p.mesh.material, p.mesh.visible, p.mesh.renderOrder]);
+        p.mesh.material = p._idm ||= new THREE.MeshBasicMaterial({ color: c, side: THREE.DoubleSide, clippingPlanes: [this.clip] });
+        if (p._gh) p.mesh.visible = false;
+        else if (!front && see) p.mesh.visible = false;                         // opaque pass: skip see-through parts
+        else if (front && !see) p.mesh.material = depthOnly;                    // front pass: solid parts only hide what is behind them
+        if (front && see) p.mesh.renderOrder = 2000;                            // after every solid part and cut face
+      }
+      if (p.cap) {
+        swapped.push([p.cap, p.cap.material, p.cap.visible, p.cap.renderOrder]);
+        p.cap.material = front ? (p._idcd ||= new THREE.MeshBasicMaterial({ colorWrite: false, stencilWrite: true, stencilRef: 0, stencilFunc: THREE.NotEqualStencilFunc, stencilFail: THREE.ReplaceStencilOp, stencilZFail: THREE.ReplaceStencilOp, stencilZPass: THREE.ReplaceStencilOp, depthFunc: THREE.LessEqualDepth, side: THREE.DoubleSide }))
+          : (p._idc ||= new THREE.MeshBasicMaterial({ color: c, stencilWrite: true, stencilRef: 0, stencilFunc: THREE.NotEqualStencilFunc, stencilFail: THREE.ReplaceStencilOp, stencilZFail: THREE.ReplaceStencilOp, stencilZPass: THREE.ReplaceStencilOp, depthFunc: THREE.LessEqualDepth, side: THREE.DoubleSide }));
+      }
     }
     const r = this.renderer, oldClear = r.getClearColor(new THREE.Color()), oldA = r.getClearAlpha(), oldPR = r.getPixelRatio();
     const oldCS = r.outputColorSpace, oldTM = r.toneMapping;
@@ -380,13 +394,22 @@ class OrganView {
     if (viewOffset) { cam.clearViewOffset(); cam.updateProjectionMatrix(); }
     const buf = new Uint8Array(w * h * 4); r.readRenderTargetPixels(t, 0, 0, w, h, buf);
     r.setClearColor(oldClear, oldA); r.outputColorSpace = oldCS; r.toneMapping = oldTM; r.setPixelRatio(oldPR);
-    for (const [o, m, v] of swapped) { o.material = m; o.visible = v; }
-    // second pass for see-through parts (cornea, lens, vitreous): used only when nothing opaque gave them a place
+    for (const [o, m, v, ro] of swapped) { o.material = m; o.visible = v; o.renderOrder = ro; }
     return buf;
   }
   idAt(buf, i) { return buf[4 * i] + (buf[4 * i + 1] << 8); }
   partByK(k) { for (const p of this.parts.values()) if (p.k === k) return p; return null; }
 
+  checkLabels() {
+    const out = []; if (!this._ids || !this.lastLabels) return out;
+    const { idO, idF } = this._ids;
+    for (const c of this.lastLabels) {
+      const see = c.p.transparent && !c.p._gh, k = c.p.k, here = see && idF[c.i] === k ? k : idO[c.i];   // see-through parts may sit on their own (solid) cut face
+      if (here !== k) out.push({ label: c.p.info.label || c.p.info.name, problem: 'dot not on its part', on: (this.partByK(here) || {}).id || 'nothing' });
+      else if (!see && idF[c.i] && idF[c.i] !== k) out.push({ label: c.p.info.label || c.p.info.name, problem: 'dot behind a see-through part', on: this.partByK(idF[c.i]).id, soft: true });
+    }
+    return out;
+  }
   labelsSoon(ms) { clearTimeout(this.lt); this.lt = setTimeout(() => { if (!this.moving && !this.dead) this.layoutLabels(); }, ms); }
 
   layoutLabels() {
@@ -396,37 +419,46 @@ class OrganView {
     const W = this.stage.clientWidth, H = this.stage.clientHeight; if (!W || !H) return;
     const s = Math.min(1, 300 / Math.max(W, H)); const w = Math.max(8, Math.round(W * s)), h = Math.max(8, Math.round(H * s));
     this.renderer.render(this.scene, this.camera);
-    const buf = this.renderIds(w, h);
-    // distance to the edge of each region (chamfer 3-4), rows bottom-up in the buffer
-    const N = w * h, id = new Int32Array(N), d = new Float32Array(N);
-    for (let i = 0; i < N; i++) id[i] = this.idAt(buf, i);
-    const INF = 1e9;
-    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-      const i = y * w + x; if (!id[i]) { d[i] = 0; continue; }
-      const edge = x === 0 || y === 0 || x === w - 1 || y === h - 1 || id[i - 1] !== id[i] || id[i + 1] !== id[i] || id[i - w] !== id[i] || id[i + w] !== id[i];
-      d[i] = edge ? 1 : INF;
-    }
-    for (let y = 1; y < h; y++) for (let x = 1; x < w - 1; x++) { const i = y * w + x; if (d[i] <= 1) continue; d[i] = Math.min(d[i], d[i - 1] + 1, d[i - w] + 1, d[i - w - 1] + 1.4, d[i - w + 1] + 1.4); }
-    for (let y = h - 2; y >= 0; y--) for (let x = w - 2; x > 0; x--) { const i = y * w + x; if (d[i] <= 1) continue; d[i] = Math.min(d[i], d[i + 1] + 1, d[i + w] + 1, d[i + w + 1] + 1.4, d[i + w - 1] + 1.4); }
+    const N = w * h;
+    const ids = buf => { const a = new Int32Array(N); for (let i = 0; i < N; i++) a[i] = this.idAt(buf, i); return a; };
+    const dist = id => {   // distance to the edge of each region (chamfer), rows bottom-up in the buffer
+      const d = new Float32Array(N), INF = 1e9;
+      for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+        const i = y * w + x; if (!id[i]) { d[i] = 0; continue; }
+        const edge = x === 0 || y === 0 || x === w - 1 || y === h - 1 || id[i - 1] !== id[i] || id[i + 1] !== id[i] || id[i - w] !== id[i] || id[i + w] !== id[i];
+        d[i] = edge ? 1 : INF;
+      }
+      for (let y = 1; y < h; y++) for (let x = 1; x < w - 1; x++) { const i = y * w + x; if (d[i] <= 1) continue; d[i] = Math.min(d[i], d[i - 1] + 1, d[i - w] + 1, d[i - w - 1] + 1.4, d[i - w + 1] + 1.4); }
+      for (let y = h - 2; y >= 0; y--) for (let x = w - 2; x > 0; x--) { const i = y * w + x; if (d[i] <= 1) continue; d[i] = Math.min(d[i], d[i + 1] + 1, d[i + w] + 1, d[i + w + 1] + 1.4, d[i + w - 1] + 1.4); }
+      return d;
+    };
+    const idO = ids(this.renderIds(w, h, null, 'opaque'));
+    const hasSee = [...this.parts.values()].some(p => p.transparent && !p._gh && p.mesh.visible);
+    const idF = hasSee ? ids(this.renderIds(w, h, null, 'front')) : new Int32Array(N);
+    const dO = dist(idO), dF = hasSee ? dist(idF) : null;
     const best = new Map(); let minX = W, maxX = 0;
-    for (let i = 0; i < N; i++) {
-      const k = id[i]; if (!k) continue; const x = i % w; minX = Math.min(minX, x); maxX = Math.max(maxX, x);
-      const b = best.get(k) || { k, area: 0, d: 0, i: 0 }; b.area++; if (d[i] > b.d) { b.d = d[i]; b.i = i; } best.set(k, b);
-    }
-    // see-through parts that only show through others
-    for (const p of this.parts.values()) if ((p.transparent || p._gh) && p.mesh.visible && !best.has(p.k) && !p._gh) {
-      const c = p.centroid.clone().add(p.mesh.position).project(this.camera); if (Math.abs(c.x) < 1 && Math.abs(c.y) < 1) best.set(p.k, { k: p.k, area: 40, d: 3, i: Math.round((c.y + 1) / 2 * (h - 1)) * w + Math.round((c.x + 1) / 2 * (w - 1)), see: true });
-    }
+    // solid parts: prefer places not covered by a see-through part; see-through parts: only where they are in front,
+    // preferring places with nothing solid behind them, so the dot never lands on another structure
+    const take = (id, d, other, coveredWeight) => {
+      for (let i = 0; i < N; i++) {
+        const k = id[i]; if (!k) continue; const x = i % w; minX = Math.min(minX, x); maxX = Math.max(maxX, x);
+        const sc = d[i] * (other[i] ? coveredWeight : 1);
+        const b = best.get(k) || { k, area: 0, d: 0, sc: 0, i: 0 }; b.area++; if (sc > b.sc) { b.sc = sc; b.d = d[i]; b.i = i; } best.set(k, b);
+      }
+    };
+    take(idO, dO, idF, 0.3);
+    if (hasSee) take(idF, dF, idO, 0.6);
+    this._ids = { idO, idF, w, h, s };
     const minArea = Math.max(6, N * 0.0004);
-    let pool = [...best.values()].filter(b => (b.area >= minArea && b.d >= 1.5) || b.see);
-    if (pool.length < 7) pool = [...best.values()].filter(b => (b.area >= 3 && b.d >= 0.9) || b.see);   // few big parts: label the small ones too
+    let pool = [...best.values()].filter(b => b.area >= minArea && b.d >= 1.5);
+    if (pool.length < 7) pool = [...best.values()].filter(b => b.area >= 3 && b.d >= 0.9);   // few big parts: label the small ones too
     let cands = pool.map(b => {
       const p = this.partByK(b.k); const x = (b.i % w + 0.5) / s, y = (h - 1 - Math.floor(b.i / w) + 0.5) / s;
       const pri = (p.id === this.sel ? 1e9 : 0) + (p.info.priority || 1) * 1000 + Math.min(b.area, 5000) / 10;
-      return { p, x, y, pri };
+      return { p, x, y, pri, i: b.i };
     }).filter(c => c.p);
     const maxLab = W < 520 ? 13 : 20;
-    cands.sort((a, b) => b.pri - a.pri); cands = cands.slice(0, maxLab);
+    cands.sort((a, b) => b.pri - a.pri); cands = cands.slice(0, maxLab); this.lastLabels = cands;
     const cx = ((minX + maxX) / 2 + 0.5) / s;
     const L = [], R = [];
     for (const c of cands) (c.x < cx ? L : R).push(c);
@@ -481,8 +513,8 @@ class OrganView {
       if (Math.hypot(e.clientX - sx, e.clientY - sy) > 6 || performance.now() - t0 > 500) return;
       const r = c.getBoundingClientRect(); const x = e.clientX - r.left, y = e.clientY - r.top;
       const W = r.width, H = r.height;
-      const buf = this.renderIds(1, 1, [W, H, x, y, 1, 1]);
-      const p = this.partByK(this.idAt(buf, 0));
+      const f = this.partByK(this.idAt(this.renderIds(1, 1, [W, H, x, y, 1, 1], 'front'), 0));
+      const p = f || this.partByK(this.idAt(this.renderIds(1, 1, [W, H, x, y, 1, 1], 'opaque'), 0));
       this.select(p ? (p.id === this.sel ? null : p.id) : null);
     });
   }

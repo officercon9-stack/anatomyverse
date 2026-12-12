@@ -4,7 +4,7 @@
    and the organ models are only downloaded when the layer is opened. */
 (function () {
   'use strict';
-  var V = '7', BASE = './dissection/', view = null, host = null, dataP = null, modP = null, entry = '';
+  var V = '8', BASE = './dissection/', view = null, host = null, dataP = null, modP = null, entry = '';
 
   function route() { var m = /^#\/dissection(?:\/([a-z-]+))?\/?(?:\?.*)?$/.exec(location.hash); return m ? { organ: m[1] || '' } : null; }
   function loadData() { return dataP || (dataP = fetch(BASE + 'organs.json?v=' + V).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(function (e) { dataP = null; throw e; })); }
