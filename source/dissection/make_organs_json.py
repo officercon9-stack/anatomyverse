@@ -10,8 +10,12 @@ from content_larynx import LARYNX, VOCAL_FOLD
 from content_stomach import STOMACH, STOMACH_WALL, GASTRIC_GLAND
 from content_liver import LIVER, LOBULE, PANCREAS_HIST
 from content_intestines import INTESTINES, INTESTINAL_WALL, VILLUS, COLON_SEG
+from content_bladder import BLADDER
+from content_male import MALE
+from content_female import FEMALE
+from content_repro_micro import TESTIS_SECTION, SEMINIFEROUS, OVARY_SECTION, URINARY_WALL
 REVIEW = 'Descriptions and supply notes were written from standard anatomy texts and are pending expert review. Use them for study alongside your textbook.'
-organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD, 'stomach': STOMACH, 'stomach-wall': STOMACH_WALL, 'gastric-gland': GASTRIC_GLAND, 'liver': LIVER, 'hepatic-lobule': LOBULE, 'pancreas-histology': PANCREAS_HIST, 'intestines': INTESTINES, 'intestinal-wall': INTESTINAL_WALL, 'villus': VILLUS, 'colon-segment': COLON_SEG}
+organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD, 'stomach': STOMACH, 'stomach-wall': STOMACH_WALL, 'gastric-gland': GASTRIC_GLAND, 'liver': LIVER, 'hepatic-lobule': LOBULE, 'pancreas-histology': PANCREAS_HIST, 'intestines': INTESTINES, 'intestinal-wall': INTESTINAL_WALL, 'villus': VILLUS, 'colon-segment': COLON_SEG, 'bladder': BLADDER, 'male-reproductive': MALE, 'female-reproductive': FEMALE, 'testis-section': TESTIS_SECTION, 'seminiferous-tubule': SEMINIFEROUS, 'ovary-section': OVARY_SECTION, 'urinary-wall': URINARY_WALL}
 for o in organs.values():
     o['review'] = REVIEW
     o['reviewStatus'] = 'pending-expert-review'

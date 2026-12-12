@@ -1,0 +1,101 @@
+# Magnified urinary and reproductive views drawn by 3D Anatomy (schematic). Pending expert review.
+from content_kidney_heart import P
+DRAWN = 'Drawn by 3D Anatomy as a schematic from standard anatomy and histology; not a scan of real tissue. Pending expert review.'
+AX = lambda n: {'id': 'cut', 'name': 'Section', 'type': 'axis', 'normal': n, 'through': [0, 0, 0], 'toward': n, 'up': [0, 1, 0]}
+
+TESTIS_SECTION = {
+ 'name': 'Testis and scrotal layers', 'short': 'Testis', 'parent': 'male-reproductive', 'model': 'organs/testis-section.glb?v=1', 'cut': True, 'drawn': True,
+ 'scaleNote': 'About life size · drawn schematic', 'tagline': 'Coverings, lobules, rete testis and epididymis',
+ 'magnify': [{'organ': 'seminiferous-tubule', 'label': 'Magnify: seminiferous tubule'}],
+ 'planes': [AX([0, 0, 1])],
+ 'steps': [
+  {'name': 'Testis cut open', 'text': 'Inside the tough white tunica albuginea, septa divide the testis into about 250 lobules, each holding coiled seminiferous tubules. They drain to the rete testis in the mediastinum at the back, then through efferent ductules into the head of the epididymis.', 'cut': True, 'plane': 0},
+  {'name': 'Layers of the scrotum', 'text': 'From outside in: skin, dartos (smooth muscle), external spermatic fascia, cremaster muscle and fascia, internal spermatic fascia, then the parietal and visceral layers of the tunica vaginalis with a thin cavity between (where fluid collects in a hydrocele).', 'cut': True, 'plane': 0, 'explode': 0.25, 'view': {'dir': [0.5, 0.3, 1], 'up': [0, 1, 0]}},
+ ],
+ 'explode': True,
+ 'groups': [{'name': 'Scrotal layers', 'parts': ['scrotal-skin', 'dartos', 'external-spermatic-fascia', 'cremaster', 'internal-spermatic-fascia', 'tunica-vaginalis']},
+            {'name': 'Testis', 'parts': ['tunica-albuginea', 'lobules', 'septa', 'seminiferous-tubules', 'mediastinum-rete']}, {'name': 'Ducts', 'parts': ['efferent-ductules', 'epididymis', 'vas-deferens']}],
+ 'parts': {
+  'scrotal-skin': P('Scrotal skin', 'Thin, pigmented, wrinkled skin with sweat and sebaceous glands.', None, None, None, 'Superficial inguinal nodes', 2, 'Skin'),
+  'dartos': P('Dartos', 'Smooth muscle layer in place of fat; it wrinkles the skin and helps regulate testicular temperature.', None, None, 'Sympathetic', None, 3),
+  'external-spermatic-fascia': P('External spermatic fascia', 'From the external oblique aponeurosis at the superficial inguinal ring.', None, None, None, None, 2),
+  'cremaster': P('Cremaster muscle and fascia', 'From the internal oblique; raises the testis (cremasteric reflex).', 'Cremasteric artery', None, 'Genital branch of the genitofemoral nerve', None, 3, 'Cremaster'),
+  'internal-spermatic-fascia': P('Internal spermatic fascia', 'From the transversalis fascia at the deep inguinal ring.', None, None, None, None, 2),
+  'tunica-vaginalis': P('Tunica vaginalis', 'Closed peritoneal sac (parietal and visceral layers) round the front and sides of the testis; fluid here is a hydrocele.', None, None, None, None, 3),
+  'tunica-albuginea': P('Tunica albuginea', 'Dense white fibrous capsule of the testis, thickened at the back as the mediastinum.', None, None, None, None, 3),
+  'lobules': P('Lobules', 'About 250 compartments, each with 1–4 coiled seminiferous tubules.', None, None, None, None, 2),
+  'septa': P('Septa', 'Fibrous partitions from the mediastinum dividing the testis into lobules.', None, None, None, None, 2),
+  'seminiferous-tubules': P('Seminiferous tubules', 'Highly coiled tubules (total length several hundred metres) where sperm are produced.', 'Testicular artery branches', 'Pampiniform plexus', None, 'Para-aortic nodes', 3),
+  'mediastinum-rete': P('Mediastinum and rete testis', 'Thickened back of the capsule holding the rete testis, a network of channels collecting sperm from the straight tubules.', None, None, None, None, 3, 'Rete testis'),
+  'efferent-ductules': P('Efferent ductules', '12–20 small ducts from the rete testis to the head of the epididymis.', None, None, None, None, 2),
+  'epididymis': P('Epididymis', 'Head (receives the efferent ductules), body and tail (continuous with the vas deferens).', None, None, None, None, 3),
+  'vas-deferens': P('Vas deferens', 'Continues from the tail of the epididymis up the spermatic cord.', None, None, None, None, 2),
+ },
+ 'supply': {'arterial': 'Testicular artery, artery to the vas, cremasteric artery.', 'venous': 'Pampiniform plexus to the testicular vein.', 'nerve': 'Testicular plexus (T10); scrotal skin by ilioinguinal, genitofemoral, pudendal and posterior femoral cutaneous nerves.', 'lymph': 'Testis to para-aortic nodes; scrotum to superficial inguinal nodes.'},
+ 'about': 'The testis cut open inside its coverings, as drawn in textbooks.', 'credit': DRAWN,
+}
+SEMINIFEROUS = {
+ 'name': 'Seminiferous tubule (magnified)', 'short': 'Tubule', 'parent': 'male-reproductive', 'model': 'organs/seminiferous-tubule.glb?v=1', 'cut': True, 'drawn': True,
+ 'scaleNote': 'Magnified about ×400 · a tubule is about 0.2 mm across', 'tagline': 'Spermatogenesis, Sertoli and Leydig cells',
+ 'planes': [AX([0, 0, 1])],
+ 'steps': [{'name': 'Tubule in cross-section', 'text': 'From the basement membrane inwards: spermatogonia, primary spermatocytes (largest), spermatids, and spermatozoa with their tails in the lumen. Tall Sertoli cells support them and form the blood–testis barrier. Leydig cells between tubules make testosterone.', 'cut': True, 'plane': 0}],
+ 'groups': [{'name': 'Wall', 'parts': ['basement-membrane', 'myoid-cells', 'sertoli-cells']}, {'name': 'Germ cells', 'parts': ['spermatogonia', 'spermatocytes', 'spermatids', 'spermatozoa']}, {'name': 'Interstitium', 'parts': ['leydig-cells', 'interstitial-capillary']}],
+ 'parts': {
+  'basement-membrane': P('Basement membrane', 'Boundary of the tubule.', None, None, None, None, 2),
+  'myoid-cells': P('Peritubular myoid cells', 'Contractile cells round the tubule that move sperm towards the rete.', None, None, None, None, 2, 'Myoid cells'),
+  'sertoli-cells': P('Sertoli cells', 'Tall supporting cells from the basement membrane to the lumen; their tight junctions form the blood–testis barrier; they respond to FSH and make inhibin.', None, None, None, None, 3),
+  'spermatogonia': P('Spermatogonia', 'Stem cells on the basement membrane dividing by mitosis.', None, None, None, None, 3),
+  'spermatocytes': P('Primary spermatocytes', 'Large cells in the first meiotic division.', None, None, None, None, 3),
+  'spermatids': P('Spermatids', 'Small haploid cells maturing into sperm (spermiogenesis).', None, None, None, None, 3),
+  'spermatozoa': P('Spermatozoa', 'Mature sperm released into the lumen; whole cycle about 64–74 days.', None, None, None, None, 3),
+  'leydig-cells': P('Leydig (interstitial) cells', 'Make testosterone under LH.', None, None, None, None, 3),
+  'interstitial-capillary': P('Capillary', 'Blood supply of the interstitium.', None, None, None, None, 1),
+ },
+ 'supply': {'arterial': 'Capillaries in the interstitium from the testicular artery.', 'venous': 'To the pampiniform plexus.', 'nerve': 'None to the germ cells.', 'lymph': 'Interstitial lymphatics to para-aortic nodes.'},
+ 'about': 'One seminiferous tubule cut across.', 'credit': DRAWN,
+}
+OVARY_SECTION = {
+ 'name': 'Ovary (magnified)', 'short': 'Ovary', 'parent': 'female-reproductive', 'model': 'organs/ovary-section.glb?v=1', 'cut': True, 'drawn': True,
+ 'scaleNote': 'Magnified about ×4 · an ovary is about 3 cm long', 'tagline': 'Follicles, corpus luteum and corpus albicans',
+ 'planes': [AX([0, 0, 1])],
+ 'steps': [{'name': 'Ovary cut open', 'text': 'Cortex with follicles at every stage (primordial → primary → secondary → mature Graafian follicle with its fluid-filled antrum and oocyte), the yellow corpus luteum left after ovulation, and a white corpus albicans scar. The medulla holds the vessels.', 'cut': True, 'plane': 0}],
+ 'groups': [{'name': 'Ovary', 'parts': ['ovarian-surface', 'ovarian-cortex', 'ovarian-medulla', 'ovarian-vessels']}, {'name': 'Follicles and their remnants', 'parts': ['primordial-follicles', 'primary-follicles', 'secondary-follicles', 'graafian-follicle', 'oocyte', 'corpus-luteum', 'corpus-albicans']}],
+ 'parts': {
+  'ovarian-surface': P('Surface epithelium and tunica albuginea', 'Single layer of cells over a fibrous capsule.', None, None, None, None, 2, 'Surface'),
+  'ovarian-cortex': P('Cortex', 'Outer part containing the follicles.', None, None, None, None, 3),
+  'ovarian-medulla': P('Medulla', 'Inner loose tissue with large vessels and nerves.', None, None, None, None, 3),
+  'ovarian-vessels': P('Ovarian vessels', 'Branches of the ovarian and uterine arteries entering at the hilum.', None, None, None, None, 1),
+  'primordial-follicles': P('Primordial follicles', 'Primary oocytes with a flat layer of cells; about 1–2 million at birth, about 400 000 at puberty.', None, None, None, None, 2),
+  'primary-follicles': P('Primary follicles', 'Oocyte with cuboidal granulosa cells and a zona pellucida.', None, None, None, None, 2),
+  'secondary-follicles': P('Secondary follicles', 'Several layers of granulosa cells and small fluid spaces.', None, None, None, None, 2),
+  'graafian-follicle': P('Mature (Graafian) follicle', 'Up to about 2 cm, with a large antrum; ruptures at ovulation (around day 14) after the LH surge.', None, None, None, None, 3, 'Graafian follicle'),
+  'oocyte': P('Oocyte', 'Secondary oocyte on the cumulus oophorus, released at ovulation.', None, None, None, None, 2),
+  'corpus-luteum': P('Corpus luteum', 'Yellow body formed from the ruptured follicle; makes progesterone and oestrogen; regresses after about 14 days unless pregnancy occurs.', None, None, None, None, 3),
+  'corpus-albicans': P('Corpus albicans', 'White scar left when the corpus luteum regresses.', None, None, None, None, 2),
+ },
+ 'supply': {'arterial': 'Ovarian artery with branches of the uterine artery.', 'venous': 'Pampiniform plexus to the ovarian vein.', 'nerve': 'Ovarian plexus (T10–T11).', 'lymph': 'Para-aortic nodes.'},
+ 'about': 'An ovary in the reproductive years, cut through to show the follicle cycle.', 'credit': DRAWN,
+}
+URINARY_WALL = {
+ 'name': 'Bladder and ureter wall (magnified)', 'short': 'Wall', 'parent': 'bladder', 'model': 'organs/urinary-wall.glb?v=1', 'cut': False, 'drawn': True, 'zoom': 0.8,
+ 'scaleNote': 'Magnified about ×6 · bladder wall about 3–5 mm, ureter about 5 mm across', 'tagline': 'Urothelium to adventitia',
+ 'planes': [AX([0, 0, 1])],
+ 'steps': [
+  {'name': 'Bladder wall layers', 'text': 'Urothelium (transitional epithelium that flattens as the bladder fills), lamina propria, the detrusor muscle in three interwoven layers (inner longitudinal, middle circular, outer longitudinal), and adventitia (serosa over the dome).', 'cut': False, 'view': {'dir': [0.5, 0.6, 1], 'up': [0, 1, 0]}},
+  {'name': 'Ureter in cross-section', 'text': 'The ureter has a star-shaped lumen lined by urothelium, a muscle coat (inner longitudinal and outer circular, with an extra outer longitudinal layer in the lower third) that drives urine by peristalsis, and an outer adventitia.', 'cut': True, 'plane': 0},
+ ],
+ 'groups': [{'name': 'Bladder wall', 'parts': ['urothelium', 'lamina-propria', 'detrusor-inner-longitudinal', 'detrusor-circular', 'detrusor-outer-longitudinal', 'adventitia-serosa']}, {'name': 'Ureter', 'parts': ['ureter-mucosa', 'ureter-muscle', 'ureter-adventitia']}],
+ 'parts': {
+  'urothelium': P('Urothelium', 'Transitional epithelium with dome-shaped umbrella cells that stretch and keep urine out of the wall.', None, None, None, None, 3),
+  'lamina-propria': P('Lamina propria', 'Connective tissue with vessels under the urothelium.', None, None, None, None, 2),
+  'detrusor-inner-longitudinal': P('Detrusor: inner longitudinal layer', 'Innermost muscle fibres.', None, None, 'Parasympathetic S2–S4', None, 2, 'Inner longitudinal'),
+  'detrusor-circular': P('Detrusor: middle circular layer', 'Thickest layer, contracting to empty the bladder.', None, None, 'Parasympathetic S2–S4', None, 3, 'Middle circular'),
+  'detrusor-outer-longitudinal': P('Detrusor: outer longitudinal layer', 'Outer muscle fibres.', None, None, None, None, 2, 'Outer longitudinal'),
+  'adventitia-serosa': P('Adventitia / serosa', 'Connective tissue covering, with peritoneum over the dome.', None, None, None, None, 2),
+  'ureter-mucosa': P('Ureter mucosa', 'Urothelium in longitudinal folds giving the star-shaped lumen.', None, None, None, None, 3, 'Mucosa'),
+  'ureter-muscle': P('Ureter muscle coat', 'Smooth muscle that moves urine by peristalsis.', None, None, None, None, 3, 'Muscle coat'),
+  'ureter-adventitia': P('Ureter adventitia', 'Outer connective tissue carrying the blood vessels.', None, None, None, None, 2, 'Adventitia'),
+ },
+ 'supply': {'arterial': 'Vesical arteries (bladder); segmental branches along the ureter.', 'venous': 'Vesical plexus.', 'nerve': 'Pelvic splanchnic (detrusor), sympathetic, pudendal (external sphincter).', 'lymph': 'Iliac nodes.'},
+ 'about': 'The bladder wall stepped back like a textbook diagram, with a ureter cut across.', 'credit': DRAWN,
+}

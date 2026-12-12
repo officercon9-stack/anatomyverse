@@ -2644,5 +2644,891 @@
     "cap": true
    }
   ]
+ },
+ "bladder": {
+  "sources": [
+   {
+    "json": "data/bladder.json"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Ureter_L.glb",
+    "only": "ureter_L$"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Ureter_R.glb",
+    "only": "ureter_R$"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Urethra.glb"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Prostate.glb"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.25,
+   "error": 0.002
+  },
+  "parts": [
+   {
+    "id": "bladder-dome",
+    "match": "^VH_M_fundus_of_urinary_bladder_dome$",
+    "color": "#e3b49c",
+    "file": "data/bladder.json",
+    "cap": true
+   },
+   {
+    "id": "bladder-base",
+    "match": "^VH_M_fundus_of_urinary_bladder_base1$",
+    "color": "#ddaa92",
+    "file": "data/bladder.json",
+    "cap": true
+   },
+   {
+    "id": "bladder-mucosa",
+    "match": "^mucosa:",
+    "color": "#ecc9b8",
+    "file": "data/bladder.json",
+    "cap": true
+   },
+   {
+    "id": "trigone",
+    "match": "^VH_M_trigone_of_urinary_bladder$",
+    "color": "#d98c7a",
+    "file": "data/bladder.json",
+    "cap": true
+   },
+   {
+    "id": "ureteric-orifices",
+    "match": "^VH_M_ureteral_orifice_[LR]$",
+    "color": "#b8574a",
+    "file": "data/bladder.json"
+   },
+   {
+    "id": "internal-urethral-sphincter",
+    "match": "^VH_M_urinary_bladder_neck_smooth_muscle$",
+    "color": "#b35a4a",
+    "file": "data/bladder.json",
+    "cap": true
+   },
+   {
+    "id": "ureters",
+    "match": "VH_M_ureter_[LR]$",
+    "color": "#d9aa4e",
+    "cap": true
+   },
+   {
+    "id": "prostatic-urethra",
+    "match": "VH_M_prostatic_urethra$",
+    "color": "#e9c58a",
+    "cap": true
+   },
+   {
+    "id": "membranous-spongy-urethra",
+    "match": "VH_M_other_urethra$",
+    "color": "#e9c58a",
+    "cap": true
+   },
+   {
+    "id": "peripheral-zone",
+    "match": "VH_M_peripheral_zone_of_prostate_[LR]$",
+    "color": "#c99a6f",
+    "cap": true
+   },
+   {
+    "id": "central-zone",
+    "match": "VH_M_central_zone_of_prostate_[LR]$",
+    "color": "#b8875e",
+    "cap": true
+   },
+   {
+    "id": "transition-zone",
+    "match": "VH_M_transition_zone_+of_prostate_[LR]$",
+    "color": "#e0b88a",
+    "cap": true
+   },
+   {
+    "id": "anterior-fibromuscular-stroma",
+    "match": "VH_M_anterior_fibromuscular_stroma_[LR]$",
+    "color": "#a8695a",
+    "cap": true
+   },
+   {
+    "id": "prostate-base-apex",
+    "match": "VH_M_(apex|base)_of_prostate$",
+    "color": "#d2a77d",
+    "cap": true,
+    "optional": true
+   },
+   {
+    "id": "seminal-vesicles",
+    "match": "VH_M_seminal_vesicle$",
+    "color": "#d9c27a",
+    "cap": true
+   },
+   {
+    "id": "vas-deferens",
+    "match": "VH_M_vas_deferens_[LR]$",
+    "color": "#e6dcc0",
+    "cap": true
+   },
+   {
+    "id": "ejaculatory-ducts",
+    "match": "VH_M_ejaculatory_duct$",
+    "color": "#c7a24a"
+   },
+   {
+    "id": "prostatic-utricle",
+    "match": "VH_M_prostatic_utricle$",
+    "color": "#b07a5a"
+   },
+   {
+    "id": "seminal-colliculus",
+    "match": "VH_M_seminal_colliculus$",
+    "color": "#9e5d4a"
+   },
+   {
+    "id": "prostatic-ducts",
+    "match": "VH_M_prostate_duct_[LR]$",
+    "color": "#d8b56a"
+   },
+   {
+    "id": "external-urethral-sphincter",
+    "match": "^drawn:external_urethral_sphincter$",
+    "color": "#c0504a",
+    "file": "data/bladder.json",
+    "cap": true
+   }
+  ]
+ },
+ "male-reproductive": {
+  "sources": [
+   {
+    "file": "@repo/models/zanatomy-organs2-pf.glb",
+    "only": "^za2_(epididymis|prostate|testis|corpus|glans|seminal|urinary_bladder$|crus|bulb)|^bp_rectum$"
+   },
+   {
+    "file": "@repo/models/anatomyverse-penis2-r3.glb",
+    "only": "bulbourethral"
+   },
+   {
+    "file": "@repo/models/makehuman-scrotum-pf.glb"
+   },
+   {
+    "file": "@repo/models/anatomyverse-scrotum-pf.glb",
+    "only": "^mc_"
+   },
+   {
+    "file": "@repo/models/zanatomy-cord-vessels-nerve-pf.glb"
+   },
+   {
+    "file": "@repo/models/zanatomy-male-urethra-pf.glb"
+   },
+   {
+    "file": "@repo/models/hubmap-ejaculatory-duct-pf.glb"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.5,
+   "error": 0.001
+  },
+  "parts": [
+   {
+    "id": "testes",
+    "match": "^za2_testis_[lr]$",
+    "color": "#e9c3b0",
+    "cap": true
+   },
+   {
+    "id": "epididymides",
+    "match": "^za2_epididymis_[lr]$",
+    "color": "#d9a58c",
+    "cap": true
+   },
+   {
+    "id": "corpora-cavernosa",
+    "match": "^za2_corpus_cavernosum$",
+    "color": "#c98577",
+    "cap": true
+   },
+   {
+    "id": "crura",
+    "match": "^za2_crus_[lr]$",
+    "color": "#b9746a",
+    "cap": true
+   },
+   {
+    "id": "corpus-spongiosum",
+    "match": "^za2_corpus_spongiosum$",
+    "color": "#d99a8a",
+    "cap": true
+   },
+   {
+    "id": "bulb-of-penis",
+    "match": "^za2_bulb$",
+    "color": "#c98a7c",
+    "cap": true
+   },
+   {
+    "id": "glans",
+    "match": "^za2_glans_penis$",
+    "color": "#df9d93",
+    "cap": true
+   },
+   {
+    "id": "urethra",
+    "match": "^zu_urethra$",
+    "color": "#ead08a",
+    "cap": true
+   },
+   {
+    "id": "bulbourethral-glands",
+    "match": "^m2_bulbourethral_gland_[LR]$",
+    "color": "#d8b46a",
+    "cap": true
+   },
+   {
+    "id": "seminal-glands",
+    "match": "^za2_seminal_gland_[lr]$",
+    "color": "#d9c27a",
+    "cap": true
+   },
+   {
+    "id": "prostate",
+    "match": "^za2_prostate$",
+    "color": "#c99a6f",
+    "cap": true
+   },
+   {
+    "id": "ejaculatory-ducts",
+    "match": "^ejaculatory-duct-",
+    "color": "#c7a24a"
+   },
+   {
+    "id": "bladder",
+    "match": "^za2_urinary_bladder$",
+    "color": "#e3b49c",
+    "opacity": 0.5
+   },
+   {
+    "id": "rectum",
+    "match": "^bp_rectum$",
+    "color": "#c98f73",
+    "optional": true
+   },
+   {
+    "id": "scrotum",
+    "match": "^mh_scrotum$",
+    "color": "#d9a088",
+    "opacity": 0.6
+   },
+   {
+    "id": "vas-deferens",
+    "match": "^mc_ductus$",
+    "color": "#e6dcc0"
+   },
+   {
+    "id": "cord-coverings",
+    "match": "^mc_sheath$",
+    "color": "#efe0c8",
+    "opacity": 0.45
+   },
+   {
+    "id": "testicular-artery",
+    "match": "^mc_artery$|^testicular-artery-",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "pampiniform-plexus",
+    "match": "^mc_pampiniform$|^testicular-vein-",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "genital-branch-gfn",
+    "match": "^genital-branch-genitofemoral",
+    "color": "#f1c94a"
+   }
+  ]
+ },
+ "female-reproductive": {
+  "sources": [
+   {
+    "file": "VH_Female/v1.2/VH_F_Uterus.glb",
+    "only": "^(?!.*wall_of_uterus)"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Vagina.glb"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Ovary_L.glb"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Ovary_R.glb"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Urinary_Bladder.glb"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Ligaments_Uterus_Ovaries.glb"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Blood_Vasculature_Uterus.glb"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Ureter_L.glb",
+    "only": "ureter$"
+   },
+   {
+    "file": "VH_Female/v1.2/VH_F_Ureter_R.glb",
+    "only": "ureter$"
+   },
+   {
+    "json": "data/female_drawn.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.3,
+   "error": 0.0015
+  },
+  "parts": [
+   {
+    "id": "fundus-of-uterus",
+    "match": "VH_F_fundus_of_uterus$",
+    "color": "#d98a80",
+    "cap": true
+   },
+   {
+    "id": "body-of-uterus",
+    "match": "VH_F_body_of_uterus$",
+    "color": "#d4837a",
+    "cap": true
+   },
+   {
+    "id": "cornua",
+    "match": "VH_F_cornua$",
+    "color": "#cf7d74",
+    "cap": true
+   },
+   {
+    "id": "lower-uterine-segment",
+    "match": "VH_F_lower_uterine_segment$",
+    "color": "#d08a7e",
+    "cap": true
+   },
+   {
+    "id": "cervix",
+    "match": "VH_F_cervix$",
+    "color": "#e0a090",
+    "cap": true
+   },
+   {
+    "id": "internal-os",
+    "match": "VH_F_internal_cervical_os$",
+    "color": "#a8564a"
+   },
+   {
+    "id": "external-os",
+    "match": "VH_F_external_cervical_os$",
+    "color": "#a8564a"
+   },
+   {
+    "id": "endometrium",
+    "match": "^drawn:endometrium$",
+    "color": "#b84a5a",
+    "file": "data/female_drawn.json",
+    "cap": true
+   },
+   {
+    "id": "vagina",
+    "match": "VH_F_vagina$",
+    "color": "#e3a59a",
+    "cap": true
+   },
+   {
+    "id": "vaginal-fornices",
+    "match": "VH_F_cervicovaginal_junction$",
+    "color": "#d9978c",
+    "cap": true
+   },
+   {
+    "id": "ovaries",
+    "match": "VH_F_(left|right)_ovary$",
+    "color": "#f0d2b8",
+    "cap": true
+   },
+   {
+    "id": "isthmus-of-tube",
+    "match": "VH_F_isthmus_of_fallopian_tube_[LR]$",
+    "color": "#e6b48a",
+    "cap": true
+   },
+   {
+    "id": "ampulla-of-tube",
+    "match": "VH_F_ampulla_of_uterine_tube_[LR]$",
+    "color": "#e9bb92",
+    "cap": true
+   },
+   {
+    "id": "infundibulum",
+    "match": "VH_F_uterine_tube_infundibulum_[LR]$",
+    "color": "#ecc29a",
+    "cap": true
+   },
+   {
+    "id": "fimbriae",
+    "match": "VH_F_fibria_of_uterine_tube_[LR]$",
+    "color": "#efc9a4"
+   },
+   {
+    "id": "intramural-tube",
+    "match": "VH_F_abdominal_ostium_of_uterine_tube$",
+    "color": "#d29a76"
+   },
+   {
+    "id": "bladder",
+    "match": "VH_F_fundus_of_urinary_bladder_(dome|base)$",
+    "color": "#e3b49c",
+    "cap": true,
+    "opacity": 0.6
+   },
+   {
+    "id": "trigone",
+    "match": "VH_F_trigone_of_urinary_bladder$",
+    "color": "#d98c7a"
+   },
+   {
+    "id": "female-urethra",
+    "match": "^drawn:female_urethra$",
+    "color": "#ead08a",
+    "file": "data/female_drawn.json",
+    "cap": true
+   },
+   {
+    "id": "external-urethral-sphincter",
+    "match": "^drawn:female_external_sphincter$",
+    "color": "#c0504a",
+    "file": "data/female_drawn.json",
+    "cap": true
+   },
+   {
+    "id": "broad-ligament",
+    "match": "VH_F_(broad_ligament|mesosalpinx_[LR]|mesovarium_[LR])$",
+    "color": "#f1d891",
+    "opacity": 0.4
+   },
+   {
+    "id": "round-ligaments",
+    "match": "VH_F_(right|left)_round_ligament_of_uterus$",
+    "color": "#e9cfa0"
+   },
+   {
+    "id": "cardinal-ligaments",
+    "match": "VH_F_(right|left)_cardinal_ligament_of_uterus$",
+    "color": "#e2c48e"
+   },
+   {
+    "id": "uterosacral-ligaments",
+    "match": "VH_F_(right|left)_uterosacral_ligament$",
+    "color": "#e2c48e"
+   },
+   {
+    "id": "ovarian-ligaments",
+    "match": "VH_F_ovarian_ligament_[LR]$",
+    "color": "#e9cfa0"
+   },
+   {
+    "id": "suspensory-ligaments",
+    "match": "VH_F_suspensory_ligament_of_ovary_[LR]$",
+    "color": "#e9cfa0"
+   },
+   {
+    "id": "uterovesical-pouch",
+    "match": "VH_F_uterovesical_pouch$",
+    "color": "#f1d891",
+    "opacity": 0.35,
+    "optional": true
+   },
+   {
+    "id": "uterine-arteries",
+    "match": "VH_F_(left|right)_uterine_artery$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "uterine-veins",
+    "match": "VH_F_(left|right)_uterine_vein$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "ureters",
+    "match": "VH_F_(left|right)_ureter$",
+    "color": "#d9aa4e",
+    "cap": true
+   }
+  ]
+ },
+ "testis-section": {
+  "sources": [
+   {
+    "json": "data/testis_section.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "scrotal-skin",
+    "match": "^scrotal-skin$",
+    "color": "#d9a088",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "dartos",
+    "match": "^dartos$",
+    "color": "#c97d6a",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "external-spermatic-fascia",
+    "match": "^external-spermatic-fascia$",
+    "color": "#ecd9bd",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "cremaster",
+    "match": "^cremaster$",
+    "color": "#c0574a",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "internal-spermatic-fascia",
+    "match": "^internal-spermatic-fascia$",
+    "color": "#efe2c8",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "tunica-vaginalis",
+    "match": "^tunica-vaginalis$",
+    "color": "#f3e6d8",
+    "file": "data/testis_section.json",
+    "cap": true,
+    "opacity": 0.7
+   },
+   {
+    "id": "tunica-albuginea",
+    "match": "^tunica-albuginea$",
+    "color": "#f4f1ea",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "lobules",
+    "match": "^lobules$",
+    "color": "#efc4b0",
+    "file": "data/testis_section.json",
+    "cap": false,
+    "opacity": 0.35
+   },
+   {
+    "id": "seminiferous-tubules",
+    "match": "^seminiferous-tubules$",
+    "color": "#e9a58a",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "septa",
+    "match": "^septa$",
+    "color": "#f6f2ea",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "mediastinum-rete",
+    "match": "^mediastinum-rete$",
+    "color": "#e8d6b0",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "efferent-ductules",
+    "match": "^efferent-ductules$",
+    "color": "#e2b77a",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "epididymis",
+    "match": "^epididymis$",
+    "color": "#d9a58c",
+    "file": "data/testis_section.json",
+    "cap": true
+   },
+   {
+    "id": "vas-deferens",
+    "match": "^vas-deferens$",
+    "color": "#e6dcc0",
+    "file": "data/testis_section.json",
+    "cap": true
+   }
+  ]
+ },
+ "seminiferous-tubule": {
+  "sources": [
+   {
+    "json": "data/seminiferous.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "basement-membrane",
+    "match": "^basement-membrane$",
+    "color": "#d9c7a0",
+    "file": "data/seminiferous.json",
+    "cap": true
+   },
+   {
+    "id": "myoid-cells",
+    "match": "^myoid-cells$",
+    "color": "#c57a6a",
+    "file": "data/seminiferous.json",
+    "cap": true
+   },
+   {
+    "id": "sertoli-cells",
+    "match": "^sertoli-cells$",
+    "color": "#f0d6c4",
+    "file": "data/seminiferous.json",
+    "cap": true
+   },
+   {
+    "id": "spermatogonia",
+    "match": "^spermatogonia$",
+    "color": "#7a5bc4",
+    "file": "data/seminiferous.json",
+    "cap": true
+   },
+   {
+    "id": "spermatocytes",
+    "match": "^spermatocytes$",
+    "color": "#9a72d0",
+    "file": "data/seminiferous.json",
+    "cap": true
+   },
+   {
+    "id": "spermatids",
+    "match": "^spermatids$",
+    "color": "#c49ae0",
+    "file": "data/seminiferous.json",
+    "cap": true
+   },
+   {
+    "id": "spermatozoa",
+    "match": "^spermatozoa$",
+    "color": "#4a3a8c",
+    "file": "data/seminiferous.json",
+    "cap": true
+   },
+   {
+    "id": "leydig-cells",
+    "match": "^leydig-cells$",
+    "color": "#e88a7a",
+    "file": "data/seminiferous.json",
+    "cap": true
+   },
+   {
+    "id": "interstitial-capillary",
+    "match": "^interstitial-capillary$",
+    "color": "#c3373e",
+    "file": "data/seminiferous.json",
+    "cap": true
+   }
+  ]
+ },
+ "ovary-section": {
+  "sources": [
+   {
+    "json": "data/ovary_section.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "ovarian-surface",
+    "match": "^ovarian-surface$",
+    "color": "#f3e2d0",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "ovarian-cortex",
+    "match": "^ovarian-cortex$",
+    "color": "#efc9b4",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "ovarian-medulla",
+    "match": "^ovarian-medulla$",
+    "color": "#e3a596",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "ovarian-vessels",
+    "match": "^ovarian-vessels$",
+    "color": "#c3373e",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "primordial-follicles",
+    "match": "^primordial-follicles$",
+    "color": "#f6e7b0",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "primary-follicles",
+    "match": "^primary-follicles$",
+    "color": "#f2d98a",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "secondary-follicles",
+    "match": "^secondary-follicles$",
+    "color": "#ecc96a",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "graafian-follicle",
+    "match": "^graafian-follicle$",
+    "color": "#e9b84a",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "oocyte",
+    "match": "^oocyte$",
+    "color": "#b073c9",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "corpus-luteum",
+    "match": "^corpus-luteum$",
+    "color": "#e8b23a",
+    "file": "data/ovary_section.json",
+    "cap": true
+   },
+   {
+    "id": "corpus-albicans",
+    "match": "^corpus-albicans$",
+    "color": "#f7f3ea",
+    "file": "data/ovary_section.json",
+    "cap": true
+   }
+  ]
+ },
+ "urinary-wall": {
+  "sources": [
+   {
+    "json": "data/urinary_wall.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "urothelium",
+    "match": "^urothelium$",
+    "color": "#ecc9b8",
+    "file": "data/urinary_wall.json",
+    "cap": true
+   },
+   {
+    "id": "lamina-propria",
+    "match": "^lamina-propria$",
+    "color": "#f3dccb",
+    "file": "data/urinary_wall.json",
+    "cap": true
+   },
+   {
+    "id": "detrusor-inner-longitudinal",
+    "match": "^detrusor-inner-longitudinal$",
+    "color": "#c96553",
+    "file": "data/urinary_wall.json",
+    "cap": true
+   },
+   {
+    "id": "detrusor-circular",
+    "match": "^detrusor-circular$",
+    "color": "#b9503f",
+    "file": "data/urinary_wall.json",
+    "cap": true
+   },
+   {
+    "id": "detrusor-outer-longitudinal",
+    "match": "^detrusor-outer-longitudinal$",
+    "color": "#c96553",
+    "file": "data/urinary_wall.json",
+    "cap": true
+   },
+   {
+    "id": "adventitia-serosa",
+    "match": "^adventitia-serosa$",
+    "color": "#efd2a8",
+    "file": "data/urinary_wall.json",
+    "cap": true
+   },
+   {
+    "id": "ureter-mucosa",
+    "match": "^ureter-mucosa$",
+    "color": "#ecc9b8",
+    "file": "data/urinary_wall.json",
+    "cap": true
+   },
+   {
+    "id": "ureter-muscle",
+    "match": "^ureter-muscle$",
+    "color": "#c45a4c",
+    "file": "data/urinary_wall.json",
+    "cap": true
+   },
+   {
+    "id": "ureter-adventitia",
+    "match": "^ureter-adventitia$",
+    "color": "#efd2a8",
+    "file": "data/urinary_wall.json",
+    "cap": true
+   }
+  ]
  }
 }

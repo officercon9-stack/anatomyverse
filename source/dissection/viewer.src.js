@@ -548,8 +548,9 @@ class OrganView {
     this.explode = st.explode || 0; if (this.explodeInput) this.explodeInput.value = String(this.explode);
     this.cutOn = !!st.cut;
     if (st.cut) this.setPlane(st.plane || 0, true); else { this.updateClip(); }
-    if (st.view) {
-      const d = new THREE.Vector3(...st.view.dir).normalize(); this.camera.up.set(...(st.view.up || [0, 1, 0]));
+    if (st.view || st.focus) {
+      const d = st.view ? new THREE.Vector3(...st.view.dir).normalize() : this.camera.position.clone().sub(this.controls.target).normalize();
+      if (st.view) this.camera.up.set(...(st.view.up || [0, 1, 0]));
       let tgt = new THREE.Vector3(), dist = this.fitDistance();
       if (st.focus) {   // frame a group of parts instead of the whole organ
         const b = new THREE.Box3(); for (const id of st.focus) { const q = this.parts.get(id); if (q) { q.mesh.geometry.computeBoundingBox(); b.union(q.mesh.geometry.boundingBox); } }

@@ -51,7 +51,7 @@ async function buildOrgan(key, spec) {
       }
       continue;
     }
-    const doc = await io.read(path.join(libRoot, src.file));
+    const doc = await io.read(src.file.startsWith('@repo/') ? path.join(ROOT, src.file.slice(6)) : path.join(libRoot, src.file));   // @repo/ = this repository
     await doc.transform(dequantize());
     for (const node of doc.getRoot().listNodes()) {
       const mesh = node.getMesh(); if (!mesh) continue;
@@ -126,8 +126,8 @@ async function buildOrgan(key, spec) {
       edges.set(k3, (edges.get(k3) || 0) + 1);
     }
     let open = 0; for (const c of edges.values()) if (c === 1) open++;
-    const forced = (spec.parts.find(r => r.id === node.getExtras().part) || {}).cap === true;   // nearly closed shells listed in the spec
-    node.setExtras({ ...node.getExtras(), closed: forced || open / Math.max(1, edges.size) < 0.03, openEdges: open });
+    const rule = spec.parts.find(r => r.id === node.getExtras().part) || {};   // cap: true / false in the spec overrides the geometry test
+    node.setExtras({ ...node.getExtras(), closed: rule.cap === false ? false : (rule.cap === true || open / Math.max(1, edges.size) < 0.03), openEdges: open });
   }
   await out.transform(quantize({ quantizePosition: 14 }), meshopt({ encoder: MeshoptEncoder, level: 'high' }));
   let tris1 = 0; for (const m of out.getRoot().listMeshes()) for (const p of m.listPrimitives()) tris1 += p.getIndices().getCount() / 3;
