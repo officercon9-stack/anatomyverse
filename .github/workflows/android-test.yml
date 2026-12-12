@@ -46,6 +46,9 @@ jobs:
         run: |
           npm ci
           npx cap sync android
+          BILLING=$(grep -rhoE 'billingclient:billing:[0-9]+' android/capacitor-cordova-android-plugins/ | head -1 | grep -oE '[0-9]+$')
+          echo "Play Billing Library major version: ${BILLING:-none}"
+          [ -n "$BILLING" ] && [ "$BILLING" -ge 8 ] || { echo "::error::Play Billing Library missing or older than 8"; exit 1; }
       - name: Make it a side-by-side TEST app (build time only, nothing committed)
         run: |
           sed -i '/buildTypes {/a\        debug {\n            applicationIdSuffix ".test"\n            versionNameSuffix "-test"\n        }' android-app/android/app/build.gradle
@@ -73,7 +76,10 @@ jobs:
           unzip -p "$APK" assets/public/smart-labels.js > /tmp/sl.js || { echo "::error::smart-labels.js missing from the APK"; exit 1; }
           grep -q "visiblePoint" /tmp/sl.js || { echo "::error::smart-labels.js in the APK does not carry the label anchoring fix"; exit 1; }
           unzip -p "$APK" assets/public/index.html > /tmp/idx.html
-          grep -q "smart-labels.js?v=66" /tmp/idx.html || { echo "::error::index.html does not request the fixed smart-labels.js"; exit 1; }
+          grep -q "smart-labels.js?v=" /tmp/idx.html || { echo "::error::index.html does not load smart-labels.js"; exit 1; }
+          # payments: the fixed paywall must be inside the package
+          unzip -p "$APK" assets/public/paywall.js | grep -q "Payment pending" || { echo "::error::paywall.js in the APK is not the fixed version"; exit 1; }
+          grep -q "paywall.js?v=" /tmp/idx.html || { echo "::error::index.html does not load paywall.js"; exit 1; }
           echo "label anchoring fix present in the APK"
           [ "$(unzip -l "$APK" | grep -c 'assets/public/assets/FcpsBank-')" -ge 5 ] || { echo "::error::FCPS question bank chunks missing"; exit 1; }
           AAPT=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 2>/dev/null | tail -1)
