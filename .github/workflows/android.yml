@@ -27,8 +27,12 @@ jobs:
       - name: Sync Capacitor
         working-directory: android-app
         run: |
-          npm ci || npm install
+          npm ci
           npx cap sync android
+          # Google Play rejects uploads built on an outdated Play Billing Library; fail here instead of at upload
+          BILLING=$(grep -rhoE 'billingclient:billing:[0-9]+' android/capacitor-cordova-android-plugins/ | head -1 | grep -oE '[0-9]+$')
+          echo "Play Billing Library major version: ${BILLING:-none}"
+          [ -n "$BILLING" ] && [ "$BILLING" -ge 8 ] || { echo "::error::Play Billing Library missing or older than 8 (cordova-plugin-purchase in android-app/package.json)"; exit 1; }
       - name: Restore upload keystore
         env:
           KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}

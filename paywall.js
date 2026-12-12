@@ -1,4 +1,6 @@
 /* 3D Anatomy - 2-day free trial, then a one-time in-app "Unlock full app" purchase (Google Play Billing).
+   Billing: cordova-plugin-purchase, pinned in android-app/package.json (13.20.1 = Play Billing Library 9.0.0;
+   Google stops accepting uploads built on a library more than two major versions old, so keep it current).
    Active only inside the installed Android app. The public web version is never locked.
    Google Play product id (create it in Play Console, type: one-time / non-consumable): full_unlock */
 (function () {
@@ -23,6 +25,7 @@
 
   var unlocked = get(K_UNLOCK) === '1';
   var price = '', storeReady = false, msg = '', root = null, chip = null, chipHidden = false;
+  var initDone = false, pending = false;
 
   function fmt(ms) {
     var m = Math.max(0, Math.floor(ms / 60000)), d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60);
@@ -56,7 +59,11 @@
     var b = root.querySelector('#avpw-buy');
     b.textContent = price ? 'Unlock full app – ' + price : 'Unlock full app';
     b.disabled = !storeReady; b.style.opacity = storeReady ? '1' : '.55';
-    root.querySelector('#avpw-msg').textContent = msg || (storeReady ? '' : 'Connecting to Google Play…');
+    root.querySelector('#avpw-msg').textContent = msg ||
+      (pending ? 'Payment pending. The app unlocks as soon as Google Play confirms it.' :
+       storeReady ? '' :
+       initDone ? 'The unlock is not available right now. Check your connection, or try again later.' :
+       'Connecting to Google Play…');
   }
   function showWall() {
     if (unlocked) return;
@@ -115,6 +122,11 @@
 
   /* ---- Google Play Billing via cordova-plugin-purchase (global CdvPurchase) ---- */
   var P = null;
+  function ours(tx) {
+    var ps = tx && tx.products; if (!ps || !ps.length) return true;   /* older plugin shapes: single product */
+    for (var i = 0; i < ps.length; i++) if (ps[i] && ps[i].id === PRODUCT_ID) return true;
+    return false;
+  }
   function refresh() {
     if (!P) return;
     var store = P.store, prod = store.get(PRODUCT_ID, P.Platform.GOOGLE_PLAY);
@@ -131,11 +143,15 @@
     P = window.CdvPurchase; if (!P) return false;
     var store = P.store;
     store.register([{ id: PRODUCT_ID, type: P.ProductType.NON_CONSUMABLE, platform: P.Platform.GOOGLE_PLAY }]);
+    /* approved -> finish() acknowledges the purchase to Google Play. Google refunds purchases
+       that are not acknowledged within 3 days, so this must run for every approved transaction,
+       including ones approved later (pending cash / carrier payments complete in the background). */
     store.when().productUpdated(refresh).receiptUpdated(refresh)
+      .pending(function (tx) { if (ours(tx)) { pending = true; msg = ''; paintWall(); } })
       .approved(function (tx) { tx.finish(); })
-      .finished(function () { setUnlocked(); });
+      .finished(function (tx) { if (ours(tx)) { pending = false; setUnlocked(); } });
     store.error(function (e) { msg = 'Google Play: ' + (e && e.message ? e.message : 'something went wrong'); paintWall(); });
-    store.initialize([P.Platform.GOOGLE_PLAY]).then(refresh);
+    store.initialize([P.Platform.GOOGLE_PLAY]).then(function () { initDone = true; refresh(); });
     return true;
   }
   function purchase() {
@@ -150,7 +166,11 @@
   }
 
   if (native) {
-    var tries = 0, iv = setInterval(function () { tries++; if (initStore() || tries > 60) clearInterval(iv); }, 500);
+    var tries = 0, iv = setInterval(function () {
+      tries++;
+      if (initStore()) clearInterval(iv);
+      else if (tries > 60) { clearInterval(iv); initDone = true; paintWall(); }   /* billing plugin missing from this build */
+    }, 500);
   } else { storeReady = false; msg = 'Preview only: purchases work in the Android app.'; }
 
   tick(); setInterval(tick, 30000);

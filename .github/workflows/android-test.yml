@@ -44,7 +44,7 @@ jobs:
       - name: Sync Capacitor
         working-directory: android-app
         run: |
-          npm ci || npm install
+          npm ci
           npx cap sync android
       - name: Make it a side-by-side TEST app (build time only, nothing committed)
         run: |
