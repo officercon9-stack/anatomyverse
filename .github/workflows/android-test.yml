@@ -41,7 +41,7 @@ jobs:
           for g in android-app/www/models/lite/*.glb android-app/www/models/*.glb; do n=$(basename "$g"); grep -qF "$n" android-app/www/assets/*.js android-app/www/index.html || rm -f "$g"; done
           test -f android-app/www/models/lite/anatomyverse-limbs.glb
           test -f android-app/www/models/zanatomy-skull.glb
-          test -f android-app/www/models/lite/zanatomy-pelvic-floor.glb
+          test -f android-app/www/models/lite/zanatomy-pelvic-floor-mo.glb
           du -sh android-app/www android-app/www/models
       - name: Sync Capacitor
         working-directory: android-app
@@ -72,7 +72,7 @@ jobs:
       - name: Check the APK is this branch's app
         run: |
           APK=$(ls android-app/android/app/build/outputs/apk/debug/*.apk | head -1)
-          unzip -l "$APK" | grep -E "assets/public/models/lite/zanatomy-pelvic-floor.glb|assets/public/index.html" || { echo "::error::app files missing from the APK"; exit 1; }
+          unzip -l "$APK" | grep -E "assets/public/models/lite/zanatomy-pelvic-floor-mo.glb|assets/public/index.html" || { echo "::error::app files missing from the APK"; exit 1; }
           # the label anchoring fix must actually be inside the package: a build that
           # silently leaves smart-labels.js behind would look fine and test nothing
           unzip -p "$APK" assets/public/smart-labels.js > /tmp/sl.js || { echo "::error::smart-labels.js missing from the APK"; exit 1; }
