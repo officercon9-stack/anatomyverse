@@ -1,0 +1,13 @@
+{
+  "frame": "metres, +Y up, +Z anterior, +X patient left, world space",
+  "source": "hip-bone-left/right meshes of anatomyverse-limbs, midline band |x|<0.03 m, anterior z>0.04 m",
+  "subpubic_apex": {
+    "y": 0.855,
+    "z": 0.045
+  },
+  "pubic_front": {
+    "y": 0.88,
+    "z": 0.073
+  },
+  "vertices": 721
+}

@@ -7,10 +7,14 @@ and every dimension traces to a citation in MALE_EXTERNAL_SOURCES.md. The
 result is still a schematic model, not scan-derived data, and the new records
 say so.
 
-Frame: metres, +Y up (base of the organ is near Y=0.70, the glans tip near
-Y=0.626), +Z anterior, +X the patient's left - matching the coordinates
-already used by this app's existing (crude) procedural penis, scrotum and
-testis shapes, so the rebuilt structures sit where the old primitive used to.
+Frame: metres, +Y up, +Z anterior, +X the patient's left, WORLD space (what the
+viewer actually draws). The structures are placed relative to a pelvic landmark
+measured from the app's own hip-bone meshes (source/pelvis_landmarks.json, made
+by source/measure_pelvis_landmarks.cjs): the crura attach at the apex of the
+pubic arch. An earlier version copied coordinates out of the old procedural
+penis primitive, which the viewer raises by 0.11 m at draw time (globalThis.
+__avYMap); glTF assets bypass that map, so the rebuilt penis hung ~0.12 m too
+low, from the underside of the scrotum instead of the pubis.
 
   python3 source/build_male_external.py out.obj
 """
@@ -43,13 +47,22 @@ BULB_L = 28.0                          # proportioned, see note above
 MM = 0.001
 
 # ------------------------------------------------- landmarks in this app's model
-# Measured out of the existing (crude) procedural penis/scrotum/testis shapes,
-# so the rebuilt structures line up with the pelvis and scrotum already there.
-BASE = np.array([0.0, 0.700, 0.0770])    # where the shaft leaves the body
-TIP = np.array([0.0, 0.6260, 0.0970])    # glans centre
-ROOT_L = np.array([0.0255, 0.7350, 0.0565])   # left crus attachment, ischiopubic ramus
-ROOT_R = np.array([-0.0255, 0.7350, 0.0565])  # right crus attachment
-BULB_ROOT = np.array([0.0, 0.7230, 0.0620])   # posterior end of the bulb, perineal membrane
+import json as _json
+_LM = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                   "pelvis_landmarks.json")))
+SUBPUBIC_APEX_Y = _LM["subpubic_apex"]["y"]   # measured, world space
+
+# Shape of the assembly, authored relative to the crus attachment height. These
+# Y values are only used as differences from AUTHORED_ROOT_Y; the absolute
+# height comes from the measured pelvis, not from a typed offset.
+AUTHORED_ROOT_Y = 0.7350
+_DY = SUBPUBIC_APEX_Y - AUTHORED_ROOT_Y
+
+BASE = np.array([0.0, 0.700 + _DY, 0.0770])    # where the shaft leaves the body
+TIP = np.array([0.0, 0.6260 + _DY, 0.0970])    # glans centre
+ROOT_L = np.array([0.0255, 0.7350 + _DY, 0.0565])   # left crus attachment, ischiopubic ramus
+ROOT_R = np.array([-0.0255, 0.7350 + _DY, 0.0565])  # right crus attachment
+BULB_ROOT = np.array([0.0, 0.7230 + _DY, 0.0620])   # posterior end of the bulb, perineal membrane
 
 
 def loft(path, radii, segments=28, cap=True, twist=None, rounded=True):

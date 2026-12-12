@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Register models/anatomyverse-penis2.glb (asset entry + overlay line) and retire the
+"""Register models/anatomyverse-penis2-r2.glb (asset entry + overlay line) and retire the
 procedural `penis` primitive behind a switch, same spirit as add_vulva2_asset.py.
 
 This does not touch corpora-cavernosa, corpus-spongiosum or glans-penis: those
@@ -38,7 +38,7 @@ ENTRY = {
     "id": ASSET_ID,
     "name": "Male external genital structures (schematic, built from published measurements)",
     "kind": "gltf",
-    "url": "./models/anatomyverse-penis2.glb",
+    "url": "./models/anatomyverse-penis2-r2.glb",
     "fidelity": "schematic",
     "license": "Original generated geometry - 3D Anatomy (MIT)",
     "attribution": "3D Anatomy. Schematic model, not scan-derived. Surfaces are swept along anatomical paths and sized from published morphometry: flaccid pendulous length 91.6 mm, flaccid circumference 93.1 mm (Veale et al. 2015, BJU International, meta-analysis up to 15,521 men); glans 22.0 mm long, 30.0 mm diameter at the corona (Schneider et al. 2001, Urology, 143 adult men). The crura and bulb are proportioned from the standard description of the root as roughly a third to a half of the organ, not from a dedicated morphometric study. Placement uses landmarks measured from this app's own male model. Pending expert review.",

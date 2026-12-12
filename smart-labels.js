@@ -248,6 +248,7 @@
      hangs in front of the scrotal sac. Each candidate is now tested with a ray from the camera;
      the first candidate whose ray reaches it before any other opaque mesh is used. */
   var occCache = { k: null, list: null }, anchCache = {}, anchCacheKey = '', anchDeadline = 0;
+  var sheetCache = {};
   function opaqueEnough(o) {
     var mt = o.material; if (Array.isArray(mt)) mt = mt[0]; if (!mt) return false;
     if (mt.visible === false) return false;
@@ -329,11 +330,57 @@
     }
     return bi;
   }
+  /* Where the dot should aim for the sheet muscles of the anterolateral abdominal wall.
+     Each of them (external and internal oblique, transversus, rectus) reaches the midline through
+     its aponeurosis, and its mesh carries that aponeurosis, so the plain centroid of its samples
+     falls on the shared paramedian zone - "Left external oblique" pointed at the middle of the
+     belly, next to the rectus. For a one-sided abdominal muscle whose mesh reaches the midline,
+     aim at the centre of the lateral half of its contractile part (m_ meshes, not the t_
+     aponeurosis), where it is unambiguously itself. The candidate is still accepted only if a
+     ray from the camera reaches it first (visiblePoint), so this changes where the search starts,
+     never whether the dot is on something visible. Every other structure: unchanged. */
+  function sheetFocus(ev) {
+    try {
+      var R = REC(), r = R && R[ev.id];
+      if (!r || r.region !== 'abdomen' || r.system !== 'muscular') return null;
+      var ms = ev.meshes.filter(function (o) { return /^m_/.test(o.name || ''); });
+      if (!ms.length) ms = ev.meshes;
+      var nl = 0, nr = 0;
+      ms.forEach(function (o) { if (/_L$/.test(o.name || '')) nl++; else if (/_R$/.test(o.name || '')) nr++; });
+      if (!(nl === ms.length || nr === ms.length)) return null;      // both sides or unsided: leave it
+      var Q = [];
+      ms.forEach(function (o) { var a = samples(o); for (var j = 0; j < a.length; j += 3) Q.push([a[j], a[j + 1], a[j + 2]]); });
+      if (Q.length < 8) return null;
+      var ax = Q.map(function (p) { return Math.abs(p[0]); }).sort(function (a, b) { return a - b; });
+      if (ax[0] >= 0.02) return null;                                 // does not reach the midline
+      var md = ax[ax.length >> 1], sx = 0, sy = 0, sz = 0, k = 0;
+      Q.forEach(function (p) { if (Math.abs(p[0]) >= md) { sx += p[0]; sy += p[1]; sz += p[2]; k++; } });
+      if (!k) return null;
+      /* the muscles that overlap it, so candidates can be tested against them as if nothing were
+         faded: the upper slips of the external oblique run under pectoralis major and serratus
+         anterior, and a dot there is "on" the oblique only while everything else is see-through */
+      var ck = anchCacheKey + '|sheet|' + ev.id, others = sheetCache[ck];
+      if (others === undefined) {
+        var bx = [1e9, 1e9, 1e9, -1e9, -1e9, -1e9]; others = [];
+        ms.forEach(function (o) { var b = worldBox(o); if (b) for (var t = 0; t < 3; t++) { bx[t] = Math.min(bx[t], b[t]); bx[t + 3] = Math.max(bx[t + 3], b[t + 3]); } });
+        var s = sc();
+        if (s) s.scene.traverse(function (o) {
+          if (!o.isMesh || !o.userData) return; var id = o.userData.structureId;
+          if (!id || id === ev.id || !R[id] || R[id].system !== 'muscular' || !chainVisible(o)) return;
+          var b = worldBox(o); if (!b || b[0] > bx[3] || b[3] < bx[0] || b[1] > bx[4] || b[4] < bx[1] || b[2] > bx[5] || b[5] < bx[2]) return;
+          others.push(o);
+        });
+        sheetCache[ck] = others;
+      }
+      return { c: [sx / k, sy / k, sz / k], others: others };
+    } catch (e) { return null; }
+  }
   function anchor(cam, W, H, ev, legacy, generous) {
     var cp = cam.position, P = [], i, n = 0, cx = 0, cy = 0, cz = 0;
     for (i = 0; i < ev.meshes.length; i++) { var a = samples(ev.meshes[i]); for (var j = 0; j < a.length; j += 3) { P.push(a[j], a[j + 1], a[j + 2]); cx += a[j]; cy += a[j + 1]; cz += a[j + 2]; n++; } }
     if (!n) return project(cam, W, H, ev.box);
     cx /= n; cy /= n; cz /= n;
+    var sf = legacy ? null : sheetFocus(ev); if (sf) { cx = sf.c[0]; cy = sf.c[1]; cz = sf.c[2]; }
     var tx = cp.x - cx, ty = cp.y - cy, tz = cp.z - cz, bi = -1, bd = 1e18, order = [];
     for (i = 0; i < P.length; i += 3) {
       if ((P[i] - cx) * tx + (P[i + 1] - cy) * ty + (P[i + 2] - cz) * tz < 0) continue;   // keep the camera-facing half
@@ -348,6 +395,18 @@
         if (hit === undefined) {
           order.sort(function (u, v) { return u[0] - v[0]; });
           var ids = order.map(function (u) { return u[1]; });
+          if (sf && sf.others && sf.others.length) {
+            var s0 = sc(); if (s0 && !RC) RC = new s0.raycaster.constructor();
+            var pool = ev.meshes.concat(sf.others), cpp = cam.position, freeIds = [];
+            for (var fi = 0; fi < ids.length && freeIds.length < 40; fi++) {
+              var kk = ids[fi], ddx = P[kk] - cpp.x, ddy = P[kk + 1] - cpp.y, ddz = P[kk + 2] - cpp.z, ll = Math.sqrt(ddx * ddx + ddy * ddy + ddz * ddz);
+              if (ll < 1e-6) continue;
+              RC.set(cpp, new cpp.constructor(ddx / ll, ddy / ll, ddz / ll)); RC.near = 0.002; RC.far = ll + 0.01;
+              var hh = RC.intersectObjects(pool, false);
+              if (hh.length && ownMesh(ev, hh[0].object)) freeIds.push(kk);
+            }
+            if (freeIds.length) ids = freeIds;
+          }
           // the selected structure is one structure and it is the one being looked at,
           // so it gets a budget of its own rather than a slice of the frame's
           var vi = generous ? visiblePoint(cam, W, H, ev, P, ids, 120, 60)
@@ -367,7 +426,7 @@
     }
     return project(cam, W, H, [P[bi], P[bi + 1], P[bi + 2]]);
   }
-  globalThis.__avAnchorTest = { occ: function () { return occluders(anchCacheKey).map(function (o) { return o.o.name; }); }, anchor: anchor, structures: function (r) { return structures(r || null); }, evalStructure: evalStructure, setKey: function (k) { if (k !== anchCacheKey) { anchCacheKey = k; anchCache = {}; occCache = { k: null, list: null }; } } };
+  globalThis.__avAnchorTest = { occ: function () { return occluders(anchCacheKey).map(function (o) { return o.o.name; }); }, anchor: anchor, structures: function (r) { return structures(r || null); }, evalStructure: evalStructure, setKey: function (k) { if (k !== anchCacheKey) { anchCacheKey = k; anchCache = {}; sheetCache = {}; occCache = { k: null, list: null }; } } };
 
   /* ---------- layout ---------- */
   /* place item centres in the free space of a column (blocked intervals removed), spaced so none overlap */
@@ -429,7 +488,7 @@
     if (!force && key === lastKey && now - lastRun < 900) return;
     if (!force && now - lastRun < 60) return;
     lastKey = key; lastRun = now;
-    if (key !== anchCacheKey) { anchCacheKey = key; anchCache = {}; occCache = { k: null, list: null }; }
+    if (key !== anchCacheKey) { anchCacheKey = key; anchCache = {}; sheetCache = {}; occCache = { k: null, list: null }; }
     anchDeadline = performance.now() + 18;      // whole-frame budget for the visibility rays
 
     var R = REC(), mobile = Math.min(W, H) < 520 || W < 700;
