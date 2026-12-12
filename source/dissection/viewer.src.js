@@ -418,7 +418,9 @@ class OrganView {
       const c = p.centroid.clone().add(p.mesh.position).project(this.camera); if (Math.abs(c.x) < 1 && Math.abs(c.y) < 1) best.set(p.k, { k: p.k, area: 40, d: 3, i: Math.round((c.y + 1) / 2 * (h - 1)) * w + Math.round((c.x + 1) / 2 * (w - 1)), see: true });
     }
     const minArea = Math.max(6, N * 0.0004);
-    let cands = [...best.values()].filter(b => (b.area >= minArea && b.d >= 1.5) || b.see).map(b => {
+    let pool = [...best.values()].filter(b => (b.area >= minArea && b.d >= 1.5) || b.see);
+    if (pool.length < 7) pool = [...best.values()].filter(b => (b.area >= 3 && b.d >= 0.9) || b.see);   // few big parts: label the small ones too
+    let cands = pool.map(b => {
       const p = this.partByK(b.k); const x = (b.i % w + 0.5) / s, y = (h - 1 - Math.floor(b.i / w) + 0.5) / s;
       const pri = (p.id === this.sel ? 1e9 : 0) + (p.info.priority || 1) * 1000 + Math.min(b.area, 5000) / 10;
       return { p, x, y, pri };
@@ -548,7 +550,12 @@ class OrganView {
     if (st.cut) this.setPlane(st.plane || 0, true); else { this.updateClip(); }
     if (st.view) {
       const d = new THREE.Vector3(...st.view.dir).normalize(); this.camera.up.set(...(st.view.up || [0, 1, 0]));
-      this.controls.target.set(0, 0, 0); this.camera.position.copy(d.multiplyScalar(this.fitDistance())); this.camera.lookAt(0, 0, 0); this.controls.update();
+      let tgt = new THREE.Vector3(), dist = this.fitDistance();
+      if (st.focus) {   // frame a group of parts instead of the whole organ
+        const b = new THREE.Box3(); for (const id of st.focus) { const q = this.parts.get(id); if (q) { q.mesh.geometry.computeBoundingBox(); b.union(q.mesh.geometry.boundingBox); } }
+        if (!b.isEmpty()) { tgt = b.getCenter(new THREE.Vector3()); dist *= Math.max(0.2, b.getSize(new THREE.Vector3()).length() / 2 / this.radius); }
+      }
+      this.controls.target.copy(tgt); this.camera.position.copy(tgt).add(d.multiplyScalar(dist)); this.camera.lookAt(tgt); this.controls.update();
     } else if (!st.cut) this.frameView();
     this.applyVisibility(); this.paintControls(); this.renderPanelBody();
     if (this.stepTitle) { this.stepTitle.textContent = st.name; this.stepCount.textContent = `Step ${i + 1} of ${this.organ.steps.length}`; this.stepText.textContent = st.text || ''; }

@@ -8,8 +8,9 @@ from content_lungs import LUNGS
 from content_micro_lung import ALVEOLI, BARRIER
 from content_larynx import LARYNX, VOCAL_FOLD
 from content_stomach import STOMACH, STOMACH_WALL, GASTRIC_GLAND
+from content_liver import LIVER, LOBULE, PANCREAS_HIST
 REVIEW = 'Descriptions and supply notes were written from standard anatomy texts and are pending expert review. Use them for study alongside your textbook.'
-organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD, 'stomach': STOMACH, 'stomach-wall': STOMACH_WALL, 'gastric-gland': GASTRIC_GLAND}
+organs = {'kidney': KIDNEY, 'heart': HEART, 'brain': BRAIN, 'eye': EYE, 'lungs': LUNGS, 'alveoli': ALVEOLI, 'blood-air-barrier': BARRIER, 'larynx': LARYNX, 'vocal-fold-layers': VOCAL_FOLD, 'stomach': STOMACH, 'stomach-wall': STOMACH_WALL, 'gastric-gland': GASTRIC_GLAND, 'liver': LIVER, 'hepatic-lobule': LOBULE, 'pancreas-histology': PANCREAS_HIST}
 for o in organs.values():
     o['review'] = REVIEW
     o['reviewStatus'] = 'pending-expert-review'

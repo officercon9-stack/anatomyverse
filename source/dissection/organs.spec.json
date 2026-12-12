@@ -1786,5 +1786,437 @@
     "opacity": 0.25
    }
   ]
+ },
+ "liver": {
+  "sources": [
+   {
+    "file": "VH_Male/v1.2/VH_M_Liver.glb"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Gallbladder.glb"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Biliary_Tree.glb"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Pancreas.glb"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Small_Intestine.glb",
+    "only": "duoden|papilla_of|sphincter_of"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Blood_Vasculature_Liver.glb"
+   },
+   {
+    "file": "VH_Male/v1.2/VH_M_Blood_Vasculature_Gallbladder.glb"
+   }
+  ],
+  "simplify": {
+   "ratio": 0.3,
+   "error": 0.0006
+  },
+  "parts": [
+   {
+    "id": "segment-1-caudate",
+    "match": "VH_M_caudate_lobe_of_liver$",
+    "color": "#8f4537",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "segment-2",
+    "match": "VH_M_left_posterolateral_segment$",
+    "color": "#b5614c",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "segment-3",
+    "match": "VH_M_left_anterolateral_segment$",
+    "color": "#a8563f",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "segment-4a",
+    "match": "VH_M_left_superiomedial_segment$",
+    "color": "#c06f58",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "segment-4b",
+    "match": "VH_M_left_inferomedial_segment$",
+    "color": "#b86650",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "quadrate-lobe",
+    "match": "VH_M_quadrate_lobe_of_liver$",
+    "color": "#c9785e",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "segment-5",
+    "match": "VH_M_right_anteroinferior_segment$",
+    "color": "#9b4b3b",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "segment-6",
+    "match": "VH_M_right_posteroinferior_segment$",
+    "color": "#a65242",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "segment-7",
+    "match": "VH_M_right_posterosuperior_segment$",
+    "color": "#924535",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "segment-8",
+    "match": "VH_M_right_anterosuperior_segment$",
+    "color": "#ad5a46",
+    "cap": true,
+    "rough": 0.55
+   },
+   {
+    "id": "falciform-ligament",
+    "match": "VH_M_falciform_ligament$",
+    "color": "#f0dcc0"
+   },
+   {
+    "id": "round-ligament",
+    "match": "VH_M_round_ligament_of_liver$",
+    "color": "#efe0c8"
+   },
+   {
+    "id": "ligamentum-venosum",
+    "match": "VH_M_ligamentum_venosum$",
+    "color": "#efe0c8"
+   },
+   {
+    "id": "coronary-ligament",
+    "match": "VH_M_(coronary|triangular)_ligament",
+    "color": "#f0dcc0"
+   },
+   {
+    "id": "hepatoduodenal-ligament",
+    "match": "VH_M_hepataduodenal_ligament$",
+    "color": "#f1d891",
+    "opacity": 0.5
+   },
+   {
+    "id": "gallbladder",
+    "match": "VH_M_gallbladder$",
+    "color": "#6f9a4a",
+    "rough": 0.45,
+    "cap": true
+   },
+   {
+    "id": "right-hepatic-duct",
+    "match": "VH_M_right_hepatic_duct$",
+    "color": "#5aa54a"
+   },
+   {
+    "id": "left-hepatic-duct",
+    "match": "VH_M_left_hepatic_duct$",
+    "color": "#5aa54a"
+   },
+   {
+    "id": "common-hepatic-duct",
+    "match": "VH_M_common_hepatic_duct$",
+    "color": "#4f9a42"
+   },
+   {
+    "id": "cystic-duct",
+    "match": "VH_M_cystic_duct$",
+    "color": "#5aa54a"
+   },
+   {
+    "id": "common-bile-duct",
+    "match": "VH_M_common_bile_duct$",
+    "color": "#4a913f"
+   },
+   {
+    "id": "hepatopancreatic-ampulla",
+    "match": "VH_M_hepatopancreatic_ampulla$",
+    "color": "#7aa846"
+   },
+   {
+    "id": "main-pancreatic-duct",
+    "match": "VH_M_ventral_pancreatic_duct$|VH_M_dorsal_pancreatic_duct$",
+    "color": "#e6b84a"
+   },
+   {
+    "id": "head-of-pancreas",
+    "match": "VH_M_head_of_pancreas$",
+    "color": "#eac47e",
+    "cap": true
+   },
+   {
+    "id": "uncinate-process",
+    "match": "VH_M_uncinate_process_of_the_pancreas$",
+    "color": "#e3bb74",
+    "cap": true
+   },
+   {
+    "id": "neck-of-pancreas",
+    "match": "VH_M_neck_of_pancreas$",
+    "color": "#eec98a",
+    "cap": true
+   },
+   {
+    "id": "body-of-pancreas",
+    "match": "VH_M_body_of_pancreas$",
+    "color": "#e8c27a",
+    "cap": true
+   },
+   {
+    "id": "tail-of-pancreas",
+    "match": "VH_M_tail_of_pancreas$",
+    "color": "#efcd90",
+    "cap": true
+   },
+   {
+    "id": "duodenum-1",
+    "match": "VH_M_duodenum_superior$",
+    "color": "#e3a58e",
+    "cap": true
+   },
+   {
+    "id": "duodenum-2",
+    "match": "VH_M_duodenum_descending$",
+    "color": "#dd9c86",
+    "cap": true
+   },
+   {
+    "id": "duodenum-3",
+    "match": "VH_M_duodenum_horizonal$",
+    "color": "#e3a58e",
+    "cap": true
+   },
+   {
+    "id": "duodenum-4",
+    "match": "VH_M_duodenum_ascending$",
+    "color": "#dd9c86",
+    "cap": true
+   },
+   {
+    "id": "minor-duodenal-papilla",
+    "match": "VH_M_papilla_of_santorini$",
+    "color": "#c96b5c",
+    "optional": true
+   },
+   {
+    "id": "coeliac-trunk",
+    "match": "VH_M_celiac_trunk$",
+    "color": "#d43a40",
+    "rough": 0.45
+   },
+   {
+    "id": "common-hepatic-artery",
+    "match": "VH_M_common_hepatic_artery$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "proper-hepatic-artery",
+    "match": "VH_M_proper_hepatic_artery$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "right-hepatic-artery",
+    "match": "VH_M_(right_hepatic_artery|posterior_segmental_right_hepatic_artery|anterior_segmental_right_hepatic_artery)$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "left-hepatic-artery",
+    "match": "VH_M_(left_hepatic_artery|middle_hepatic_artery_branch_of_left_hepatic_artery)$",
+    "color": "#d9434a",
+    "rough": 0.45
+   },
+   {
+    "id": "cystic-artery",
+    "match": "VH_M_cystic_artery$",
+    "color": "#e04a50",
+    "rough": 0.45
+   },
+   {
+    "id": "cystic-vein",
+    "match": "VH_M_cystic_vein$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "portal-vein",
+    "match": "VH_M_(hepatic_portal_vein|portal_vein)$",
+    "color": "#7a5cc8",
+    "rough": 0.45
+   },
+   {
+    "id": "portal-vein-branches",
+    "match": "VH_M_(left|right)_branch_of_portal_vein$",
+    "color": "#8a6dd0",
+    "rough": 0.45
+   },
+   {
+    "id": "hepatic-veins",
+    "match": "VH_M_(right|left|middle)_hepatic_vein$",
+    "color": "#3f63c8",
+    "rough": 0.45
+   },
+   {
+    "id": "duodenal-bulb",
+    "match": "VH_M_duodenal_ampulla$",
+    "color": "#e7ad97",
+    "cap": true
+   },
+   {
+    "id": "sphincter-of-oddi",
+    "match": "VH_M_sphincter_of_hepatopancreatic_ampulla$",
+    "color": "#b9574a"
+   }
+  ]
+ },
+ "hepatic-lobule": {
+  "sources": [
+   {
+    "json": "data/hepatic_lobule.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "central-vein",
+    "match": "^central-vein$",
+    "color": "#3f63c8",
+    "file": "data/hepatic_lobule.json",
+    "cap": true
+   },
+   {
+    "id": "hepatocyte-plates",
+    "match": "^hepatocyte-plates$",
+    "color": "#d27a54",
+    "file": "data/hepatic_lobule.json",
+    "cap": true
+   },
+   {
+    "id": "sinusoids",
+    "match": "^sinusoids$",
+    "color": "#b8434c",
+    "file": "data/hepatic_lobule.json",
+    "cap": true
+   },
+   {
+    "id": "portal-venules",
+    "match": "^portal-venules$",
+    "color": "#7a5cc8",
+    "file": "data/hepatic_lobule.json",
+    "cap": true
+   },
+   {
+    "id": "hepatic-arterioles",
+    "match": "^hepatic-arterioles$",
+    "color": "#d9434a",
+    "file": "data/hepatic_lobule.json",
+    "cap": true
+   },
+   {
+    "id": "bile-ductules",
+    "match": "^bile-ductules$",
+    "color": "#4f9a42",
+    "file": "data/hepatic_lobule.json",
+    "cap": true
+   },
+   {
+    "id": "bile-canaliculi",
+    "match": "^bile-canaliculi$",
+    "color": "#7cc35c",
+    "file": "data/hepatic_lobule.json",
+    "cap": true
+   }
+  ]
+ },
+ "pancreas-histology": {
+  "sources": [
+   {
+    "json": "data/pancreas_micro.json"
+   }
+  ],
+  "simplify": {
+   "ratio": 1.0,
+   "error": 0
+  },
+  "parts": [
+   {
+    "id": "acinar-cells",
+    "match": "^acinar-cells$",
+    "color": "#9b5cc4",
+    "file": "data/pancreas_micro.json",
+    "cap": true
+   },
+   {
+    "id": "centroacinar-cells",
+    "match": "^centroacinar-cells$",
+    "color": "#e8dff0",
+    "file": "data/pancreas_micro.json",
+    "cap": true
+   },
+   {
+    "id": "intercalated-ducts",
+    "match": "^intercalated-ducts$",
+    "color": "#e6c25a",
+    "file": "data/pancreas_micro.json",
+    "cap": true
+   },
+   {
+    "id": "intralobular-duct",
+    "match": "^intralobular-duct$",
+    "color": "#e0b23f",
+    "file": "data/pancreas_micro.json",
+    "cap": true
+   },
+   {
+    "id": "beta-cells",
+    "match": "^beta-cells$",
+    "color": "#f0c9a8",
+    "file": "data/pancreas_micro.json",
+    "cap": true
+   },
+   {
+    "id": "alpha-cells",
+    "match": "^alpha-cells$",
+    "color": "#e58fa6",
+    "file": "data/pancreas_micro.json",
+    "cap": true
+   },
+   {
+    "id": "delta-cells",
+    "match": "^delta-cells$",
+    "color": "#8fc3e0",
+    "file": "data/pancreas_micro.json",
+    "cap": true
+   },
+   {
+    "id": "islet-capillaries",
+    "match": "^islet-capillaries$",
+    "color": "#c3373e",
+    "file": "data/pancreas_micro.json",
+    "cap": true
+   }
+  ]
  }
 }
