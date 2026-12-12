@@ -6,14 +6,13 @@ Checks textbook relations at fixed heights (femoral sheath at the inguinal ligam
 sheath, arm, forearm, popliteal fossa, leg, IVC/aorta), and whether each vessel or nerve
 reaches its parent (point clouds within 1.2 cm).
 
-  node source/dump_scene_points.cjs . 8500 scene.json male
+  NPTS=1500 node source/dump_scene_points.cjs . 8500 scene.json male   (dense: sparse samples can miss a junction)
   python3 tests/nerve_vessel_audit.py scene.json
 
-Known open items at the time of writing (not placement errors fixed here): cephalic vein
-ends 3.6 cm short of the axillary vein; the musculocutaneous nerve lacks its first 10 cm
-(never exported from Z-Anatomy); the schematic saphenous nerve starts 3 cm from the
-femoral nerve; spinal cord (HuBMAP) and cauda equina (Z-Anatomy) are 1.3 cm apart;
-right internal jugular vs common carotid differ by 1 mm at y 1.47.
+Known open item: right internal jugular vs common carotid differ by 1 mm at y 1.47
+(scan-derived Z-Anatomy neck vessels; within measurement noise, left side passes).
+The four gaps found on 12 Dec (cephalic vein, musculocutaneous nerve, saphenous nerve,
+spinal cord / cauda equina) are closed by source/fix_nerve_vessel_gaps.py.
 """
 import json,sys,numpy as np,collections
 R=json.load(open(sys.argv[1]))

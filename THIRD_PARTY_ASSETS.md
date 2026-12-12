@@ -331,3 +331,10 @@ Source: Z-Anatomy `Startup.blend` (CC BY-SA 4.0, derived from BodyParts3D, CC BY
 Processing: documented Z-Anatomy pelvis fit (x' = 1.067x, y' = 0.967y + 0.0581, z' = 1.067z + 0.0136), then a height-dependent shift taken from the app's own femur and tibia/fibula versus Z-Anatomy's (the app's limbs are posed differently below the hip), then tubes at the radii these structures already had in the app. Node names, structure ids and materials unchanged; every other node byte-for-byte equivalent (checked).
 Why: the schematic popliteal and anterior tibial arteries ran through the femur and tibia, the femoral vessels sat outside the adductor canal, and the re-posed tibial and common fibular nerves lay in front of the popliteal artery / through the fibula. Scripts: `source/replace_glb_nodes.mjs`, `source/align_zanatomy_limb_curves.py`.
 Obligations: attribution as above; these two GLBs are share-alike (CC BY-SA 4.0).
+
+## Nerve and vessel gaps closed (2026-12-12, later the same day)
+Script: `source/fix_nerve_vessel_gaps.py` (same files, `-r2.glb`, full and lite).
+- Cauda equina and spinal roots: were in Z-Anatomy's raw frame (no pelvis fit); now fitted like every other Z-Anatomy import. Closes the 1.3 cm gap to the spinal cord (HuBMAP CCF, CC BY 4.0), now 0.1 cm.
+- Lateral cord of the brachial plexus and the first part of the musculocutaneous nerve: **drawn by 3D Anatomy (schematic, original work)**. Z-Anatomy has no lateral or medial cord curve. Bezier bridge from the anterior divisions of the superior and middle trunks to the existing musculocutaneous nerve, split at the lateral border of pectoralis minor.
+- Cephalic vein, terminal segment to the axillary vein: Z-Anatomy course (CC BY-SA 4.0), placed by rotation, uniform scale (0.78-0.81) and shift between the existing cephalic and axillary veins.
+- Saphenous nerve: Z-Anatomy course (CC BY-SA 4.0) from the femoral nerve to y 0.62 m, the existing schematic course below y 0.50 m, smooth join between.
