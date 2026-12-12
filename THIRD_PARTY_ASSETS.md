@@ -77,7 +77,7 @@ Written for this project; no third-party obligation.
 |---|---|---|
 | `anatomyverse-alveoli` | Alveoli close-up (gas exchange) | 3D Anatomy schematic model |
 | `anatomyverse-diasupply` | Diaphragm blood and nerve supply (schematic) | 3D Anatomy schematic model |
-| `anatomyverse-limbsupply` | Limb arteries, veins and nerves (schematic) | 3D Anatomy schematic model |
+| `anatomyverse-limbsupply` | Limb arteries, veins and nerves (schematic; femoral, popliteal and tibial vessels from Z-Anatomy since 12 Dec 2026) | 3D Anatomy schematic model; those vessels CC BY-SA 4.0 Z-Anatomy |
 | `detailed-anatomy-placeholder` | Detailed anatomical model (not installed) | Requires a licensed asset — none is bundled |
 | `sample-gltf-femur` | GLB pipeline sample — schematic femur & hip bone | Original work — MIT (exported from the schematic body) |
 
@@ -324,3 +324,10 @@ Generated parts were built independently and contain no third-party vertices. Wh
 | Geneva/HUG MRI-based pelvic models | no published commercial licence; permission request unanswered | no |
 | BodyParts3D 3.0 | licence for the exact files unconfirmed | no |
 | Commercial marketplaces (CGTrader, Cults3D, MakerWorld) | royalty-free or personal-use terms, not redistributable inside an app as modifiable models, provenance not documented | no |
+
+## Lower-limb vessels and knee nerves re-aligned (2026-12-12)
+Files: `models/anatomyverse-limbsupply-r2.glb`, `models/zanatomy-nerves-r2.glb` (+ `models/lite/` copies). The previous files are kept, unreferenced.
+Source: Z-Anatomy `Startup.blend` (CC BY-SA 4.0, derived from BodyParts3D, CC BY-SA 2.1 Japan): curves `Femoral artery`, `Femoral vein`, `Popliteal artery`, `Anterior tibial artery` + `Dorsalis pedis artery` (joined, as the app's part always included the foot), `Posterior tibial artery`, `Tibial nerve`, `Common fibular nerve` (.l/.r), Bezier-evaluated centre lines.
+Processing: documented Z-Anatomy pelvis fit (x' = 1.067x, y' = 0.967y + 0.0581, z' = 1.067z + 0.0136), then a height-dependent shift taken from the app's own femur and tibia/fibula versus Z-Anatomy's (the app's limbs are posed differently below the hip), then tubes at the radii these structures already had in the app. Node names, structure ids and materials unchanged; every other node byte-for-byte equivalent (checked).
+Why: the schematic popliteal and anterior tibial arteries ran through the femur and tibia, the femoral vessels sat outside the adductor canal, and the re-posed tibial and common fibular nerves lay in front of the popliteal artery / through the fibula. Scripts: `source/replace_glb_nodes.mjs`, `source/align_zanatomy_limb_curves.py`.
+Obligations: attribution as above; these two GLBs are share-alike (CC BY-SA 4.0).
